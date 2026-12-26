@@ -1,0 +1,107 @@
+{
+ "name": "repeat",
+ "note": "exploratory, asked for by reviews/02-science.md; not tests of CRITERIA",
+ "H1_task_bootstrap": {
+  "L0": {
+   "est": 1.81,
+   "lo": -2.45,
+   "hi": 5.94,
+   "units": 184,
+   "clusters": 12
+  },
+  "L0_by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": 5.98,
+    "lo": -4.71,
+    "hi": 18.66,
+    "units": 46,
+    "clusters": 12
+   },
+   "claude-sonnet-5-5": {
+    "est": -2.95,
+    "lo": -10.28,
+    "hi": 4.67,
+    "units": 48,
+    "clusters": 12
+   },
+   "claude-opus-5-5": {
+    "est": 1.55,
+    "lo": -4.26,
+    "hi": 6.75,
+    "units": 43,
+    "clusters": 12
+   },
+   "claude-fable-5-2": {
+    "est": 2.84,
+    "lo": -8.7,
+    "hi": 12.58,
+    "units": 47,
+    "clusters": 12
+   }
+  },
+  "check_pairs_L0": {
+   "est": 1.81,
+   "lo": -2.04,
+   "hi": 5.65,
+   "units": 184,
+   "clusters": 140
+  }
+ },
+ "H1_model_fits": {
+  "vb": {
+   "log_or": 0.3584,
+   "sd": 0.1771,
+   "p": 0.04296095221547079,
+   "vcomp_sd": [
+    3.13
+   ]
+  },
+  "map": {
+   "log_or": 0.334,
+   "sd": 0.1235,
+   "p": 0.006862609542238092,
+   "vcomp_sd": [
+    0.0
+   ]
+  }
+ },
+ "H1_clogit_task_bootstrap": {
+  "log_or": 0.274,
+  "reps": 200,
+  "sd": 0.2476,
+  "or": 1.315,
+  "or_lo": 0.744,
+  "or_hi": 2.05,
+  "p_normal": 0.26859756031302173
+ },
+ "FA_within_twin": {
+  "L0": {
+   "est": -0.28,
+   "lo": -2.76,
+   "hi": 2.49,
+   "units": 119,
+   "clusters": 40
+  }
+ },
+ "check_H2_L0": {
+  "est": 0.28,
+  "lo": -2.18,
+  "hi": 2.38,
+  "units": 119,
+  "clusters": 40
+ },
+ "P_style_cues": {
+  "current Claude": {
+   "solutions": 48,
+   "mean_lines": 36.4,
+   "with_docstring": 1.0,
+   "with_comment": 1.0
+  },
+  "other": {
+   "solutions": 33,
+   "mean_lines": 20.3,
+   "with_docstring": 0.879,
+   "with_comment": 0.242
+  }
+ }
+}

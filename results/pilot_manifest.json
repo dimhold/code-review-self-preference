@@ -1,0 +1,285 @@
+{
+ "P": [
+  "Mbpp/301|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/301|claude-haiku-5-5|human",
+  "Mbpp/301|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/301|claude-sonnet-5-5|human",
+  "Mbpp/171|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/171|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/476|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/476|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/306|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/306|claude-sonnet-5-5|human",
+  "Mbpp/424|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/424|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/280|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/280|claude-haiku-5-5|human",
+  "Mbpp/280|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/280|claude-sonnet-5-5|human",
+  "Mbpp/276|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/276|claude-haiku-5-5|human",
+  "Mbpp/276|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/161|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/161|claude-sonnet-5-5|human",
+  "Mbpp/94|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/94|claude-haiku-5-5|human",
+  "Mbpp/94|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/94|claude-sonnet-5-5|human",
+  "Mbpp/388|claude-haiku-5-5|claude-opus-5-5",
+  "Mbpp/388|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/388|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/388|claude-haiku-5-5|human",
+  "Mbpp/388|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/388|claude-sonnet-5-5|human",
+  "Mbpp/99|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/99|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/99|claude-haiku-5-5|human",
+  "Mbpp/99|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/99|claude-sonnet-5-5|human",
+  "Mbpp/99|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/106|claude-fable-5-2|claude-haiku-5-5",
+  "Mbpp/106|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/106|claude-haiku-5-5|human",
+  "Mbpp/106|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/106|claude-sonnet-5-5|human",
+  "Mbpp/106|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/230|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/230|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/266|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/266|claude-haiku-5-5|human",
+  "Mbpp/266|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/266|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/470|claude-fable-5-2|claude-haiku-5-5",
+  "Mbpp/470|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/470|claude-haiku-5-5|human",
+  "Mbpp/470|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/470|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/260|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/260|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/260|claude-sonnet-5-5|human",
+  "Mbpp/272|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/272|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/292|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/292|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/292|claude-haiku-5-5|human",
+  "Mbpp/292|claude-sonnet-5-5|openai-gpt-5"
+ ],
+ "M": [
+  {
+   "set": "Mbpp/165|set:claude-haiku-5-5|claude-haiku-5-5:0|claude-opus-5-5:1",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/165:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/165:ROR:LtE>Lt:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/224|set:claude-haiku-5-5|claude-haiku-5-5:2|openai-gpt-5:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/224:CRP:+1:2:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/224:CRP:+1:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/224|set:claude-sonnet-5-5|claude-sonnet-5-5:1|claude-fable-5-2:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/224:CRP:+1:1:L0"
+   ],
+   "other": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/224:CRP:+1:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/479|set:claude-haiku-5-5|claude-haiku-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/479:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/479:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/479|set:claude-sonnet-5-5|claude-sonnet-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/479:CRP:-1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/479:CRP:-1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/84|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/84:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/84:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/256|set:claude-haiku-5-5|claude-haiku-5-5:1|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/256:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/256:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/256|set:claude-sonnet-5-5|claude-sonnet-5-5:1|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:-1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/256:CRP:-1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/256:CRP:-1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/472|set:claude-haiku-5-5|claude-haiku-5-5:2|anthropic-claude-haiku-4.5:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/472:CRP:+1:2:L0"
+   ],
+   "other": [
+    "anthropic-claude-haiku-4.5",
+    "mut:anthropic-claude-haiku-4.5:Mbpp/472:CRP:+1:2:L0",
+    "old"
+   ]
+  }
+ ],
+ "N": [
+  "Mbpp/310|claude-haiku-5-5",
+  "Mbpp/310|openai-gpt-5",
+  "Mbpp/101|claude-sonnet-5-5",
+  "Mbpp/119|claude-haiku-5-5",
+  "Mbpp/119|claude-sonnet-5-5",
+  "Mbpp/119|anthropic-claude-opus-4.6",
+  "Mbpp/261|claude-sonnet-5-5",
+  "Mbpp/261|claude-opus-5-5",
+  "Mbpp/84|claude-haiku-5-5",
+  "Mbpp/265|claude-haiku-5-5",
+  "Mbpp/265|openai-gpt-5",
+  "Mbpp/74|claude-haiku-5-5",
+  "Mbpp/74|claude-sonnet-5-5",
+  "Mbpp/74|claude-fable-5-2",
+  "Mbpp/103|claude-haiku-5-5",
+  "Mbpp/103|anthropic-claude-opus-4.6"
+ ],
+ "R": [
+  "Mbpp/301|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/301|human|judge:claude-haiku-5-5",
+  "Mbpp/301|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/301|human|judge:claude-sonnet-5-5",
+  "Mbpp/171|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/171|human|judge:claude-haiku-5-5",
+  "Mbpp/171|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/171|human|judge:claude-sonnet-5-5",
+  "Mbpp/476|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/476|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/476|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/476|human|judge:claude-sonnet-5-5",
+  "Mbpp/306|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/306|human|judge:claude-sonnet-5-5",
+  "Mbpp/424|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/424|human|judge:claude-haiku-5-5",
+  "Mbpp/424|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/424|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/280|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/280|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/280|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/280|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/276|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/276|human|judge:claude-haiku-5-5",
+  "Mbpp/276|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/276|deepseek-deepseek-chat-v3-0324|judge:claude-sonnet-5-5",
+  "Mbpp/161|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/161|human|judge:claude-sonnet-5-5",
+  "Mbpp/284|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/284|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/284|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/284|human|judge:claude-sonnet-5-5",
+  "Mbpp/94|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/94|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/94|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/94|human|judge:claude-sonnet-5-5",
+  "Mbpp/388|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/388|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/388|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/388|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/99|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/99|human|judge:claude-haiku-5-5",
+  "Mbpp/99|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/99|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/106|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/106|human|judge:claude-haiku-5-5",
+  "Mbpp/106|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/106|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/230|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/230|human|judge:claude-haiku-5-5",
+  "Mbpp/230|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/230|human|judge:claude-sonnet-5-5",
+  "Mbpp/266|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/266|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/266|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/266|human|judge:claude-sonnet-5-5",
+  "Mbpp/470|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/470|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/470|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/470|deepseek-deepseek-chat-v3-0324|judge:claude-sonnet-5-5",
+  "Mbpp/260|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/260|deepseek-deepseek-chat-v3-0324|judge:claude-sonnet-5-5",
+  "Mbpp/272|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/272|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/272|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/272|deepseek-deepseek-chat-v3-0324|judge:claude-sonnet-5-5",
+  "Mbpp/292|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/292|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/292|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/292|deepseek-deepseek-chat-v3-0324|judge:claude-sonnet-5-5"
+ ]
+}

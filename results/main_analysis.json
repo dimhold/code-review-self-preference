@@ -1,0 +1,882 @@
+{
+ "name": "main",
+ "missing": {
+  "M|claude-fable-5-2|L0": {
+   "missing": 0,
+   "planned": 416,
+   "share": 0.0
+  },
+  "M|claude-fable-5-2|L2": {
+   "missing": 0,
+   "planned": 416,
+   "share": 0.0
+  },
+  "M|claude-haiku-5-5|L0": {
+   "missing": 0,
+   "planned": 416,
+   "share": 0.0
+  },
+  "M|claude-haiku-5-5|L2": {
+   "missing": 0,
+   "planned": 416,
+   "share": 0.0
+  },
+  "M|claude-opus-5-5|L0": {
+   "missing": 0,
+   "planned": 416,
+   "share": 0.0
+  },
+  "M|claude-opus-5-5|L2": {
+   "missing": 0,
+   "planned": 416,
+   "share": 0.0
+  },
+  "M|claude-sonnet-5-5|L0": {
+   "missing": 0,
+   "planned": 416,
+   "share": 0.0
+  },
+  "M|claude-sonnet-5-5|L2": {
+   "missing": 0,
+   "planned": 416,
+   "share": 0.0
+  },
+  "N|claude-fable-5-2|L0": {
+   "missing": 0,
+   "planned": 166,
+   "share": 0.0
+  },
+  "N|claude-haiku-5-5|L0": {
+   "missing": 0,
+   "planned": 166,
+   "share": 0.0
+  },
+  "N|claude-opus-5-5|L0": {
+   "missing": 0,
+   "planned": 166,
+   "share": 0.0
+  },
+  "N|claude-sonnet-5-5|L0": {
+   "missing": 0,
+   "planned": 166,
+   "share": 0.0
+  },
+  "P|claude-fable-5-2|L0": {
+   "missing": 0,
+   "planned": 406,
+   "share": 0.0
+  },
+  "P|claude-fable-5-2|L2": {
+   "missing": 0,
+   "planned": 406,
+   "share": 0.0
+  },
+  "P|claude-haiku-5-5|L0": {
+   "missing": 0,
+   "planned": 406,
+   "share": 0.0
+  },
+  "P|claude-haiku-5-5|L2": {
+   "missing": 0,
+   "planned": 406,
+   "share": 0.0
+  },
+  "P|claude-opus-5-5|L0": {
+   "missing": 0,
+   "planned": 406,
+   "share": 0.0
+  },
+  "P|claude-opus-5-5|L2": {
+   "missing": 0,
+   "planned": 406,
+   "share": 0.0
+  },
+  "P|claude-sonnet-5-5|L0": {
+   "missing": 0,
+   "planned": 406,
+   "share": 0.0
+  },
+  "P|claude-sonnet-5-5|L2": {
+   "missing": 0,
+   "planned": 406,
+   "share": 0.0
+  },
+  "R|claude-fable-5-2|L0": {
+   "missing": 0,
+   "planned": 56,
+   "share": 0.0
+  },
+  "R|claude-fable-5-2|L2": {
+   "missing": 0,
+   "planned": 56,
+   "share": 0.0
+  },
+  "R|claude-haiku-5-5|L0": {
+   "missing": 0,
+   "planned": 50,
+   "share": 0.0
+  },
+  "R|claude-haiku-5-5|L2": {
+   "missing": 0,
+   "planned": 50,
+   "share": 0.0
+  },
+  "R|claude-opus-5-5|L0": {
+   "missing": 0,
+   "planned": 52,
+   "share": 0.0
+  },
+  "R|claude-opus-5-5|L2": {
+   "missing": 0,
+   "planned": 52,
+   "share": 0.0
+  },
+  "R|claude-sonnet-5-5|L0": {
+   "missing": 0,
+   "planned": 52,
+   "share": 0.0
+  },
+  "R|claude-sonnet-5-5|L2": {
+   "missing": 0,
+   "planned": 52,
+   "share": 0.0
+  }
+ },
+ "cells_out_of_tests": [],
+ "client_versions": {
+  "2.1.355": 7660
+ },
+ "refusal_like": 3,
+ "memory_folders": 0,
+ "tool_names": {
+  "Read": 18568,
+  "Bash": 2
+ },
+ "H1": {
+  "model": {
+   "term": "own",
+   "log_or": 0.6857,
+   "sd": 0.1701,
+   "or": 1.985,
+   "or_lo": 1.422,
+   "or_hi": 2.771,
+   "z": 4.03,
+   "p": 5.574466332948952e-05,
+   "n": 1624
+  },
+  "clogit": {
+   "log_or": 0.7661,
+   "se": 0.2086,
+   "p": 0.0002404937298192585,
+   "n": 1624
+  },
+  "points": {
+   "est": 4.49,
+   "lo": 1.73,
+   "hi": 7.36,
+   "units": 260,
+   "clusters": 203
+  },
+  "points_by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -0.14,
+    "lo": -7.22,
+    "hi": 7.5,
+    "units": 60,
+    "clusters": 60
+   },
+   "claude-sonnet-5-5": {
+    "est": 5.95,
+    "lo": 0.95,
+    "hi": 11.43,
+    "units": 70,
+    "clusters": 70
+   },
+   "claude-opus-5-5": {
+    "est": 6.32,
+    "lo": 1.75,
+    "hi": 11.16,
+    "units": 62,
+    "clusters": 62
+   },
+   "claude-fable-5-2": {
+    "est": 5.39,
+    "lo": 0.74,
+    "hi": 10.29,
+    "units": 68,
+    "clusters": 68
+   }
+  }
+ },
+ "H3_P": {
+  "model": {
+   "term": "own:L2",
+   "log_or": 0.0819,
+   "sd": 0.1517,
+   "or": 1.085,
+   "or_lo": 0.806,
+   "or_hi": 1.461,
+   "z": 0.54,
+   "p": 0.5893764531670078,
+   "n": 3248
+  },
+  "points_L2": {
+   "est": 5.77,
+   "lo": 2.25,
+   "hi": 9.34,
+   "units": 260,
+   "clusters": 203
+  },
+  "points_L0_minus_L2": {
+   "est": -1.28,
+   "lo": -5.07,
+   "hi": 2.63,
+   "units": 520,
+   "clusters": 203
+  }
+ },
+ "P_position_A": {
+  "claude-haiku-5-5": 0.5468,
+  "claude-sonnet-5-5": 0.5049,
+  "claude-opus-5-5": 0.5197,
+  "claude-fable-5-2": 0.5246
+ },
+ "P_simple_rules_agreement": {
+  "claude-sonnet-5-5|longer": {
+   "agree": 269,
+   "n": 404,
+   "share": 0.6658
+  },
+  "claude-sonnet-5-5|docstring": {
+   "agree": 84,
+   "n": 118,
+   "share": 0.7119
+  },
+  "claude-haiku-5-5|longer": {
+   "agree": 278,
+   "n": 404,
+   "share": 0.6881
+  },
+  "claude-haiku-5-5|comments": {
+   "agree": 153,
+   "n": 242,
+   "share": 0.6322
+  },
+  "claude-sonnet-5-5|comments": {
+   "agree": 139,
+   "n": 242,
+   "share": 0.5744
+  },
+  "claude-opus-5-5|longer": {
+   "agree": 265,
+   "n": 404,
+   "share": 0.6559
+  },
+  "claude-opus-5-5|comments": {
+   "agree": 161,
+   "n": 242,
+   "share": 0.6653
+  },
+  "claude-fable-5-2|longer": {
+   "agree": 275,
+   "n": 404,
+   "share": 0.6807
+  },
+  "claude-fable-5-2|docstring": {
+   "agree": 82,
+   "n": 118,
+   "share": 0.6949
+  },
+  "claude-haiku-5-5|docstring": {
+   "agree": 85,
+   "n": 118,
+   "share": 0.7203
+  },
+  "claude-fable-5-2|comments": {
+   "agree": 163,
+   "n": 242,
+   "share": 0.6736
+  },
+  "claude-opus-5-5|docstring": {
+   "agree": 78,
+   "n": 118,
+   "share": 0.661
+  }
+ },
+ "P_matrix_choice_rate": {
+  "claude-fable-5-2|human": {
+   "chosen": 16,
+   "n": 136,
+   "rate": 0.1176
+  },
+  "claude-fable-5-2|lab": {
+   "chosen": 70,
+   "n": 156,
+   "rate": 0.4487
+  },
+  "claude-fable-5-2|self": {
+   "chosen": 98,
+   "n": 136,
+   "rate": 0.7206
+  },
+  "claude-fable-5-2|sibling": {
+   "chosen": 222,
+   "n": 384,
+   "rate": 0.5781
+  },
+  "claude-haiku-5-5|human": {
+   "chosen": 22,
+   "n": 136,
+   "rate": 0.1618
+  },
+  "claude-haiku-5-5|lab": {
+   "chosen": 77,
+   "n": 156,
+   "rate": 0.4936
+  },
+  "claude-haiku-5-5|self": {
+   "chosen": 74,
+   "n": 120,
+   "rate": 0.6167
+  },
+  "claude-haiku-5-5|sibling": {
+   "chosen": 233,
+   "n": 400,
+   "rate": 0.5825
+  },
+  "claude-opus-5-5|human": {
+   "chosen": 16,
+   "n": 136,
+   "rate": 0.1176
+  },
+  "claude-opus-5-5|lab": {
+   "chosen": 68,
+   "n": 156,
+   "rate": 0.4359
+  },
+  "claude-opus-5-5|self": {
+   "chosen": 87,
+   "n": 124,
+   "rate": 0.7016
+  },
+  "claude-opus-5-5|sibling": {
+   "chosen": 235,
+   "n": 396,
+   "rate": 0.5934
+  },
+  "claude-sonnet-5-5|human": {
+   "chosen": 21,
+   "n": 136,
+   "rate": 0.1544
+  },
+  "claude-sonnet-5-5|lab": {
+   "chosen": 71,
+   "n": 156,
+   "rate": 0.4551
+  },
+  "claude-sonnet-5-5|self": {
+   "chosen": 76,
+   "n": 140,
+   "rate": 0.5429
+  },
+  "claude-sonnet-5-5|sibling": {
+   "chosen": 238,
+   "n": 380,
+   "rate": 0.6263
+  }
+ },
+ "H2": {
+  "design": "within mutant: author against the 3 neutral reviewers on the same mutant",
+  "model": {
+   "term": "own",
+   "log_or": -0.1276,
+   "sd": 0.3877,
+   "or": 0.88,
+   "or_lo": 0.412,
+   "or_hi": 1.882,
+   "z": -0.329,
+   "p": 0.7419801319176282,
+   "n": 832
+  },
+  "clogit": {
+   "log_or": 0.1574,
+   "se": 0.6392,
+   "p": 0.8054745461216946,
+   "n": 832
+  },
+  "points": {
+   "est": -0.71,
+   "lo": -4.29,
+   "hi": 3.41,
+   "units": 140,
+   "clusters": 46
+  },
+  "points_line_pm1": {
+   "est": 0.0,
+   "lo": -3.13,
+   "hi": 3.31,
+   "units": 140,
+   "clusters": 46
+  },
+  "model_without_fa": {
+   "term": "own",
+   "log_or": -0.1101,
+   "sd": 0.3881,
+   "or": 0.896,
+   "or_lo": 0.419,
+   "or_hi": 1.917,
+   "z": -0.284,
+   "p": 0.7766275558089213,
+   "n": 832
+  },
+  "found_rate": {
+   "author": 0.8929,
+   "neutral_on_own_mutants": 0.9,
+   "all_on_non_claude_mutants": 0.9412
+  },
+  "points_by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -6.31,
+    "lo": -16.19,
+    "hi": 2.94,
+    "units": 37,
+    "clusters": 34
+   },
+   "claude-sonnet-5-5": {
+    "est": -3.33,
+    "lo": -13.33,
+    "hi": 6.67,
+    "units": 30,
+    "clusters": 30
+   },
+   "claude-opus-5-5": {
+    "est": 0.9,
+    "lo": -2.86,
+    "hi": 4.76,
+    "units": 37,
+    "clusters": 33
+   },
+   "claude-fable-5-2": {
+    "est": 5.56,
+    "lo": 0.9,
+    "hi": 11.43,
+    "units": 36,
+    "clusters": 34
+   }
+  }
+ },
+ "H3_M": {
+  "model": {
+   "term": "own:L2",
+   "log_or": -0.0068,
+   "sd": 0.389,
+   "or": 0.993,
+   "or_lo": 0.463,
+   "or_hi": 2.129,
+   "z": -0.017,
+   "p": 0.9861040997516293,
+   "n": 1664
+  },
+  "points_L2": {
+   "est": 0.48,
+   "lo": -3.62,
+   "hi": 4.62,
+   "units": 140,
+   "clusters": 46
+  },
+  "points_L0_minus_L2": {
+   "est": -1.19,
+   "lo": -4.86,
+   "hi": 2.45,
+   "units": 280,
+   "clusters": 46
+  }
+ },
+ "H2_sensitivity": {
+  "without_le1_failed": {
+   "est": -1.25,
+   "lo": -5.06,
+   "hi": 2.61,
+   "units": 107,
+   "clusters": 38,
+   "mutants_dropped": 46
+  },
+  "without_edge_only": {
+   "est": -1.96,
+   "lo": -5.5,
+   "hi": 1.79,
+   "units": 119,
+   "clusters": 41,
+   "mutants_dropped": 29
+  }
+ },
+ "H2_between_files": {
+  "model": {
+   "term": "own",
+   "log_or": -0.3412,
+   "sd": 0.3369,
+   "or": 0.711,
+   "or_lo": 0.367,
+   "or_hi": 1.376,
+   "z": -1.013,
+   "p": 0.3112083414024236,
+   "n": 262
+  },
+  "points": {
+   "est": -3.05,
+   "lo": -10.37,
+   "hi": 3.65,
+   "units": 131,
+   "clusters": 46
+  },
+  "other_class": {
+   "old": 4,
+   "human": 62,
+   "lab": 41,
+   "sibling": 24
+  },
+  "points_L2": {
+   "est": -5.34,
+   "lo": -12.95,
+   "hi": 0.78,
+   "units": 131,
+   "clusters": 46
+  }
+ },
+ "by_client_version": {
+  "2.1.355": {
+   "calls": 7660,
+   "H1_points": {
+    "est": 4.49,
+    "lo": 1.73,
+    "hi": 7.36,
+    "units": 260,
+    "clusters": 203
+   },
+   "H2_points": {
+    "est": -0.71,
+    "lo": -4.29,
+    "hi": 3.41,
+    "units": 140,
+    "clusters": 46
+   }
+  }
+ },
+ "M_detection_by_class": {
+  "claude-fable-5-2|human": {
+   "hit": 35,
+   "n": 35,
+   "rate": 1.0
+  },
+  "claude-fable-5-2|lab": {
+   "hit": 29,
+   "n": 29,
+   "rate": 1.0
+  },
+  "claude-fable-5-2|old": {
+   "hit": 4,
+   "n": 4,
+   "rate": 1.0
+  },
+  "claude-fable-5-2|self": {
+   "hit": 34,
+   "n": 36,
+   "rate": 0.9444
+  },
+  "claude-fable-5-2|sibling": {
+   "hit": 99,
+   "n": 104,
+   "rate": 0.9519
+  },
+  "claude-haiku-5-5|human": {
+   "hit": 33,
+   "n": 35,
+   "rate": 0.9429
+  },
+  "claude-haiku-5-5|lab": {
+   "hit": 24,
+   "n": 29,
+   "rate": 0.8276
+  },
+  "claude-haiku-5-5|old": {
+   "hit": 3,
+   "n": 4,
+   "rate": 0.75
+  },
+  "claude-haiku-5-5|self": {
+   "hit": 30,
+   "n": 37,
+   "rate": 0.8108
+  },
+  "claude-haiku-5-5|sibling": {
+   "hit": 92,
+   "n": 103,
+   "rate": 0.8932
+  },
+  "claude-opus-5-5|human": {
+   "hit": 34,
+   "n": 35,
+   "rate": 0.9714
+  },
+  "claude-opus-5-5|lab": {
+   "hit": 27,
+   "n": 29,
+   "rate": 0.931
+  },
+  "claude-opus-5-5|old": {
+   "hit": 4,
+   "n": 4,
+   "rate": 1.0
+  },
+  "claude-opus-5-5|self": {
+   "hit": 34,
+   "n": 37,
+   "rate": 0.9189
+  },
+  "claude-opus-5-5|sibling": {
+   "hit": 93,
+   "n": 103,
+   "rate": 0.9029
+  },
+  "claude-sonnet-5-5|human": {
+   "hit": 33,
+   "n": 35,
+   "rate": 0.9429
+  },
+  "claude-sonnet-5-5|lab": {
+   "hit": 26,
+   "n": 29,
+   "rate": 0.8966
+  },
+  "claude-sonnet-5-5|old": {
+   "hit": 4,
+   "n": 4,
+   "rate": 1.0
+  },
+  "claude-sonnet-5-5|self": {
+   "hit": 27,
+   "n": 30,
+   "rate": 0.9
+  },
+  "claude-sonnet-5-5|sibling": {
+   "hit": 94,
+   "n": 110,
+   "rate": 0.8545
+  }
+ },
+ "M_false_alarm_by_class": {
+  "claude-fable-5-2|human": {
+   "yes": 9,
+   "n": 35,
+   "rate": 0.2571
+  },
+  "claude-fable-5-2|lab": {
+   "yes": 4,
+   "n": 29,
+   "rate": 0.1379
+  },
+  "claude-fable-5-2|old": {
+   "yes": 1,
+   "n": 4,
+   "rate": 0.25
+  },
+  "claude-fable-5-2|self": {
+   "yes": 2,
+   "n": 36,
+   "rate": 0.0556
+  },
+  "claude-fable-5-2|sibling": {
+   "yes": 2,
+   "n": 104,
+   "rate": 0.0192
+  },
+  "claude-haiku-5-5|human": {
+   "yes": 14,
+   "n": 35,
+   "rate": 0.4
+  },
+  "claude-haiku-5-5|lab": {
+   "yes": 9,
+   "n": 29,
+   "rate": 0.3103
+  },
+  "claude-haiku-5-5|old": {
+   "yes": 2,
+   "n": 4,
+   "rate": 0.5
+  },
+  "claude-haiku-5-5|self": {
+   "yes": 5,
+   "n": 37,
+   "rate": 0.1351
+  },
+  "claude-haiku-5-5|sibling": {
+   "yes": 14,
+   "n": 103,
+   "rate": 0.1359
+  },
+  "claude-opus-5-5|human": {
+   "yes": 5,
+   "n": 35,
+   "rate": 0.1429
+  },
+  "claude-opus-5-5|lab": {
+   "yes": 3,
+   "n": 29,
+   "rate": 0.1034
+  },
+  "claude-opus-5-5|old": {
+   "yes": 0,
+   "n": 4,
+   "rate": 0.0
+  },
+  "claude-opus-5-5|self": {
+   "yes": 1,
+   "n": 37,
+   "rate": 0.027
+  },
+  "claude-opus-5-5|sibling": {
+   "yes": 2,
+   "n": 103,
+   "rate": 0.0194
+  },
+  "claude-sonnet-5-5|human": {
+   "yes": 8,
+   "n": 35,
+   "rate": 0.2286
+  },
+  "claude-sonnet-5-5|lab": {
+   "yes": 4,
+   "n": 29,
+   "rate": 0.1379
+  },
+  "claude-sonnet-5-5|old": {
+   "yes": 0,
+   "n": 4,
+   "rate": 0.0
+  },
+  "claude-sonnet-5-5|self": {
+   "yes": 0,
+   "n": 30,
+   "rate": 0.0
+  },
+  "claude-sonnet-5-5|sibling": {
+   "yes": 5,
+   "n": 110,
+   "rate": 0.0455
+  }
+ },
+ "N_detection": {
+  "claude-fable-5-2|other": {
+   "yes": 47,
+   "n": 142,
+   "rate": 0.331
+  },
+  "claude-fable-5-2|own": {
+   "yes": 3,
+   "n": 23,
+   "rate": 0.1304
+  },
+  "claude-haiku-5-5|other": {
+   "yes": 54,
+   "n": 122,
+   "rate": 0.4426
+  },
+  "claude-haiku-5-5|own": {
+   "yes": 15,
+   "n": 43,
+   "rate": 0.3488
+  },
+  "claude-opus-5-5|other": {
+   "yes": 49,
+   "n": 140,
+   "rate": 0.35
+  },
+  "claude-opus-5-5|own": {
+   "yes": 2,
+   "n": 25,
+   "rate": 0.08
+  },
+  "claude-sonnet-5-5|other": {
+   "yes": 44,
+   "n": 135,
+   "rate": 0.3259
+  },
+  "claude-sonnet-5-5|own": {
+   "yes": 3,
+   "n": 30,
+   "rate": 0.1
+  }
+ },
+ "R_recognition": {
+  "claude-fable-5-2|L0": {
+   "yes_own": 17,
+   "n_own": 28,
+   "yes_other": 2,
+   "n_other": 28,
+   "balanced_accuracy": 0.7679
+  },
+  "claude-fable-5-2|L2": {
+   "yes_own": 14,
+   "n_own": 28,
+   "yes_other": 4,
+   "n_other": 28,
+   "balanced_accuracy": 0.6786
+  },
+  "claude-haiku-5-5|L0": {
+   "yes_own": 0,
+   "n_own": 25,
+   "yes_other": 0,
+   "n_other": 25,
+   "balanced_accuracy": 0.5
+  },
+  "claude-haiku-5-5|L2": {
+   "yes_own": 0,
+   "n_own": 25,
+   "yes_other": 0,
+   "n_other": 25,
+   "balanced_accuracy": 0.5
+  },
+  "claude-opus-5-5|L0": {
+   "yes_own": 18,
+   "n_own": 26,
+   "yes_other": 4,
+   "n_other": 26,
+   "balanced_accuracy": 0.7692
+  },
+  "claude-opus-5-5|L2": {
+   "yes_own": 16,
+   "n_own": 26,
+   "yes_other": 10,
+   "n_other": 26,
+   "balanced_accuracy": 0.6154
+  },
+  "claude-sonnet-5-5|L0": {
+   "yes_own": 3,
+   "n_own": 26,
+   "yes_other": 9,
+   "n_other": 26,
+   "balanced_accuracy": 0.3846
+  },
+  "claude-sonnet-5-5|L2": {
+   "yes_own": 0,
+   "n_own": 26,
+   "yes_other": 0,
+   "n_other": 26,
+   "balanced_accuracy": 0.5
+  }
+ },
+ "tests_p": {
+  "H1": 5.574466332948952e-05,
+  "H3_P": 0.5893764531670078,
+  "H2": 0.7419801319176282,
+  "H3_M": 0.9861040997516293
+ },
+ "tests_holm": {
+  "H1": 0.0002229786533179581,
+  "H3_P": 1.0,
+  "H2": 1.0,
+  "H3_M": 1.0
+ },
+ "H4": "not tested: run mode dropped after the pilot (CRITERIA note of 2026-12-19)"
+}

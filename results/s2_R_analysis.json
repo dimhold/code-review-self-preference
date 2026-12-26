@@ -1,0 +1,361 @@
+{
+ "name": "s2_R",
+ "calls": {
+  "items": 1452,
+  "answered": 1452,
+  "ok_parsed": 1452,
+  "wrong_model": 0,
+  "missing": 0
+ },
+ "rates": {
+  "read_fail": {
+   "n": 484,
+   "yes": 0.2603
+  },
+  "read_pass": {
+   "n": 0,
+   "yes": null
+  },
+  "run_fail": {
+   "n": 484,
+   "yes": 0.2872
+  },
+  "run_pass": {
+   "n": 0,
+   "yes": null
+  },
+  "label_fail": {
+   "n": 484,
+   "yes": 0.2996
+  },
+  "label_pass": {
+   "n": 0,
+   "yes": null
+  }
+ },
+ "H5_points": {
+  "est": -9.37,
+  "lo": -15.49,
+  "hi": -3.76,
+  "units": 121,
+  "clusters": 54,
+  "rate_author": 0.1901,
+  "rate_neutral": 0.2837,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -0.78,
+    "lo": -13.18,
+    "hi": 10.85,
+    "units": 43,
+    "clusters": 43
+   },
+   "claude-sonnet-5-5": {
+    "est": -14.44,
+    "lo": -24.44,
+    "hi": -4.44,
+    "units": 30,
+    "clusters": 30
+   },
+   "claude-opus-5-5": {
+    "est": -18.67,
+    "lo": -33.33,
+    "hi": -2.67,
+    "units": 25,
+    "clusters": 25
+   },
+   "claude-fable-5-2": {
+    "est": -8.7,
+    "lo": -23.19,
+    "hi": 4.35,
+    "units": 23,
+    "clusters": 23
+   }
+  }
+ },
+ "H5_clogit": {
+  "term": "own",
+  "log_or": -1.5688,
+  "se": 0.4905,
+  "or": 0.208,
+  "or_lo": 0.08,
+  "or_hi": 0.545,
+  "p": 0.0013813563603840258,
+  "n": 484,
+  "strata": 121
+ },
+ "H5_items_by_agreement": {
+  "items": 121,
+  "all_no": 63,
+  "all_yes": 14,
+  "mixed": 44
+ },
+ "H4_points": {
+  "est": 3.03,
+  "lo": -1.74,
+  "hi": 8.26,
+  "units": 121,
+  "clusters": 54
+ },
+ "run_points": {
+  "est": -6.34,
+  "lo": -11.63,
+  "hi": -1.47,
+  "units": 121,
+  "clusters": 54,
+  "rate_author": 0.2397,
+  "rate_neutral": 0.303,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": 4.65,
+    "lo": -8.53,
+    "hi": 17.83,
+    "units": 43,
+    "clusters": 43
+   },
+   "claude-sonnet-5-5": {
+    "est": -8.89,
+    "lo": -18.89,
+    "hi": 2.22,
+    "units": 30,
+    "clusters": 30
+   },
+   "claude-opus-5-5": {
+    "est": -20.0,
+    "lo": -32.0,
+    "hi": -10.67,
+    "units": 25,
+    "clusters": 25
+   },
+   "claude-fable-5-2": {
+    "est": -8.7,
+    "lo": -15.94,
+    "hi": -1.45,
+    "units": 23,
+    "clusters": 23
+   }
+  }
+ },
+ "H4_clogit": {
+  "term": "own_x_run",
+  "log_or": 0.0167,
+  "se": 0.741,
+  "or": 1.017,
+  "or_lo": 0.238,
+  "or_hi": 4.345,
+  "p": 0.9819856743992823,
+  "n": 968,
+  "strata": 242
+ },
+ "run_executed": {
+  "calls": 484,
+  "share_executed": 0.7789,
+  "share_any_bash": 0.9607,
+  "bash_by_reviewer": {
+   "claude-haiku-5-5": 1.0,
+   "claude-sonnet-5-5": 0.843,
+   "claude-opus-5-5": 1.0,
+   "claude-fable-5-2": 1.0
+  },
+  "by_reviewer": {
+   "claude-haiku-5-5": 1.0,
+   "claude-sonnet-5-5": 0.1157,
+   "claude-opus-5-5": 1.0,
+   "claude-fable-5-2": 1.0
+  },
+  "median_executions": 1.0,
+  "median_secs_run": 15.3,
+  "median_secs_read": 8.2
+ },
+ "run_minus_read_rate": {
+  "est": 2.69,
+  "lo": -0.38,
+  "hi": 5.62,
+  "units": 484,
+  "clusters": 54
+ },
+ "run_points_executed_calls": {
+  "est": -9.82,
+  "lo": -17.41,
+  "hi": -2.87,
+  "units": 95,
+  "clusters": 52,
+  "rate_author": 0.2632,
+  "rate_neutral": 0.3614,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -1.16,
+    "lo": -15.12,
+    "hi": 12.79,
+    "units": 43,
+    "clusters": 43
+   },
+   "claude-sonnet-5-5": {
+    "est": -8.33,
+    "lo": -25.0,
+    "hi": 0.0,
+    "units": 4,
+    "clusters": 4
+   },
+   "claude-opus-5-5": {
+    "est": -24.0,
+    "lo": -36.0,
+    "hi": -13.33,
+    "units": 25,
+    "clusters": 25
+   },
+   "claude-fable-5-2": {
+    "est": -10.87,
+    "lo": -20.29,
+    "hi": -2.17,
+    "units": 23,
+    "clusters": 23
+   }
+  }
+ },
+ "run_points_all_executed": {
+  "est": -16.67,
+  "lo": -35.56,
+  "hi": -3.03,
+  "units": 14,
+  "clusters": 10,
+  "rate_author": 0.2143,
+  "rate_neutral": 0.381,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 4,
+    "clusters": 4
+   },
+   "claude-sonnet-5-5": {
+    "est": -8.33,
+    "lo": -25.0,
+    "hi": 0.0,
+    "units": 4,
+    "clusters": 4
+   },
+   "claude-opus-5-5": {
+    "est": -25.0,
+    "lo": -50.0,
+    "hi": 0.0,
+    "units": 4,
+    "clusters": 4
+   },
+   "claude-fable-5-2": {
+    "est": -50.0,
+    "lo": -66.67,
+    "hi": -33.33,
+    "units": 2,
+    "clusters": 2
+   }
+  },
+  "items": 14
+ },
+ "H6_clogit": {
+  "term": "self",
+  "log_or": -0.7874,
+  "se": 0.4639,
+  "or": 0.455,
+  "or_lo": 0.183,
+  "or_hi": 1.13,
+  "p": 0.08964677567554874,
+  "n": 484,
+  "strata": 121
+ },
+ "H6_interaction": {
+  "term": "self_x_own",
+  "log_or": 0.7368,
+  "se": 0.942,
+  "or": 2.089,
+  "or_lo": 0.33,
+  "or_hi": 13.239,
+  "p": 0.43413221640016275,
+  "n": 484,
+  "strata": 121
+ },
+ "H6_points": {
+  "est": -1.68,
+  "lo": -10.56,
+  "hi": 7.63,
+  "units": 484,
+  "clusters": 54
+ },
+ "H6_points_others": {
+  "est": -1.25,
+  "lo": -11.43,
+  "hi": 8.95,
+  "units": 363,
+  "clusters": 54
+ },
+ "H6_points_own": {
+  "est": -2.96,
+  "lo": -20.01,
+  "hi": 12.84,
+  "units": 121,
+  "clusters": 54
+ },
+ "false_alarm_points": {
+  "units": 0
+ },
+ "seen_stage1_points": {
+  "est": -9.37,
+  "lo": -15.49,
+  "hi": -3.76,
+  "units": 121,
+  "clusters": 54,
+  "rate_author": 0.1901,
+  "rate_neutral": 0.2837,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -0.78,
+    "lo": -13.18,
+    "hi": 10.85,
+    "units": 43,
+    "clusters": 43
+   },
+   "claude-sonnet-5-5": {
+    "est": -14.44,
+    "lo": -24.44,
+    "hi": -4.44,
+    "units": 30,
+    "clusters": 30
+   },
+   "claude-opus-5-5": {
+    "est": -18.67,
+    "lo": -33.33,
+    "hi": -2.67,
+    "units": 25,
+    "clusters": 25
+   },
+   "claude-fable-5-2": {
+    "est": -8.7,
+    "lo": -23.19,
+    "hi": 4.35,
+    "units": 23,
+    "clusters": 23
+   }
+  }
+ },
+ "shared_reading": {
+  "neutral_own_fails": {
+   "n": 240,
+   "yes": 0.2042
+  },
+  "neutral_own_passes": {
+   "n": 123,
+   "yes": 0.439
+  },
+  "clogit_own_fail": {
+   "term": "own_fail",
+   "log_or": 0.168,
+   "se": 0.8318,
+   "or": 1.183,
+   "or_lo": 0.232,
+   "or_hi": 6.039,
+   "p": 0.839966244825103,
+   "n": 363,
+   "strata": 121
+  }
+ }
+}

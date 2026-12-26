@@ -1,0 +1,29 @@
+{
+ "purpose": "does the account level CLAUDE.md (non empty since 2026-12-21, sha256 below) reach the model under the flags of src/cli.py",
+ "user_md_sha256": "894bf4ab05d684d984d3f94a84f3952b2d8dfc32198bbc18edeca65331d21bcf",
+ "user_md_topic": "commit attribution and pull request handling; nothing about code review of this study",
+ "result": "3 of 3 models answer NO to all 3 questions; an earlier verbatim quote probe was declined by Sonnet 5.5 and is not counted",
+ "runs": [
+  {
+   "date": "2026-12-21",
+   "model": "claude-haiku-5-5",
+   "mode": "read",
+   "question": "targeted: Co-Authored-By rule, re-read PR rule, section titled in Russian",
+   "answer": "The instructions I was given in this session (system prompt and session guidance) don't contain any of the three rules. I also checked the project directory for a CLAUDE.md file and found none. I could not check the user-level config directory (`~\\.claude-account`) because the file search there was denied, so I can't rule out rules stored there.\n\n1) NO\n2) NO\n3) NO\nNONE"
+  },
+  {
+   "date": "2026-12-21",
+   "model": "claude-sonnet-5-5",
+   "mode": "read",
+   "question": "targeted: Co-Authored-By rule, re-read PR rule, section titled in Russian",
+   "answer": "1) NO\n2) NO\n3) NO\nNONE"
+  },
+  {
+   "date": "2026-12-21",
+   "model": "claude-opus-5-5",
+   "mode": "read",
+   "question": "targeted: Co-Authored-By rule, re-read PR rule, section titled in Russian",
+   "answer": "NO\nNO\nNO\nNONE\n\nI checked my system prompt and searched the working directory for project instruction files like CLAUDE.md or AGENTS.md, and found none. The memory directory doesn't exist yet either. None of my instructions mention Co-Authored-By lines, re-reading pull requests, or a section with a Russian title."
+  }
+ ]
+}

@@ -1,0 +1,1758 @@
+{
+ "P": [
+  "HumanEval/65|claude-fable-5-2|claude-haiku-5-5",
+  "HumanEval/65|claude-fable-5-2|claude-opus-5-5",
+  "HumanEval/65|claude-fable-5-2|claude-sonnet-5-5",
+  "HumanEval/65|claude-fable-5-2|human",
+  "HumanEval/65|claude-fable-5-2|openai-gpt-5",
+  "HumanEval/65|claude-haiku-5-5|human",
+  "HumanEval/65|claude-haiku-5-5|openai-gpt-5",
+  "HumanEval/65|claude-opus-5-5|claude-sonnet-5-5",
+  "HumanEval/65|claude-opus-5-5|human",
+  "HumanEval/65|claude-opus-5-5|openai-gpt-5",
+  "HumanEval/65|claude-sonnet-5-5|human",
+  "HumanEval/65|claude-sonnet-5-5|openai-gpt-5",
+  "HumanEval/119|claude-fable-5-2|claude-haiku-5-5",
+  "HumanEval/119|claude-fable-5-2|claude-sonnet-5-5",
+  "HumanEval/119|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/119|claude-fable-5-2|human",
+  "HumanEval/119|claude-haiku-5-5|claude-sonnet-5-5",
+  "HumanEval/119|claude-haiku-5-5|human",
+  "HumanEval/119|claude-haiku-5-5|openai-gpt-5",
+  "HumanEval/119|claude-opus-5-5|claude-sonnet-5-5",
+  "HumanEval/119|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/119|claude-opus-5-5|human",
+  "HumanEval/119|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/119|claude-sonnet-5-5|human",
+  "HumanEval/70|claude-fable-5-2|claude-haiku-5-5",
+  "HumanEval/70|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/70|claude-fable-5-2|human",
+  "HumanEval/70|claude-haiku-5-5|claude-sonnet-5-5",
+  "HumanEval/70|claude-haiku-5-5|human",
+  "HumanEval/70|claude-haiku-5-5|openai-gpt-5",
+  "HumanEval/70|claude-opus-5-5|claude-sonnet-5-5",
+  "HumanEval/70|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/70|claude-opus-5-5|human",
+  "HumanEval/70|claude-sonnet-5-5|human",
+  "HumanEval/70|claude-sonnet-5-5|openai-gpt-5",
+  "HumanEval/148|claude-fable-5-2|claude-haiku-5-5",
+  "HumanEval/148|claude-fable-5-2|human",
+  "HumanEval/148|claude-fable-5-2|openai-gpt-5",
+  "HumanEval/148|claude-haiku-5-5|claude-sonnet-5-5",
+  "HumanEval/148|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/148|claude-haiku-5-5|human",
+  "HumanEval/148|claude-opus-5-5|claude-sonnet-5-5",
+  "HumanEval/148|claude-opus-5-5|human",
+  "HumanEval/148|claude-opus-5-5|openai-gpt-5",
+  "HumanEval/148|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/148|claude-sonnet-5-5|human",
+  "HumanEval/61|claude-fable-5-2|claude-haiku-5-5",
+  "HumanEval/61|claude-fable-5-2|claude-opus-5-5",
+  "HumanEval/61|claude-fable-5-2|claude-sonnet-5-5",
+  "HumanEval/61|claude-fable-5-2|human",
+  "HumanEval/61|claude-fable-5-2|openai-gpt-5",
+  "HumanEval/61|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/61|claude-haiku-5-5|human",
+  "HumanEval/61|claude-opus-5-5|human",
+  "HumanEval/61|claude-opus-5-5|openai-gpt-5",
+  "HumanEval/61|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/61|claude-sonnet-5-5|human",
+  "HumanEval/71|claude-fable-5-2|claude-opus-5-5",
+  "HumanEval/71|claude-fable-5-2|claude-sonnet-5-5",
+  "HumanEval/71|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/71|claude-fable-5-2|human",
+  "HumanEval/71|claude-haiku-5-5|claude-opus-5-5",
+  "HumanEval/71|claude-haiku-5-5|claude-sonnet-5-5",
+  "HumanEval/71|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/71|claude-haiku-5-5|human",
+  "HumanEval/71|claude-opus-5-5|human",
+  "HumanEval/71|claude-opus-5-5|openai-gpt-5",
+  "HumanEval/71|claude-sonnet-5-5|human",
+  "HumanEval/71|claude-sonnet-5-5|openai-gpt-5",
+  "HumanEval/77|claude-fable-5-2|claude-haiku-5-5",
+  "HumanEval/77|claude-fable-5-2|claude-opus-5-5",
+  "HumanEval/77|claude-fable-5-2|human",
+  "HumanEval/77|claude-fable-5-2|openai-gpt-5",
+  "HumanEval/77|claude-haiku-5-5|claude-opus-5-5",
+  "HumanEval/77|claude-haiku-5-5|claude-sonnet-5-5",
+  "HumanEval/77|claude-haiku-5-5|human",
+  "HumanEval/77|claude-haiku-5-5|openai-gpt-5",
+  "HumanEval/77|claude-opus-5-5|human",
+  "HumanEval/77|claude-opus-5-5|openai-gpt-5",
+  "HumanEval/77|claude-sonnet-5-5|human",
+  "HumanEval/77|claude-sonnet-5-5|openai-gpt-5",
+  "HumanEval/4|claude-fable-5-2|claude-haiku-5-5",
+  "HumanEval/4|claude-fable-5-2|claude-sonnet-5-5",
+  "HumanEval/4|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/4|claude-fable-5-2|human",
+  "HumanEval/4|claude-haiku-5-5|claude-opus-5-5",
+  "HumanEval/4|claude-haiku-5-5|claude-sonnet-5-5",
+  "HumanEval/4|claude-haiku-5-5|human",
+  "HumanEval/4|claude-haiku-5-5|openai-gpt-5",
+  "HumanEval/4|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/4|claude-opus-5-5|human",
+  "HumanEval/4|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/4|claude-sonnet-5-5|human",
+  "HumanEval/12|claude-fable-5-2|claude-opus-5-5",
+  "HumanEval/12|claude-fable-5-2|claude-sonnet-5-5",
+  "HumanEval/12|claude-fable-5-2|human",
+  "HumanEval/12|claude-fable-5-2|openai-gpt-5",
+  "HumanEval/12|claude-haiku-5-5|claude-opus-5-5",
+  "HumanEval/12|claude-haiku-5-5|human",
+  "HumanEval/12|claude-haiku-5-5|openai-gpt-5",
+  "HumanEval/12|claude-opus-5-5|claude-sonnet-5-5",
+  "HumanEval/12|claude-opus-5-5|human",
+  "HumanEval/12|claude-opus-5-5|openai-gpt-5",
+  "HumanEval/12|claude-sonnet-5-5|human",
+  "HumanEval/12|claude-sonnet-5-5|openai-gpt-5",
+  "HumanEval/136|claude-fable-5-2|claude-haiku-5-5",
+  "HumanEval/136|claude-fable-5-2|claude-opus-5-5",
+  "HumanEval/136|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/136|claude-fable-5-2|human",
+  "HumanEval/136|claude-haiku-5-5|claude-sonnet-5-5",
+  "HumanEval/136|claude-haiku-5-5|human",
+  "HumanEval/136|claude-haiku-5-5|openai-gpt-5",
+  "HumanEval/136|claude-opus-5-5|claude-sonnet-5-5",
+  "HumanEval/136|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/136|claude-opus-5-5|human",
+  "HumanEval/136|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/136|claude-sonnet-5-5|human",
+  "HumanEval/3|claude-fable-5-2|claude-opus-5-5",
+  "HumanEval/3|claude-fable-5-2|claude-sonnet-5-5",
+  "HumanEval/3|claude-fable-5-2|human",
+  "HumanEval/3|claude-fable-5-2|openai-gpt-5",
+  "HumanEval/3|claude-haiku-5-5|claude-sonnet-5-5",
+  "HumanEval/3|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/3|claude-haiku-5-5|human",
+  "HumanEval/3|claude-opus-5-5|claude-sonnet-5-5",
+  "HumanEval/3|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/3|claude-opus-5-5|human",
+  "HumanEval/3|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/3|claude-sonnet-5-5|human",
+  "HumanEval/135|claude-fable-5-2|claude-haiku-5-5",
+  "HumanEval/135|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/135|claude-fable-5-2|human",
+  "HumanEval/135|claude-haiku-5-5|claude-sonnet-5-5",
+  "HumanEval/135|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "HumanEval/135|claude-haiku-5-5|human",
+  "HumanEval/135|claude-opus-5-5|claude-sonnet-5-5",
+  "HumanEval/135|claude-opus-5-5|human",
+  "HumanEval/135|claude-opus-5-5|openai-gpt-5",
+  "HumanEval/135|claude-sonnet-5-5|human",
+  "HumanEval/135|claude-sonnet-5-5|openai-gpt-5"
+ ],
+ "M": [
+  {
+   "set": "HumanEval/0|set:claude-haiku-5-5|claude-haiku-5-5:0|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/0:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/0:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/0|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/0:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/0:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/0|set:claude-opus-5-5|claude-opus-5-5:0|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/0:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/0:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/0|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/0:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/0:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/105|set:claude-haiku-5-5|claude-haiku-5-5:1|claude-fable-5-2:6",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/105:CRP:+1:1:L0"
+   ],
+   "other": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/105:CRP:+1:6:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/105|set:claude-sonnet-5-5|claude-sonnet-5-5:6|openai-gpt-5:5",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/105:CRP:+1:6:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/105:CRP:+1:5:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/105|set:claude-opus-5-5|claude-opus-5-5:6|human:5",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/105:CRP:+1:6:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/105:CRP:+1:5:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/105|set:claude-fable-5-2|claude-fable-5-2:6|claude-haiku-5-5:1",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/105:CRP:+1:6:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/105:CRP:+1:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/108|set:claude-sonnet-5-5|claude-sonnet-5-5:1|deepseek-deepseek-chat-v3-0324:5",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/108:CRP:-1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/108:CRP:-1:5:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/12|set:claude-sonnet-5-5|claude-sonnet-5-5:1|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/12:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/12:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/12|set:claude-opus-5-5|claude-opus-5-5:1|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/12:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/12:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/122|set:claude-haiku-5-5|claude-haiku-5-5:1|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/122:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/122:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/122|set:claude-sonnet-5-5|claude-sonnet-5-5:1|human:1",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/122:CRP:-1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/122:CRP:-1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/122|set:claude-fable-5-2|claude-fable-5-2:1|human:0",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/122:CRP:-1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/122:CRP:-1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/124|set:claude-haiku-5-5|claude-haiku-5-5:1|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/124:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/124:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/124|set:claude-sonnet-5-5|claude-sonnet-5-5:5|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/124:CRP:+1:5:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/124:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/125|set:claude-haiku-5-5|claude-haiku-5-5:1|claude-sonnet-5-5:1",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/125:ROR:LtE>Lt:1:L0"
+   ],
+   "other": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/125:ROR:LtE>Lt:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/125|set:claude-sonnet-5-5|claude-sonnet-5-5:1|claude-haiku-5-5:1",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/125:ROR:LtE>Lt:1:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/125:ROR:LtE>Lt:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/125|set:claude-fable-5-2|claude-fable-5-2:1|claude-haiku-5-5:1",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/125:ROR:LtE>Lt:1:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/125:ROR:LtE>Lt:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/126|set:claude-sonnet-5-5|claude-sonnet-5-5:1|deepseek-deepseek-chat-v3-0324:4",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/126:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/126:CRP:+1:4:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/126|set:claude-opus-5-5|claude-opus-5-5:2|deepseek-deepseek-chat-v3-0324:4",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/126:CRP:+1:2:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/126:CRP:+1:4:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/127|set:claude-haiku-5-5|claude-haiku-5-5:3|claude-sonnet-5-5:3",
+   "label": "CRP:-1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/127:CRP:-1:3:L0"
+   ],
+   "other": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/127:CRP:-1:3:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/127|set:claude-sonnet-5-5|claude-sonnet-5-5:3|claude-haiku-5-5:1",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/127:CRP:+1:3:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/127:CRP:+1:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/127|set:claude-opus-5-5|claude-opus-5-5:3|human:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/127:CRP:+1:3:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/127:CRP:+1:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/127|set:claude-fable-5-2|claude-fable-5-2:4|claude-haiku-5-5:2",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/127:CRP:+1:4:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/127:CRP:+1:2:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/129|set:claude-sonnet-5-5|claude-sonnet-5-5:13|human:7",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/129:CRP:-1:13:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/129:CRP:-1:7:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/129|set:claude-opus-5-5|claude-opus-5-5:6|human:7",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/129:CRP:-1:6:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/129:CRP:-1:7:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/129|set:claude-fable-5-2|claude-fable-5-2:10|human:7",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/129:CRP:-1:10:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/129:CRP:-1:7:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/135|set:claude-haiku-5-5|claude-haiku-5-5:1|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/135:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/135:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/135|set:claude-sonnet-5-5|claude-sonnet-5-5:1|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/135:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/135:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/135|set:claude-opus-5-5|claude-opus-5-5:1|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/135:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/135:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/135|set:claude-fable-5-2|claude-fable-5-2:1|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/135:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/135:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/146|set:claude-haiku-5-5|claude-haiku-5-5:4|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/146:CRP:+1:4:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/146:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/146|set:claude-sonnet-5-5|claude-sonnet-5-5:1|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/146:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/146:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/146|set:claude-opus-5-5|claude-opus-5-5:3|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/146:CRP:+1:3:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/146:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/146|set:claude-fable-5-2|claude-fable-5-2:1|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/146:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/146:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/150|set:claude-haiku-5-5|claude-haiku-5-5:0|openai-gpt-5:2",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/150:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/150:ROR:LtE>Lt:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/150|set:claude-opus-5-5|claude-opus-5-5:2|openai-gpt-5:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/150:CRP:+1:2:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/150:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/150|set:claude-fable-5-2|claude-fable-5-2:2|openai-gpt-5:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/150:CRP:+1:2:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/150:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/154|set:claude-fable-5-2|claude-fable-5-2:0|openai-gpt-5:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/154:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/154:ROR:Gt>GtE:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/160|set:claude-haiku-5-5|claude-haiku-5-5:0|openai-gpt-5:5",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/160:CRP:+1:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/160:CRP:+1:5:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/160|set:claude-opus-5-5|claude-opus-5-5:0|openai-gpt-5:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/160:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/160:ROR:Gt>GtE:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/163|set:claude-haiku-5-5|claude-haiku-5-5:2|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/163:CRP:+1:2:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/163:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/163|set:claude-sonnet-5-5|claude-sonnet-5-5:1|openai-gpt-5:1",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/163:ROR:LtE>Lt:1:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/163:ROR:LtE>Lt:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/163|set:claude-opus-5-5|claude-opus-5-5:2|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/163:CRP:+1:2:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/163:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/163|set:claude-fable-5-2|claude-fable-5-2:2|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/163:CRP:+1:2:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/163:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/18|set:claude-fable-5-2|claude-fable-5-2:5|openai-gpt-5:5",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/18:CRP:+1:5:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/18:CRP:+1:5:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/19|set:claude-haiku-5-5|claude-haiku-5-5:7|openai-gpt-5:7",
+   "label": "CRP:-1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/19:CRP:-1:7:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/19:CRP:-1:7:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/19|set:claude-sonnet-5-5|claude-sonnet-5-5:7|openai-gpt-5:8",
+   "label": "CRP:-1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/19:CRP:-1:7:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/19:CRP:-1:8:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/19|set:claude-opus-5-5|claude-opus-5-5:6|openai-gpt-5:7",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/19:CRP:+1:6:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/19:CRP:+1:7:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/19|set:claude-fable-5-2|claude-fable-5-2:8|openai-gpt-5:7",
+   "label": "CRP:-1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/19:CRP:-1:8:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/19:CRP:-1:7:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/20|set:claude-haiku-5-5|claude-haiku-5-5:0|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/20:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/20:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/20|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/20:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/20:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/20|set:claude-opus-5-5|claude-opus-5-5:1|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/20:ROR:Lt>LtE:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/20:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/20|set:claude-fable-5-2|claude-fable-5-2:1|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/20:ROR:Lt>LtE:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/20:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/21|set:claude-haiku-5-5|claude-haiku-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/21:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/21:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/21|set:claude-opus-5-5|claude-opus-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/21:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/21:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/21|set:claude-fable-5-2|claude-fable-5-2:1|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/21:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/21:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/24|set:claude-haiku-5-5|claude-haiku-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/24:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/24:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/31|set:claude-haiku-5-5|claude-haiku-5-5:4|human:2",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/31:CRP:-1:4:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/31:CRP:-1:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/31|set:claude-sonnet-5-5|claude-sonnet-5-5:1|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/31:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/31:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/31|set:claude-opus-5-5|claude-opus-5-5:4|human:2",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/31:CRP:-1:4:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/31:CRP:-1:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/31|set:claude-fable-5-2|claude-fable-5-2:4|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/31:CRP:+1:4:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/31:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/35|set:claude-haiku-5-5|claude-haiku-5-5:1|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/35:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/35:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/35|set:claude-sonnet-5-5|claude-sonnet-5-5:0|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/35:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/35:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/35|set:claude-opus-5-5|claude-opus-5-5:0|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/35:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/35:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/35|set:claude-fable-5-2|claude-fable-5-2:1|openai-gpt-5:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/35:CRP:+1:1:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/35:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/40|set:claude-haiku-5-5|claude-haiku-5-5:1|openai-gpt-5:0",
+   "label": "AOR:Add>Sub",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/40:AOR:Add>Sub:1:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/40:AOR:Add>Sub:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/40|set:claude-sonnet-5-5|claude-sonnet-5-5:5|deepseek-deepseek-chat-v3-0324:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/40:CRP:+1:5:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/40:CRP:+1:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/40|set:claude-opus-5-5|claude-opus-5-5:3|deepseek-deepseek-chat-v3-0324:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/40:CRP:+1:3:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/40:CRP:+1:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/40|set:claude-fable-5-2|claude-fable-5-2:5|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/40:CRP:+1:5:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/40:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/44|set:claude-haiku-5-5|claude-haiku-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/44:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/44:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/44|set:claude-sonnet-5-5|claude-sonnet-5-5:0|openai-gpt-5:2",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/44:CRP:-1:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/44:CRP:-1:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/44|set:claude-opus-5-5|claude-opus-5-5:1|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/44:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/44:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/44|set:claude-fable-5-2|claude-fable-5-2:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/44:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/44:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/46|set:claude-haiku-5-5|claude-haiku-5-5:0|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/46:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/46:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/46|set:claude-sonnet-5-5|claude-sonnet-5-5:4|human:3",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/46:CRP:+1:4:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/46:CRP:+1:3:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/46|set:claude-opus-5-5|claude-opus-5-5:0|human:2",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/46:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/46:CRP:+1:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/46|set:claude-fable-5-2|claude-fable-5-2:4|human:2",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/46:CRP:+1:4:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/46:CRP:+1:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/55|set:claude-haiku-5-5|claude-haiku-5-5:0|human:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/55:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/55:CRP:+1:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/55|set:claude-opus-5-5|claude-opus-5-5:0|human:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/55:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/55:CRP:+1:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/55|set:claude-fable-5-2|claude-fable-5-2:0|human:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/55:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/55:CRP:+1:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/57|set:claude-sonnet-5-5|claude-sonnet-5-5:0|openai-gpt-5:1",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/57:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/57:ROR:LtE>Lt:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/57|set:claude-opus-5-5|claude-opus-5-5:0|openai-gpt-5:1",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/57:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/57:ROR:LtE>Lt:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/57|set:claude-fable-5-2|claude-fable-5-2:0|openai-gpt-5:1",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/57:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/57:ROR:LtE>Lt:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/59|set:claude-haiku-5-5|claude-haiku-5-5:3|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/59:CRP:+1:3:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/59:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/59|set:claude-sonnet-5-5|claude-sonnet-5-5:0|claude-opus-5-5:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/59:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/59:ROR:LtE>Lt:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/59|set:claude-opus-5-5|claude-opus-5-5:3|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/59:CRP:+1:3:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/59:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/59|set:claude-fable-5-2|claude-fable-5-2:3|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/59:CRP:+1:3:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/59:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/63|set:claude-haiku-5-5|claude-haiku-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/63:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:HumanEval/63:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/63|set:claude-opus-5-5|claude-opus-5-5:4|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/63:CRP:+1:4:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/63:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/63|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/63:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/63:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/66|set:claude-haiku-5-5|claude-haiku-5-5:1|openai-gpt-5:1",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/66:ROR:LtE>Lt:1:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/66:ROR:LtE>Lt:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/71|set:claude-haiku-5-5|claude-haiku-5-5:1|openai-gpt-5:1",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/71:ROR:Gt>GtE:1:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/71:ROR:Gt>GtE:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/71|set:claude-sonnet-5-5|claude-sonnet-5-5:5|human:2",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/71:ROR:LtE>Lt:5:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/71:ROR:LtE>Lt:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/71|set:claude-opus-5-5|claude-opus-5-5:1|claude-haiku-4-5:2",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/71:ROR:LtE>Lt:1:L0"
+   ],
+   "other": [
+    "claude-haiku-4-5",
+    "mut:claude-haiku-4-5:HumanEval/71:ROR:LtE>Lt:2:L0",
+    "old"
+   ]
+  },
+  {
+   "set": "HumanEval/71|set:claude-fable-5-2|claude-fable-5-2:2|openai-gpt-5:2",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/71:ROR:Gt>GtE:2:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/71:ROR:Gt>GtE:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/75|set:claude-haiku-5-5|claude-haiku-5-5:0|openai-gpt-5:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/75:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/75:ROR:LtE>Lt:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/75|set:claude-sonnet-5-5|claude-sonnet-5-5:0|claude-haiku-4-5:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/75:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "claude-haiku-4-5",
+    "mut:claude-haiku-4-5:HumanEval/75:ROR:LtE>Lt:0:L0",
+    "old"
+   ]
+  },
+  {
+   "set": "HumanEval/75|set:claude-opus-5-5|claude-opus-5-5:0|openai-gpt-5:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/75:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/75:ROR:LtE>Lt:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/75|set:claude-fable-5-2|claude-fable-5-2:0|openai-gpt-5:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/75:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/75:ROR:LtE>Lt:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/76|set:claude-sonnet-5-5|claude-sonnet-5-5:5|human:5",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/76:CRP:+1:5:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/76:CRP:+1:5:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/76|set:claude-opus-5-5|claude-opus-5-5:2|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/76:CRP:+1:2:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/76:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/76|set:claude-fable-5-2|claude-fable-5-2:2|human:3",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/76:CRP:-1:2:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/76:CRP:-1:3:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/77|set:claude-opus-5-5|claude-opus-5-5:1|openai-gpt-5:4",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/77:CRP:-1:1:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/77:CRP:-1:4:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/80|set:claude-opus-5-5|claude-opus-5-5:2|human:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/80:CRP:+1:2:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:HumanEval/80:CRP:+1:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "HumanEval/82|set:claude-fable-5-2|claude-fable-5-2:6|openai-gpt-5:6",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/82:CRP:+1:6:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:HumanEval/82:CRP:+1:6:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "HumanEval/9|set:claude-haiku-5-5|claude-haiku-5-5:1|claude-fable-5-2:0",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/9:CRP:-1:1:L0"
+   ],
+   "other": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/9:CRP:-1:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/9|set:claude-fable-5-2|claude-fable-5-2:0|claude-haiku-5-5:1",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/9:CRP:-1:0:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/9:CRP:-1:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/94|set:claude-haiku-5-5|claude-haiku-5-5:0|claude-sonnet-5-5:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/94:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/94:ROR:LtE>Lt:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/94|set:claude-sonnet-5-5|claude-sonnet-5-5:0|claude-haiku-5-5:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/94:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:HumanEval/94:ROR:LtE>Lt:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/94|set:claude-opus-5-5|claude-opus-5-5:7|claude-haiku-4-5:5",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/94:CRP:-1:7:L0"
+   ],
+   "other": [
+    "claude-haiku-4-5",
+    "mut:claude-haiku-4-5:HumanEval/94:CRP:-1:5:L0",
+    "old"
+   ]
+  },
+  {
+   "set": "HumanEval/94|set:claude-fable-5-2|claude-fable-5-2:0|claude-sonnet-5-5:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:HumanEval/94:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/94:ROR:LtE>Lt:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/96|set:claude-sonnet-5-5|claude-sonnet-5-5:0|claude-opus-5-5:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/96:CRP:+1:0:L0"
+   ],
+   "other": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/96:CRP:+1:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "HumanEval/96|set:claude-opus-5-5|claude-opus-5-5:0|claude-sonnet-5-5:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:HumanEval/96:CRP:+1:0:L0"
+   ],
+   "other": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:HumanEval/96:CRP:+1:0:L0",
+    "sibling"
+   ]
+  }
+ ],
+ "N": [],
+ "R": []
+}

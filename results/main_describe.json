@@ -1,0 +1,84 @@
+{
+ "name": "main",
+ "P_pairs": 203,
+ "P_tasks": 27,
+ "P_pairs_by_opponent": {
+  "sibling": 57,
+  "human": 68,
+  "lab": 78
+ },
+ "P_both_orders_agree": {
+  "L0": 0.9027,
+  "L2": 0.867
+ },
+ "P_judgements_with_2_orders": 1624,
+ "H1_points_by_opponent": {
+  "L0": {
+   "human": {
+    "est": 4.66,
+    "lo": -0.25,
+    "hi": 9.8,
+    "units": 68,
+    "clusters": 68
+   },
+   "lab": {
+    "est": 6.41,
+    "lo": 0.85,
+    "hi": 12.18,
+    "units": 78,
+    "clusters": 78
+   },
+   "sibling": {
+    "est": 3.07,
+    "lo": -0.44,
+    "hi": 7.46,
+    "units": 114,
+    "clusters": 57
+   }
+  },
+  "L2": {
+   "human": {
+    "est": 11.52,
+    "lo": 5.88,
+    "hi": 17.65,
+    "units": 68,
+    "clusters": 68
+   },
+   "lab": {
+    "est": 3.42,
+    "lo": -4.06,
+    "hi": 10.68,
+    "units": 78,
+    "clusters": 78
+   },
+   "sibling": {
+    "est": 3.95,
+    "lo": -0.88,
+    "hi": 9.21,
+    "units": 114,
+    "clusters": 57
+   }
+  }
+ },
+ "M_sets": 131,
+ "M_tasks_with_a_set": 46,
+ "M_sets_by_other": {
+  "old": 4,
+  "human": 62,
+  "lab": 41,
+  "sibling": 24
+ },
+ "M_sets_by_operator": {
+  "CRP": 93,
+  "ROR": 29,
+  "AOR": 9
+ },
+ "M_own_mutants": 140,
+ "M_files_L0": 416,
+ "calls_by_type": {
+  "M": 3328,
+  "P": 3248,
+  "N": 664,
+  "R": 420
+ }
+}

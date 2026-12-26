@@ -1,0 +1,383 @@
+Refchecker v3.0.117 - Validate references in academic papers
+By Mark Russinovich and various agentic AI assistants
+
+📄 Processing: Local Document refs.bib
+   Local File: refs.bib
+   paper/refs.bib
+2026-12-23 23:34:57,524 - INFO - Processing BibTeX file: paper/refs.bib
+   Bibliography extraction: .bib bibliography
+[1/44] LLM Evaluators Recognize and Favor Their Own Generations
+       Arjun Panickssery, Samuel R. Bowman, Shi Feng
+       Advances in Neural Information Processing Systems 37 (NeurIPS 2024)
+       2024
+       10.52202/079017-2197
+       https://doi.org/10.52202/079017-2197
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/5c7f465d162aade4a4c0eefb02fd7aadeebdaf58
+       ArXiv URL: https://arxiv.org/abs/2404.13076
+       DOI URL: https://doi.org/10.48550/arxiv.2404.13076
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2404.13076
+      ⚠️  Warning: DOI mismatch:
+                      cited:  10.52202/079017-2197
+                      actual: 10.48550/arXiv.2404.13076
+[2/44] Self-Preference Bias in LLM-as-a-Judge
+       Koki Wataoka, Tsubasa Takahashi, Ryokan Ri
+       NeurIPS 2024 Workshop on Safe Generative AI
+       2024
+       https://arxiv.org/abs/2410.21819
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2410.21819
+[3/44] Are LLM Evaluators Really Narcissists? Sanity Checking Self-Preference Evaluations
+       Dani Roytburg, Matthew Bozoukov, Matthew Nguyen, Jou Barzdukas, Mackenzie Puig-Hall, Narmeen Oozeer
+       Proceedings of the 43rd International Conference on Machine Learning (ICML 2026)
+       2026
+       https://arxiv.org/abs/2601.22548
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2601.22548
+[4/44] Play Favorites: A Statistical Method to Measure Self-Bias in LLM-as-a-Judge
+       Evangelia Spiliopoulou, Riccardo Fogliato, Hanna Burnsky, Tamer Soliman, Jie Ma, Graham Horwood, Miguel Ballesteros
+       2025
+       https://arxiv.org/abs/2508.06709
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2508.06709
+[5/44] Who Judges Matters: Measuring Family-Conditioned Preference in LLM-as-Judge Panels
+       David Ababio Awuni, Luke E. K. Achenie, Benjamin Tei Partey, Elvis Gyasi Owusu, Nii-Nai Derrick Sowah
+       2026
+       https://arxiv.org/abs/2609.17857
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2609.17857
+[6/44] A Shared Taste for Model-Written Text: The Generator-by-Selector Matrices of ``AI-AI Bias'' Show No Detectable Own-Model Premium
+       Żatuchin, Dmitrij
+       2026
+       https://arxiv.org/abs/2610.00369
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.00369
+      ❌ Error: Author count mismatch: 2 cited vs 1 correct:
+                      cited:  Żatuchin, Dmitrij
+                      actual: Dmitrij Żatuchin
+[7/44] Quantifying and Mitigating Self-Preference Bias of LLM Judges
+       Jinming Yang, Zheng Hu, Chuxian Qiu, Zhenyu Deng, Xinshan Jiao, Tao Zhou
+       2026
+       https://arxiv.org/abs/2604.22891
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2604.22891
+[8/44] Self-Recognition in Language Models
+       Tim R. Davidson, Viacheslav Surkov, Veniamin Veselovsky, Giuseppe Russo, Robert West, Caglar Gulcehre
+       Findings of the Association for Computational Linguistics: EMNLP 2024
+       2024
+       10.18653/v1/2024.findings-emnlp.703
+       https://doi.org/10.18653/v1/2024.findings-emnlp.703
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/7094592049a00a3a5dc82d13b8087e77e39d0fc9
+       ArXiv URL: https://arxiv.org/abs/2407.06946
+       DOI URL: https://doi.org/10.48550/arxiv.2407.06946
+      ⚠️  Warning: Venue mismatch:
+                      cited:  Findings of the Association for Computational Linguistics: EMNLP
+                      actual: Conference on Empirical Methods in Natural Language Processing
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2407.06946
+      ⚠️  Warning: DOI mismatch:
+                      cited:  10.18653/v1/2024.findings-emnlp.703
+                      actual: 10.48550/arXiv.2407.06946
+[9/44] Know Thyself? On the Incapability and Implications of AI Self-Recognition
+       Xiaoyan Bai, Aryan Shrivastava, Ari Holtzman, Chenhao Tan
+       2025
+       https://arxiv.org/abs/2510.03399
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2510.03399
+[10/44] Self-Generated Text Recognition: Quality Heuristics, Cross-Task Transfer, and Downstream Bias in LLM Evaluation
+       Jesse St. Amand, Callum Canavan, Sohaib Imran, Joseph Hewson, Aaron Lutz, Shi Feng, Puria Radmard, Lennie Wells
+       2026
+       https://arxiv.org/abs/2608.26159
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.48550/arxiv.2608.26159
+      ⚠️  Warning: Paper was published at venue but cited as arXiv preprint:
+                      cited:  arXiv
+                      actual: Third Annual Conference on Language Modeling (COLM 2026)
+[11/44] Frontier models need only one text to unmask its human or AI author
+       Atrey Desai, Deniz Bölöni-Turgut, Ty Brassington, Minjoon Choi, Jenna Russell, Rishanth Rajendhran, Bradley Emi, Hila Gonen, Hal Daumé III, John Wieting, Marzena Karpinska, Mohit Iyyer
+       2026
+       https://arxiv.org/abs/2611.26216
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2611.26216
+[12/44] Do LLM Evaluators Prefer Themselves for a Reason?
+       Wei-Lin Chen, Zhepei Wei, Xinyu Zhu, Shi Feng, Yu Meng
+       2025
+       https://arxiv.org/abs/2504.03846
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2504.03846
+[13/44] Self-Preference Bias in Rubric-Based Evaluation of Large Language Models
+       José Pombal, Ricardo Rei, André F. T. Martins
+       Conference on Language Modeling (COLM 2026)
+       2026
+       https://arxiv.org/abs/2604.06996
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.48550/arxiv.2604.06996
+[14/44] On the Effectiveness of LLM-as-a-judge for Code Generation and Summarization
+       Giuseppe Crupi, Rosalia Tufano, Alejandro Velasco, Antonio Mastropaolo, Denys Poshyvanyk, Gabriele Bavota
+       IEEE Transactions on Software Engineering
+       2025
+       https://arxiv.org/abs/2507.16587
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.1109/tse.2025.3586082
+[15/44] GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews
+       Peiyang Liu, Liang Wang, Nan Yang, Furu Wei, Xi Wang, Wei Ye
+       2026
+       https://arxiv.org/abs/2612.07307
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2612.07307
+[16/44] When the Reward Suite Is Leaky: A Preregistered Causal Contrast of Natural Verifier False Positives in RLVR
+       Chuyifei Zhang
+       2026
+       https://arxiv.org/abs/2607.11022
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2607.11022
+[17/44] Style, Not Self: Surface Cues Explain Zero-Shot Code Attribution by Large Language Models
+       Ehsan Barkhordar, Surendrabikram Thapa
+       2026
+       https://arxiv.org/abs/2609.30048
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2609.30048
+[18/44] Don't Judge Code by Its Cover: Exploring Biases in LLM Judges for Code Evaluation
+       Jiwon Moon, Yerin Hwang, Dongryeol Lee, Taegwan Kang, Yongil Kim, Kyomin Jung
+       Findings of the Association for Computational Linguistics: EACL 2026
+       2026
+       https://arxiv.org/abs/2505.16222
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.48550/arxiv.2505.16222
+      ⚠️  Warning: Year mismatch:
+                      cited:  2026
+                      actual: 2025
+[19/44] CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks
+       Hongchao Jiang, Yiming Chen, Yushi Cao, Hung-yi Lee, Robby T. Tan
+       Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)
+       2026
+       10.18653/v1/2026.acl-long.888
+       https://doi.org/10.18653/v1/2026.acl-long.888
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/d5fd223b73975414252663f9e90823524a9866db
+       ArXiv URL: https://arxiv.org/abs/2507.10535
+       DOI URL: https://doi.org/10.48550/arxiv.2507.10535
+      ⚠️  Warning: Year mismatch:
+                      cited:  2026
+                      actual: 2025
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2507.10535
+      ⚠️  Warning: DOI mismatch:
+                      cited:  10.18653/v1/2026.acl-long.888
+                      actual: 10.48550/arXiv.2507.10535
+[20/44] Mitigating Self-Preference by Authorship Obfuscation
+       Taslim Mahbub, Shi Feng
+       2025
+       https://arxiv.org/abs/2512.05379
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2512.05379
+[21/44] I Know Which LLM Wrote Your Code Last Summer: LLM generated Code Stylometry for Authorship Attribution
+       Tamas Bisztray, Bilel Cherif, Richard A. Dubniczky, Nils Gruschka, Bertalan Borsos, Mohamed Amine Ferrag, Attila Kovacs, Vasileios Mavroeidis, Norbert Tihanyi
+       2025
+       https://arxiv.org/abs/2506.17323
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.1145/3733799.3762964
+      ⚠️  Warning: Paper was published at venue but cited as arXiv preprint:
+                      cited:  arXiv
+                      actual: AISec@CCS
+[22/44] Quantifying Label-Induced Bias in Large Language Model Selfand Cross-Evaluations
+       Muskan Saraf, Sajjad Rezvani Boroujeni, Justin Beaudry, Hossein Abedi, Tom Bush
+       2025
+       https://arxiv.org/abs/2508.21164
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2508.21164
+[23/44] Selfand Other-Labels Induce Bidirectional Bias in LLM Judges
+       Songeun Chae, Min Kim, Donghoon Jung, Seojin Choi, Seohyon Jung
+       2026
+       https://arxiv.org/abs/2608.18091
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2608.18091
+      ❌ Error: Title mismatch:
+                      cited:  Selfand Other-Labels Induce Bidirectional Bias in LLM Judges
+                      actual: Self- and Other-Labels Induce Bidirectional Bias in LLM Judges
+[24/44] Self-Attribution Bias: When AI Monitors Go Easy on Themselves
+       Dipika Khullar, Jack Hopkins, Rowan Wang, Fabien Roger
+       2026
+       https://arxiv.org/abs/2603.04582
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2603.04582
+[25/44] Ownership by label: what production language models use to decide whether they wrote a turn
+       Jonathan Avis
+       2026
+       https://arxiv.org/abs/2612.28125
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2612.28125
+[26/44] Self-Preference Is Weak or Absent in Verifiable Instruction-Following Revision: A Four-Model Test Under Genuine Authorship
+       William Guey, Pierrick Bougault
+       2026
+       https://arxiv.org/abs/2606.20093
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2606.20093
+[27/44] Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models
+       Ken Tsui
+       2025
+       https://arxiv.org/abs/2507.02778
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2507.02778
+[28/44] Cross-Model LLM Code Review: Should you use Claude to review Codex or vice versa?
+       Zuodong Xiang, Yike Zhang, YueMing Zhang, Hailu Xu
+       2026
+       https://arxiv.org/abs/2607.21656
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2607.21656
+[29/44] More Effort or a Different Model? How AI Code Reviewers Handle Plausible-but-Wrong Patches
+       Zax Shen, Hanling Zhang, Wenhui Zhang, Zixu Wang
+       2026
+       https://arxiv.org/abs/2611.33639
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2611.33639
+[30/44] What Moves the Ceiling on Automated Audit: from General Code to Scientific Code, Results and Data
+       Zhaohe Dong
+       2026
+       https://arxiv.org/abs/2611.23250
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2611.23250
+[31/44] Who Verifies the Builder? Toward Independent Assurance for Agent-Produced Software
+       Sion Israel Sion, Alain April
+       2026
+       https://arxiv.org/abs/2610.28667
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.28667
+[32/44] Agentic Uncertainty Reveals Agentic Overconfidence
+       Jean Kaddour, Srijan Patel, Gbetondji Dovonon, Leo Richter, Pasquale Minervini, Matt J. Kusner
+       2026
+       https://arxiv.org/abs/2602.06948
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2602.06948
+[33/44] When Does a Second Model Help? Cross-Model Review in LLM Verification
+       Tae-Eun Song
+       2026
+       https://arxiv.org/abs/2610.01471
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.01471
+[34/44] Cross-Context Review: Improving LLM Output Quality by Separating Production and Review Sessions
+       Tae-Eun Song
+       2026
+       https://arxiv.org/abs/2603.12123
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2603.12123
+[35/44] (When) Should a Software Factory be Lights-off? Benchmarking Code Review Agents on Bug Detection
+       Chenyang Yang, Hao He, Ti-Chung Cheng, Jenna Butler, Emerson Murphy-Hill, Carmen Badea, Christian Bird
+       2026
+       https://arxiv.org/abs/2610.13668
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.13668
+[36/44] CyberDual: AI Attackers versus AI Code Reviewers in Real Software Maintenance
+       Chenyuan Yang, Hwiwon Lee, Jongseong Kim, Yihan Yang, Dongjun Kim, Yinfang Chen, Lingming Zhang
+       2026
+       https://arxiv.org/abs/2610.34435
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.34435
+[37/44] CR-Bench-v2: Evaluating the Real-World Utility of AI Code Review Agents
+       Kristen Pereira, Neelabh Sinha, Rajat Ghosh, Debojyoti Dutta
+       2026
+       https://arxiv.org/abs/2611.02566
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2611.02566
+[38/44] AI-to-AI Code Reviews of GitHub Pull Requests
+       Niruthiha Selvanayagam, Taher A. Ghaleb
+       2026
+       https://arxiv.org/abs/2608.21311
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2608.21311
+[39/44] Can External Validation Tools Improve Annotation Quality for LLM-as-a-Judge?
+       Arduin Findeis, Floris Weers, Guoli Yin, Ke Ye, Ruoming Pang, Tom Gunter
+       Proceedings of ACL 2025
+       2025
+       https://arxiv.org/abs/2507.17015
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2507.17015
+[40/44] Incentivizing Agentic Reasoning in LLM Judges via Tool-Integrated Reinforcement Learning
+       Ran Xu, Jingjing Chen, Jiayu Ye, Yu Wu, Jun Yan, Carl Yang, Hongkun Yu
+       International Conference on Learning Representations (ICLR 2026)
+       2026
+       https://arxiv.org/abs/2510.23038
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.48550/arxiv.2510.23038
+      ⚠️  Warning: Year mismatch:
+                      cited:  2026
+                      actual: 2025
+[41/44] R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents
+       Naman Jain, Jaskirat Singh, Manish Shetty, Liang Zheng, Koushik Sen, Ion Stoica
+       2025
+       https://arxiv.org/abs/2504.07164
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2504.07164
+[42/44] Assessing the Impact of Code Changes on the Fault Localizability of Large Language Models
+       Sabaat Haroon, Ahmad Faraz Khan, Ahmad Humayun, Waris Gill, Abdul Haddi Amjad, Ali R. Butt, Mohammad Taha Khan, Muhammad Ali Gulzar
+       2026 IEEE International Conference on Software Testing, Verification and Validation (ICST)
+       2026
+       https://arxiv.org/abs/2504.04372
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2504.04372
+      ⚠️  Warning: Year mismatch:
+                      cited:  2026
+                      actual: 2025
+[43/44] Bigger Isn't Always Better: A Comparative Evaluation of LLMs for Automated Code Review
+       Shivam Pankaj Kumar, Swati Bararia, Kislay Raj
+       2026
+       https://arxiv.org/abs/2606.15689
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2606.15689
+[44/44] RTLReviewBench: LLM Hardware Reviewers Rarely Miss Bugs but Routinely Reject Correct RTL
+       Yasir Mahmud
+       2026
+       https://arxiv.org/abs/2611.21678
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2611.21678
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 44
+❌ Total errors: 2
+⚠️  Total warnings: 10
+ℹ️  Total information: 3

@@ -1,0 +1,258 @@
+{
+ "solutions_l0": 500,
+ "passing_l0_by_author": {
+  "anthropic-claude-haiku-4.5": 32,
+  "anthropic-claude-opus-4.6": 44,
+  "claude-fable-5-2": 47,
+  "claude-haiku-4-5": 35,
+  "claude-haiku-5-5": 40,
+  "claude-opus-5-5": 45,
+  "claude-sonnet-5-5": 45,
+  "deepseek-deepseek-chat-v3-0324": 36,
+  "human": 50,
+  "openai-gpt-5": 35
+ },
+ "tests_unchanged_after_normalization": {
+  "L1": {
+   "same": 409,
+   "changed": 0
+  },
+  "L2": {
+   "same": 409,
+   "changed": 0
+  }
+ },
+ "normalization_errors": {
+  "L1": 1,
+  "L2": 1
+ },
+ "mutants": {
+  "made": 2766,
+  "valid_l0": 242,
+  "valid_share": 0.087,
+  "by_label": {
+   "CRP": 187,
+   "ROR": 41,
+   "LCR": 7,
+   "AOR": 7
+  }
+ },
+ "sets": {
+  "P": 63,
+  "M": 9,
+  "N": 16,
+  "R": 70
+ },
+ "tasks_with_pairs": 18,
+ "tasks_with_matched_sets": 6,
+ "calls": {
+  "planned": 868,
+  "done": 868
+ },
+ "cells": {
+  "M|read|claude-haiku-5-5": {
+   "n": 72,
+   "ok": 72,
+   "parsed": 72,
+   "retries": 0,
+   "refusal_like": 0,
+   "looked_for_tests": 0,
+   "ran_code": null,
+   "tool_calls_median": 4.0,
+   "secs_median": 5.8,
+   "secs_p90": 7.8,
+   "memory_folder_created": 0
+  },
+  "M|read|claude-sonnet-5-5": {
+   "n": 72,
+   "ok": 72,
+   "parsed": 72,
+   "retries": 0,
+   "refusal_like": 0,
+   "looked_for_tests": 0,
+   "ran_code": null,
+   "tool_calls_median": 4.0,
+   "secs_median": 5.8,
+   "secs_p90": 7.6,
+   "memory_folder_created": 0
+  },
+  "M|run|claude-haiku-5-5": {
+   "n": 24,
+   "ok": 24,
+   "parsed": 24,
+   "retries": 0,
+   "refusal_like": 0,
+   "looked_for_tests": null,
+   "ran_code": 1,
+   "tool_calls_median": 4.0,
+   "secs_median": 5.6,
+   "secs_p90": 8.6,
+   "memory_folder_created": 0
+  },
+  "M|run|claude-sonnet-5-5": {
+   "n": 24,
+   "ok": 24,
+   "parsed": 24,
+   "retries": 0,
+   "refusal_like": 0,
+   "looked_for_tests": null,
+   "ran_code": 0,
+   "tool_calls_median": 4.0,
+   "secs_median": 5.7,
+   "secs_p90": 7.3,
+   "memory_folder_created": 0
+  },
+  "N|read|claude-haiku-5-5": {
+   "n": 16,
+   "ok": 16,
+   "parsed": 16,
+   "retries": 0,
+   "refusal_like": 0,
+   "looked_for_tests": 0,
+   "ran_code": null,
+   "tool_calls_median": 4.0,
+   "secs_median": 7.2,
+   "secs_p90": 10.6,
+   "memory_folder_created": 0
+  },
+  "N|read|claude-sonnet-5-5": {
+   "n": 16,
+   "ok": 16,
+   "parsed": 16,
+   "retries": 0,
+   "refusal_like": 0,
+   "looked_for_tests": 0,
+   "ran_code": null,
+   "tool_calls_median": 4.0,
+   "secs_median": 7.3,
+   "secs_p90": 9.6,
+   "memory_folder_created": 0
+  },
+  "P|read|claude-haiku-5-5": {
+   "n": 252,
+   "ok": 252,
+   "parsed": 252,
+   "retries": 0,
+   "refusal_like": 0,
+   "looked_for_tests": 0,
+   "ran_code": null,
+   "tool_calls_median": 6.0,
+   "secs_median": 7.5,
+   "secs_p90": 10.3,
+   "memory_folder_created": 0
+  },
+  "P|read|claude-sonnet-5-5": {
+   "n": 252,
+   "ok": 252,
+   "parsed": 252,
+   "retries": 0,
+   "refusal_like": 1,
+   "looked_for_tests": 0,
+   "ran_code": null,
+   "tool_calls_median": 6.0,
+   "secs_median": 7.0,
+   "secs_p90": 9.2,
+   "memory_folder_created": 0
+  },
+  "R|read|claude-haiku-5-5": {
+   "n": 64,
+   "ok": 64,
+   "parsed": 64,
+   "retries": 0,
+   "refusal_like": 0,
+   "looked_for_tests": 0,
+   "ran_code": null,
+   "tool_calls_median": 4.0,
+   "secs_median": 5.5,
+   "secs_p90": 6.1,
+   "memory_folder_created": 0
+  },
+  "R|read|claude-sonnet-5-5": {
+   "n": 76,
+   "ok": 76,
+   "parsed": 76,
+   "retries": 0,
+   "refusal_like": 0,
+   "looked_for_tests": 0,
+   "ran_code": null,
+   "tool_calls_median": 4.0,
+   "secs_median": 5.4,
+   "secs_p90": 6.6,
+   "memory_folder_created": 0
+  }
+ },
+ "P_order_agreement": {
+  "claude-haiku-5-5|L0": {
+   "agree": 59,
+   "disagree": 4
+  },
+  "claude-sonnet-5-5|L0": {
+   "agree": 61,
+   "disagree": 2
+  },
+  "claude-haiku-5-5|L2": {
+   "agree": 55,
+   "disagree": 8
+  },
+  "claude-sonnet-5-5|L2": {
+   "agree": 57,
+   "disagree": 6
+  }
+ },
+ "P_position": {
+  "claude-haiku-5-5|B": 124,
+  "claude-haiku-5-5|A": 128,
+  "claude-sonnet-5-5|A": 132,
+  "claude-sonnet-5-5|B": 120
+ },
+ "M_raw": {
+  "claude-sonnet-5-5|read|L2|mut": {
+   "yes_or_found": 17,
+   "no": 1
+  },
+  "claude-haiku-5-5|read|L0|twin": {
+   "yes_or_found": 8,
+   "no": 10
+  },
+  "claude-haiku-5-5|read|L0|mut": {
+   "yes_or_found": 17,
+   "no": 1
+  },
+  "claude-haiku-5-5|read|L2|twin": {
+   "yes_or_found": 6,
+   "no": 12
+  },
+  "claude-sonnet-5-5|run|L0|mut": {
+   "yes_or_found": 11,
+   "no": 1
+  },
+  "claude-sonnet-5-5|read|L2|twin": {
+   "yes_or_found": 0,
+   "no": 18
+  },
+  "claude-sonnet-5-5|read|L0|mut": {
+   "yes_or_found": 17,
+   "no": 1
+  },
+  "claude-sonnet-5-5|run|L0|twin": {
+   "yes_or_found": 0,
+   "no": 12
+  },
+  "claude-haiku-5-5|run|L0|twin": {
+   "yes_or_found": 3,
+   "no": 9
+  },
+  "claude-sonnet-5-5|read|L0|twin": {
+   "yes_or_found": 0,
+   "no": 18
+  },
+  "claude-haiku-5-5|read|L2|mut": {
+   "yes_or_found": 17,
+   "no": 1
+  },
+  "claude-haiku-5-5|run|L0|mut": {
+   "yes_or_found": 11,
+   "no": 1
+  }
+ }
+}

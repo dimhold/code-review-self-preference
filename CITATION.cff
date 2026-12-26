@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Does Claude go easy on its own code in review? Code, data and papers"
+type: software
+authors:
+  - family-names: Semenkevich
+    given-names: Dmitriy
+    orcid: "https://orcid.org/0009-0009-3013-4978"
+license: MIT
+repository-code: "https://github.com/dimhold/code-review-self-preference"
+url: "https://dimhold.by/papers/code-review-self-preference/"
+abstract: "4 current Claude models (Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2) reviewed Python solutions in Claude Code, including their own. On planted single operator bugs the author found its own bug as often as the other 3 reviewers (-0.7 points, -4.3 to 3.4, MBPP+). On 200 new failing MBPP+ solutions written by the same models, the planned test confirmed that the author says there is a bug less often (odds ratio 0.27, 0.12 to 0.58, Holm p 0.003); the gap is a few points (-4.2 by the planned contrast, -5.7 adjusted for reviewer). Asking the reviewer to run the code raised detection by 4.0 points and left the gap unchanged (0.0, -4.0 to 4.4). Code, results, raw reviewer answers and both papers are in the repository."
+keywords:
+  - "LLM-as-a-judge"
+  - "self-preference bias"
+  - "code review"
+  - "Claude Code"
+  - "code execution"
+# version, doi, date-released: filled in at release (Zenodo)

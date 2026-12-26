@@ -1,0 +1,125 @@
+{
+ "name": "s2_R",
+ "note": "exploratory: clogit task bootstrap and without_haiku after the numbers of the main run; adjusted_*, neutral_offset after the science review of stage 2; no test",
+ "H5_clogit_task_bootstrap": {
+  "log_or": -1.5688,
+  "or": 0.208,
+  "reps": 200,
+  "sd": 0.5872,
+  "or_lo": 0.064,
+  "or_hi": 0.581,
+  "p_normal": 0.007553461106092136,
+  "tasks": 54,
+  "share_reps_ge0": 0.0,
+  "sd_robust": 0.584,
+  "p_normal_robust": 0.007229053397951328,
+  "min_rep": -3.159
+ },
+ "H5_points_without_haiku": {
+  "est": -14.1,
+  "lo": -21.9,
+  "hi": -6.67,
+  "units": 78,
+  "clusters": 34
+ },
+ "adjusted_read_fail": {
+  "est": -11.77,
+  "lo": -18.85,
+  "hi": -5.89,
+  "rows": 484,
+  "items": 121,
+  "tasks": 54,
+  "units": 121,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -23.9,
+    "lo": -43.35,
+    "hi": -7.61,
+    "units": 43
+   },
+   "claude-sonnet-5-5": {
+    "est": -4.64,
+    "lo": -16.73,
+    "hi": 7.61,
+    "units": 30
+   },
+   "claude-opus-5-5": {
+    "est": -13.16,
+    "lo": -27.57,
+    "hi": 0.75,
+    "units": 25
+   },
+   "claude-fable-5-2": {
+    "est": -0.89,
+    "lo": -18.72,
+    "hi": 15.29,
+    "units": 23
+   }
+  }
+ },
+ "neutral_offset_read_fail": {
+  "claude-haiku-5-5": {
+   "est": 23.08,
+   "lo": 9.62,
+   "hi": 37.14,
+   "units": 78,
+   "clusters": 34
+  },
+  "claude-sonnet-5-5": {
+   "est": -8.24,
+   "lo": -14.61,
+   "hi": -1.83,
+   "units": 91,
+   "clusters": 51
+  },
+  "claude-opus-5-5": {
+   "est": -4.17,
+   "lo": -10.0,
+   "hi": 1.88,
+   "units": 96,
+   "clusters": 53
+  },
+  "claude-fable-5-2": {
+   "est": -6.63,
+   "lo": -14.02,
+   "hi": 0.54,
+   "units": 98,
+   "clusters": 53
+  }
+ },
+ "adjusted_run_fail": {
+  "est": -9.37,
+  "lo": -15.52,
+  "hi": -4.13,
+  "rows": 484,
+  "items": 121,
+  "tasks": 54,
+  "units": 121,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -24.99,
+    "lo": -41.8,
+    "hi": -9.98,
+    "units": 43
+   },
+   "claude-sonnet-5-5": {
+    "est": 6.22,
+    "lo": -4.39,
+    "hi": 17.82,
+    "units": 30
+   },
+   "claude-opus-5-5": {
+    "est": -12.63,
+    "lo": -24.23,
+    "hi": -3.11,
+    "units": 25
+   },
+   "claude-fable-5-2": {
+    "est": -1.54,
+    "lo": -9.49,
+    "hi": 5.59,
+    "units": 23
+   }
+  }
+ }
+}

@@ -1,0 +1,2423 @@
+{
+ "P": [
+  "Mbpp/124|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/124|claude-fable-5-2|human",
+  "Mbpp/124|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/124|claude-opus-5-5|human",
+  "Mbpp/124|claude-sonnet-5-5|human",
+  "Mbpp/130|claude-fable-5-2|claude-haiku-5-5",
+  "Mbpp/130|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/130|claude-fable-5-2|human",
+  "Mbpp/130|claude-fable-5-2|openai-gpt-5",
+  "Mbpp/130|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/130|claude-haiku-5-5|human",
+  "Mbpp/130|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/130|claude-sonnet-5-5|human",
+  "Mbpp/433|claude-haiku-5-5|human",
+  "Mbpp/433|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/57|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/57|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/57|claude-fable-5-2|human",
+  "Mbpp/57|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/57|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/57|claude-opus-5-5|human",
+  "Mbpp/57|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/57|claude-sonnet-5-5|human",
+  "Mbpp/129|claude-fable-5-2|claude-opus-5-5",
+  "Mbpp/129|claude-fable-5-2|human",
+  "Mbpp/129|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/129|claude-haiku-5-5|human",
+  "Mbpp/129|claude-opus-5-5|human",
+  "Mbpp/129|claude-sonnet-5-5|human",
+  "Mbpp/259|claude-fable-5-2|human",
+  "Mbpp/259|claude-haiku-5-5|human",
+  "Mbpp/259|claude-opus-5-5|human",
+  "Mbpp/259|claude-sonnet-5-5|human",
+  "Mbpp/262|claude-fable-5-2|openai-gpt-5",
+  "Mbpp/262|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/262|claude-opus-5-5|openai-gpt-5",
+  "Mbpp/262|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/167|claude-fable-5-2|claude-opus-5-5",
+  "Mbpp/167|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/167|claude-fable-5-2|human",
+  "Mbpp/167|claude-haiku-5-5|claude-opus-5-5",
+  "Mbpp/167|claude-haiku-5-5|human",
+  "Mbpp/167|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/167|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/167|claude-opus-5-5|human",
+  "Mbpp/167|claude-opus-5-5|openai-gpt-5",
+  "Mbpp/167|claude-sonnet-5-5|human",
+  "Mbpp/167|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/125|claude-fable-5-2|claude-haiku-5-5",
+  "Mbpp/125|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/125|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/125|claude-fable-5-2|human",
+  "Mbpp/125|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/125|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/125|claude-haiku-5-5|human",
+  "Mbpp/125|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/125|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/125|claude-opus-5-5|human",
+  "Mbpp/125|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/125|claude-sonnet-5-5|human",
+  "Mbpp/240|claude-fable-5-2|claude-opus-5-5",
+  "Mbpp/240|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/240|claude-fable-5-2|human",
+  "Mbpp/240|claude-haiku-5-5|claude-opus-5-5",
+  "Mbpp/240|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/240|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/240|claude-haiku-5-5|human",
+  "Mbpp/240|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/240|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/274|claude-fable-5-2|claude-haiku-5-5",
+  "Mbpp/274|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/274|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/274|claude-fable-5-2|human",
+  "Mbpp/274|claude-haiku-5-5|claude-opus-5-5",
+  "Mbpp/274|claude-haiku-5-5|human",
+  "Mbpp/274|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/274|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/274|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/274|claude-opus-5-5|human",
+  "Mbpp/274|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/274|claude-sonnet-5-5|human",
+  "Mbpp/462|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/462|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/462|claude-sonnet-5-5|human",
+  "Mbpp/252|claude-fable-5-2|claude-haiku-5-5",
+  "Mbpp/252|claude-fable-5-2|claude-opus-5-5",
+  "Mbpp/252|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/252|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/252|claude-fable-5-2|human",
+  "Mbpp/252|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/252|claude-haiku-5-5|human",
+  "Mbpp/252|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/252|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/252|claude-opus-5-5|human",
+  "Mbpp/252|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/252|claude-sonnet-5-5|human",
+  "Mbpp/72|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/72|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/72|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/72|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/141|claude-fable-5-2|claude-haiku-5-5",
+  "Mbpp/141|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/141|claude-fable-5-2|human",
+  "Mbpp/141|claude-haiku-5-5|claude-opus-5-5",
+  "Mbpp/141|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/141|claude-haiku-5-5|human",
+  "Mbpp/141|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/141|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/141|claude-opus-5-5|human",
+  "Mbpp/141|claude-sonnet-5-5|human",
+  "Mbpp/141|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/19|claude-fable-5-2|claude-haiku-5-5",
+  "Mbpp/19|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/19|claude-fable-5-2|openai-gpt-5",
+  "Mbpp/19|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/19|claude-haiku-5-5|human",
+  "Mbpp/19|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/19|claude-opus-5-5|openai-gpt-5",
+  "Mbpp/19|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/19|claude-sonnet-5-5|human",
+  "Mbpp/429|claude-fable-5-2|openai-gpt-5",
+  "Mbpp/429|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/429|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/429|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/108|claude-fable-5-2|claude-opus-5-5",
+  "Mbpp/108|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/108|claude-fable-5-2|human",
+  "Mbpp/108|claude-fable-5-2|openai-gpt-5",
+  "Mbpp/108|claude-haiku-5-5|claude-opus-5-5",
+  "Mbpp/108|claude-haiku-5-5|human",
+  "Mbpp/108|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/108|claude-opus-5-5|human",
+  "Mbpp/108|claude-opus-5-5|openai-gpt-5",
+  "Mbpp/108|claude-sonnet-5-5|human",
+  "Mbpp/108|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/410|claude-fable-5-2|human",
+  "Mbpp/71|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/71|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/71|claude-fable-5-2|human",
+  "Mbpp/71|claude-haiku-5-5|claude-opus-5-5",
+  "Mbpp/71|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/71|claude-haiku-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/71|claude-haiku-5-5|human",
+  "Mbpp/71|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/71|claude-opus-5-5|human",
+  "Mbpp/71|claude-opus-5-5|openai-gpt-5",
+  "Mbpp/71|claude-sonnet-5-5|human",
+  "Mbpp/71|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/279|claude-fable-5-2|openai-gpt-5",
+  "Mbpp/279|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/279|claude-opus-5-5|openai-gpt-5",
+  "Mbpp/279|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/237|claude-fable-5-2|claude-opus-5-5",
+  "Mbpp/237|claude-opus-5-5|human",
+  "Mbpp/97|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/97|claude-fable-5-2|human",
+  "Mbpp/97|claude-fable-5-2|openai-gpt-5",
+  "Mbpp/97|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/97|claude-haiku-5-5|human",
+  "Mbpp/97|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/97|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/97|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/97|claude-opus-5-5|human",
+  "Mbpp/97|claude-sonnet-5-5|human",
+  "Mbpp/97|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/428|claude-fable-5-2|claude-opus-5-5",
+  "Mbpp/428|claude-fable-5-2|openai-gpt-5",
+  "Mbpp/428|claude-haiku-5-5|claude-opus-5-5",
+  "Mbpp/428|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/428|claude-haiku-5-5|human",
+  "Mbpp/428|claude-opus-5-5|human",
+  "Mbpp/428|claude-opus-5-5|openai-gpt-5",
+  "Mbpp/428|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/65|claude-fable-5-2|claude-haiku-5-5",
+  "Mbpp/65|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/65|claude-fable-5-2|human",
+  "Mbpp/65|claude-fable-5-2|openai-gpt-5",
+  "Mbpp/65|claude-haiku-5-5|human",
+  "Mbpp/65|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/65|claude-opus-5-5|claude-sonnet-5-5",
+  "Mbpp/65|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/65|claude-opus-5-5|human",
+  "Mbpp/65|claude-sonnet-5-5|human",
+  "Mbpp/65|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/418|claude-fable-5-2|claude-haiku-5-5",
+  "Mbpp/418|claude-fable-5-2|claude-opus-5-5",
+  "Mbpp/418|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/418|claude-fable-5-2|human",
+  "Mbpp/418|claude-fable-5-2|openai-gpt-5",
+  "Mbpp/418|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/418|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/418|claude-sonnet-5-5|openai-gpt-5",
+  "Mbpp/463|claude-fable-5-2|claude-sonnet-5-5",
+  "Mbpp/463|claude-fable-5-2|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/463|claude-fable-5-2|human",
+  "Mbpp/463|claude-haiku-5-5|claude-opus-5-5",
+  "Mbpp/463|claude-haiku-5-5|claude-sonnet-5-5",
+  "Mbpp/463|claude-haiku-5-5|human",
+  "Mbpp/463|claude-haiku-5-5|openai-gpt-5",
+  "Mbpp/463|claude-opus-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/463|claude-opus-5-5|human",
+  "Mbpp/463|claude-sonnet-5-5|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/463|claude-sonnet-5-5|human"
+ ],
+ "M": [
+  {
+   "set": "Mbpp/100|set:claude-haiku-5-5|claude-haiku-5-5:0|claude-haiku-4-5:4",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/100:CRP:+1:0:L0"
+   ],
+   "other": [
+    "claude-haiku-4-5",
+    "mut:claude-haiku-4-5:Mbpp/100:CRP:+1:4:L0",
+    "old"
+   ]
+  },
+  {
+   "set": "Mbpp/100|set:claude-opus-5-5|claude-opus-5-5:5|human:10",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/100:CRP:+1:5:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/100:CRP:+1:10:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/11|set:claude-haiku-5-5|claude-haiku-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/11:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/11:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/11|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/11:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/11:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/11|set:claude-opus-5-5|claude-opus-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/11:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/11:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/11|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/11:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/11:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/111|set:claude-haiku-5-5|claude-haiku-5-5:1|anthropic-claude-haiku-4.5:3",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/111:CRP:+1:1:L0"
+   ],
+   "other": [
+    "anthropic-claude-haiku-4.5",
+    "mut:anthropic-claude-haiku-4.5:Mbpp/111:CRP:+1:3:L0",
+    "old"
+   ]
+  },
+  {
+   "set": "Mbpp/111|set:claude-sonnet-5-5|claude-sonnet-5-5:1|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/111:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/111:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/113|set:claude-opus-5-5|claude-opus-5-5:2|human:1",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/113:CRP:-1:2:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/113:CRP:-1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/113|set:claude-fable-5-2|claude-fable-5-2:2|human:1",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/113:CRP:-1:2:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/113:CRP:-1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/123|set:claude-sonnet-5-5|claude-sonnet-5-5:1|claude-opus-5-5:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/123:CRP:+1:1:L0"
+   ],
+   "other": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/123:CRP:+1:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/123|set:claude-opus-5-5|claude-opus-5-5:0|claude-fable-5-2:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/123:CRP:+1:0:L0"
+   ],
+   "other": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/123:CRP:+1:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/123|set:claude-fable-5-2|claude-fable-5-2:0|claude-opus-5-5:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/123:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/123:ROR:Lt>LtE:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/125|set:claude-haiku-5-5|claude-haiku-5-5:0|human:1",
+   "label": "CRP:-1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/125:CRP:-1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/125:CRP:-1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/125|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "CRP:-1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/125:CRP:-1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/125:CRP:-1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/125|set:claude-opus-5-5|claude-opus-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/125:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/125:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/125|set:claude-fable-5-2|claude-fable-5-2:1|deepseek-deepseek-chat-v3-0324:2",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/125:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/125:CRP:+1:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/126|set:claude-haiku-5-5|claude-haiku-5-5:0|claude-opus-5-5:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/126:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/126:ROR:LtE>Lt:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/126|set:claude-sonnet-5-5|claude-sonnet-5-5:0|claude-fable-5-2:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/126:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/126:ROR:LtE>Lt:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/126|set:claude-opus-5-5|claude-opus-5-5:0|claude-haiku-5-5:0",
+   "label": "ROR:LtE>Lt",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/126:ROR:LtE>Lt:0:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/126:ROR:LtE>Lt:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/126|set:claude-fable-5-2|claude-fable-5-2:0|claude-opus-5-5:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/126:CRP:+1:0:L0"
+   ],
+   "other": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/126:CRP:+1:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/128|set:claude-sonnet-5-5|claude-sonnet-5-5:0|claude-opus-5-5:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/128:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/128:ROR:Gt>GtE:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/128|set:claude-opus-5-5|claude-opus-5-5:0|claude-fable-5-2:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/128:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/128:ROR:Gt>GtE:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/128|set:claude-fable-5-2|claude-fable-5-2:0|claude-sonnet-5-5:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/128:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/128:ROR:Gt>GtE:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/130|set:claude-haiku-5-5|claude-haiku-5-5:0|claude-sonnet-5-5:2",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/130:CRP:+1:0:L0"
+   ],
+   "other": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/130:CRP:+1:2:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/130|set:claude-sonnet-5-5|claude-sonnet-5-5:2|claude-haiku-5-5:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/130:CRP:+1:2:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/130:CRP:+1:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/131|set:claude-haiku-5-5|claude-haiku-5-5:2|openai-gpt-5:3",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/131:CRP:+1:2:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/131:CRP:+1:3:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/131|set:claude-sonnet-5-5|claude-sonnet-5-5:4|openai-gpt-5:5",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/131:CRP:-1:4:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/131:CRP:-1:5:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/131|set:claude-opus-5-5|claude-opus-5-5:2|openai-gpt-5:3",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/131:CRP:+1:2:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/131:CRP:+1:3:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/131|set:claude-fable-5-2|claude-fable-5-2:4|openai-gpt-5:5",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/131:CRP:-1:4:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/131:CRP:-1:5:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/133|set:claude-haiku-5-5|claude-haiku-5-5:0|openai-gpt-5:0",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/133:CRP:-1:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/133:CRP:-1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/133|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/133:CRP:-1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/133:CRP:-1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/133|set:claude-opus-5-5|claude-opus-5-5:0|human:0",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/133:CRP:-1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/133:CRP:-1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/133|set:claude-fable-5-2|claude-fable-5-2:0|openai-gpt-5:0",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/133:CRP:-1:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/133:CRP:-1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/137|set:claude-haiku-5-5|claude-haiku-5-5:2|claude-opus-5-5:2",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/137:CRP:-1:2:L0"
+   ],
+   "other": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/137:CRP:-1:2:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/137|set:claude-opus-5-5|claude-opus-5-5:2|claude-haiku-5-5:2",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/137:CRP:+1:2:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/137:CRP:+1:2:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/137|set:claude-fable-5-2|claude-fable-5-2:2|claude-haiku-5-5:2",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/137:CRP:-1:2:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/137:CRP:-1:2:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/138|set:claude-haiku-5-5|claude-haiku-5-5:0|openai-gpt-5:0",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/138:CRP:-1:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/138:CRP:-1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/138|set:claude-opus-5-5|claude-opus-5-5:0|openai-gpt-5:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/138:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/138:ROR:Gt>GtE:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/138|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/138:CRP:-1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/138:CRP:-1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/145|set:claude-haiku-5-5|claude-haiku-5-5:0|deepseek-deepseek-chat-v3-0324:2",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/145:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/145:CRP:+1:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/145|set:claude-opus-5-5|claude-opus-5-5:0|claude-haiku-5-5:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/145:CRP:+1:0:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/145:CRP:+1:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/145|set:claude-fable-5-2|claude-fable-5-2:2|claude-haiku-5-5:1",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/145:CRP:-1:2:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/145:CRP:-1:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/160|set:claude-opus-5-5|claude-opus-5-5:3|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/160:CRP:+1:3:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/160:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/160|set:claude-fable-5-2|claude-fable-5-2:17|human:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/160:CRP:+1:17:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/160:CRP:+1:2:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/162|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/162:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/162:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/167|set:claude-haiku-5-5|claude-haiku-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/167:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/167:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/167|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/167:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/167:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/167|set:claude-opus-5-5|claude-opus-5-5:4|openai-gpt-5:3",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/167:CRP:-1:4:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/167:CRP:-1:3:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/167|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/167:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/167:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/20|set:claude-haiku-5-5|claude-haiku-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/20:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/20:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/20|set:claude-sonnet-5-5|claude-sonnet-5-5:1|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/20:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/20:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/20|set:claude-opus-5-5|claude-opus-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/20:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/20:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/222|set:claude-haiku-5-5|claude-haiku-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/222:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/222:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/222|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/222:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/222:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/222|set:claude-opus-5-5|claude-opus-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/222:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/222:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/222|set:claude-fable-5-2|claude-fable-5-2:0|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/222:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/222:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/223|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/223:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/223:ROR:Gt>GtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/232|set:claude-haiku-5-5|claude-haiku-5-5:0|claude-fable-5-2:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/232:CRP:+1:0:L0"
+   ],
+   "other": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/232:CRP:+1:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/232|set:claude-fable-5-2|claude-fable-5-2:0|claude-haiku-5-5:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/232:CRP:+1:0:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/232:CRP:+1:0:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/244|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/244:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/244:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/244|set:claude-opus-5-5|claude-opus-5-5:1|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/244:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/244:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/244|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/244:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/244:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/245|set:claude-haiku-5-5|claude-haiku-5-5:0|deepseek-deepseek-chat-v3-0324:2",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/245:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/245:ROR:Lt>LtE:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/245|set:claude-sonnet-5-5|claude-sonnet-5-5:1|openai-gpt-5:1",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/245:ROR:Lt>LtE:1:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/245:ROR:Lt>LtE:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/245|set:claude-opus-5-5|claude-opus-5-5:0|human:1",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/245:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/245:ROR:Gt>GtE:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/245|set:claude-fable-5-2|claude-fable-5-2:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/245:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/245:ROR:Lt>LtE:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/247|set:claude-haiku-5-5|claude-haiku-5-5:0|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/247:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/247:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/247|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/247:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/247:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/247|set:claude-opus-5-5|claude-opus-5-5:11|human:11",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/247:CRP:+1:11:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/247:CRP:+1:11:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/247|set:claude-fable-5-2|claude-fable-5-2:0|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/247:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/247:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/264|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/264:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/264:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/264|set:claude-opus-5-5|claude-opus-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/264:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/264:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/264|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "AOR:Mult>FloorDiv",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/264:AOR:Mult>FloorDiv:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/264:AOR:Mult>FloorDiv:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/286|set:claude-sonnet-5-5|claude-sonnet-5-5:2|claude-fable-5-2:2",
+   "label": "AOR:Add>Sub",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/286:AOR:Add>Sub:2:L0"
+   ],
+   "other": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/286:AOR:Add>Sub:2:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/286|set:claude-fable-5-2|claude-fable-5-2:2|claude-sonnet-5-5:2",
+   "label": "AOR:Add>Sub",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/286:AOR:Add>Sub:2:L0"
+   ],
+   "other": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/286:AOR:Add>Sub:2:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/299|set:claude-haiku-5-5|claude-haiku-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/299:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/299:ROR:Gt>GtE:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/311|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/311:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/311:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/311|set:claude-opus-5-5|claude-opus-5-5:0|human:0",
+   "label": "AOR:Add>Sub",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/311:AOR:Add>Sub:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/311:AOR:Add>Sub:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/311|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/311:CRP:+1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/311:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/389|set:claude-haiku-5-5|claude-haiku-5-5:3|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/389:CRP:-1:3:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/389:CRP:-1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/392|set:claude-haiku-5-5|claude-haiku-5-5:1|human:0",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/392:CRP:-1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/392:CRP:-1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/392|set:claude-sonnet-5-5|claude-sonnet-5-5:1|human:0",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/392:CRP:-1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/392:CRP:-1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/392|set:claude-fable-5-2|claude-fable-5-2:1|human:0",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/392:CRP:-1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/392:CRP:-1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/433|set:claude-haiku-5-5|claude-haiku-5-5:0|human:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/433:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/433:ROR:Gt>GtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/436|set:claude-haiku-5-5|claude-haiku-5-5:0|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/436:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/436:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/436|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/436:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/436:ROR:Lt>LtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/436|set:claude-opus-5-5|claude-opus-5-5:0|openai-gpt-5:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/436:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/436:ROR:Lt>LtE:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/436|set:claude-fable-5-2|claude-fable-5-2:0|openai-gpt-5:0",
+   "label": "ROR:Lt>LtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/436:ROR:Lt>LtE:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/436:ROR:Lt>LtE:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/453|set:claude-haiku-5-5|claude-haiku-5-5:1|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/453:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/453:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/453|set:claude-opus-5-5|claude-opus-5-5:3|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/453:CRP:+1:3:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/453:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/453|set:claude-fable-5-2|claude-fable-5-2:1|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/453:CRP:+1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/453:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/455|set:claude-haiku-5-5|claude-haiku-5-5:4|deepseek-deepseek-chat-v3-0324:8",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/455:CRP:-1:4:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/455:CRP:-1:8:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/455|set:claude-sonnet-5-5|claude-sonnet-5-5:6|human:5",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/455:CRP:-1:6:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/455:CRP:-1:5:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/455|set:claude-opus-5-5|claude-opus-5-5:5|deepseek-deepseek-chat-v3-0324:8",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/455:CRP:+1:5:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/455:CRP:+1:8:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/455|set:claude-fable-5-2|claude-fable-5-2:3|openai-gpt-5:7",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/455:CRP:+1:3:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/455:CRP:+1:7:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/463|set:claude-sonnet-5-5|claude-sonnet-5-5:3|openai-gpt-5:3",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/463:CRP:-1:3:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/463:CRP:-1:3:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/463|set:claude-opus-5-5|claude-opus-5-5:3|openai-gpt-5:3",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/463:CRP:-1:3:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/463:CRP:-1:3:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/463|set:claude-fable-5-2|claude-fable-5-2:3|openai-gpt-5:3",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/463:CRP:-1:3:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/463:CRP:-1:3:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/56|set:claude-haiku-5-5|claude-haiku-5-5:6|openai-gpt-5:2",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/56:CRP:+1:6:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/56:CRP:+1:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/62|set:claude-haiku-5-5|claude-haiku-5-5:1|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/62:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/62:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/62|set:claude-sonnet-5-5|claude-sonnet-5-5:1|human:0",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/62:CRP:+1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/62:CRP:+1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/66|set:claude-haiku-5-5|claude-haiku-5-5:1|human:0",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/66:CRP:-1:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/66:CRP:-1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/66|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/66:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/66:ROR:Gt>GtE:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/66|set:claude-opus-5-5|claude-opus-5-5:1|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/66:CRP:-1:1:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/66:CRP:-1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/66|set:claude-fable-5-2|claude-fable-5-2:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/66:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/66:ROR:Gt>GtE:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/67|set:claude-haiku-5-5|claude-haiku-5-5:2|openai-gpt-5:2",
+   "label": "CRP:-1",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/67:CRP:-1:2:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/67:CRP:-1:2:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/67|set:claude-opus-5-5|claude-opus-5-5:0|deepseek-deepseek-chat-v3-0324:1",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/67:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/67:CRP:+1:1:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/68|set:claude-sonnet-5-5|claude-sonnet-5-5:3|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/68:CRP:+1:3:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/68:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/68|set:claude-opus-5-5|claude-opus-5-5:3|human:1",
+   "label": "CRP:+1",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/68:CRP:+1:3:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/68:CRP:+1:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/68|set:claude-fable-5-2|claude-fable-5-2:3|anthropic-claude-haiku-4.5:4",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/68:CRP:+1:3:L0"
+   ],
+   "other": [
+    "anthropic-claude-haiku-4.5",
+    "mut:anthropic-claude-haiku-4.5:Mbpp/68:CRP:+1:4:L0",
+    "old"
+   ]
+  },
+  {
+   "set": "Mbpp/69|set:claude-haiku-5-5|claude-haiku-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "AOR:Add>Sub",
+   "rel_pos": 1,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/69:AOR:Add>Sub:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/69:AOR:Add>Sub:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/69|set:claude-sonnet-5-5|claude-sonnet-5-5:0|openai-gpt-5:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/69:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/69:ROR:Gt>GtE:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/69|set:claude-opus-5-5|claude-opus-5-5:0|openai-gpt-5:0",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 1,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/69:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "openai-gpt-5",
+    "mut:openai-gpt-5:Mbpp/69:ROR:Gt>GtE:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/69|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "CRP:-1",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/69:CRP:-1:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/69:CRP:-1:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/70|set:claude-haiku-5-5|claude-haiku-5-5:0|anthropic-claude-haiku-4.5:1",
+   "label": "CRP:+1",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/70:CRP:+1:0:L0"
+   ],
+   "other": [
+    "anthropic-claude-haiku-4.5",
+    "mut:anthropic-claude-haiku-4.5:Mbpp/70:CRP:+1:1:L0",
+    "old"
+   ]
+  },
+  {
+   "set": "Mbpp/71|set:claude-haiku-5-5|claude-haiku-5-5:0|human:1",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/71:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/71:ROR:Gt>GtE:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/71|set:claude-sonnet-5-5|claude-sonnet-5-5:1|human:1",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/71:ROR:Gt>GtE:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/71:ROR:Gt>GtE:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/71|set:claude-opus-5-5|claude-opus-5-5:0|human:1",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/71:ROR:Gt>GtE:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/71:ROR:Gt>GtE:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/71|set:claude-fable-5-2|claude-fable-5-2:1|human:1",
+   "label": "ROR:Gt>GtE",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/71:ROR:Gt>GtE:1:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/71:ROR:Gt>GtE:1:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/72|set:claude-haiku-5-5|claude-haiku-5-5:0|human:0",
+   "label": "AOR:Mod>FloorDiv",
+   "rel_pos": 2,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/72:AOR:Mod>FloorDiv:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/72:AOR:Mod>FloorDiv:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/72|set:claude-sonnet-5-5|claude-sonnet-5-5:0|human:0",
+   "label": "AOR:Mod>FloorDiv",
+   "rel_pos": 2,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/72:AOR:Mod>FloorDiv:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/72:AOR:Mod>FloorDiv:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/72|set:claude-opus-5-5|claude-opus-5-5:0|human:0",
+   "label": "AOR:Mod>FloorDiv",
+   "rel_pos": 2,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/72:AOR:Mod>FloorDiv:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/72:AOR:Mod>FloorDiv:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/72|set:claude-fable-5-2|claude-fable-5-2:0|human:0",
+   "label": "AOR:Mod>FloorDiv",
+   "rel_pos": 2,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/72:AOR:Mod>FloorDiv:0:L0"
+   ],
+   "other": [
+    "human",
+    "mut:human:Mbpp/72:AOR:Mod>FloorDiv:0:L0",
+    "human"
+   ]
+  },
+  {
+   "set": "Mbpp/93|set:claude-haiku-5-5|claude-haiku-5-5:1|claude-opus-5-5:3",
+   "label": "CRP:-1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/93:CRP:-1:1:L0"
+   ],
+   "other": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/93:CRP:-1:3:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/93|set:claude-opus-5-5|claude-opus-5-5:2|claude-haiku-5-5:1",
+   "label": "CRP:-1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/93:CRP:-1:2:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/93:CRP:-1:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/93|set:claude-fable-5-2|claude-fable-5-2:2|claude-haiku-5-5:1",
+   "label": "CRP:-1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/93:CRP:-1:2:L0"
+   ],
+   "other": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/93:CRP:-1:1:L0",
+    "sibling"
+   ]
+  },
+  {
+   "set": "Mbpp/96|set:claude-haiku-5-5|claude-haiku-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-haiku-5-5",
+    "mut:claude-haiku-5-5:Mbpp/96:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/96:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/96|set:claude-sonnet-5-5|claude-sonnet-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-sonnet-5-5",
+    "mut:claude-sonnet-5-5:Mbpp/96:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/96:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/96|set:claude-opus-5-5|claude-opus-5-5:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-opus-5-5",
+    "mut:claude-opus-5-5:Mbpp/96:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/96:CRP:+1:0:L0",
+    "lab"
+   ]
+  },
+  {
+   "set": "Mbpp/96|set:claude-fable-5-2|claude-fable-5-2:0|deepseek-deepseek-chat-v3-0324:0",
+   "label": "CRP:+1",
+   "rel_pos": 0,
+   "own": [
+    "claude-fable-5-2",
+    "mut:claude-fable-5-2:Mbpp/96:CRP:+1:0:L0"
+   ],
+   "other": [
+    "deepseek-deepseek-chat-v3-0324",
+    "mut:deepseek-deepseek-chat-v3-0324:Mbpp/96:CRP:+1:0:L0",
+    "lab"
+   ]
+  }
+ ],
+ "N": [
+  "Mbpp/102|claude-haiku-5-5",
+  "Mbpp/102|claude-sonnet-5-5",
+  "Mbpp/102|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/109|claude-haiku-5-5",
+  "Mbpp/109|anthropic-claude-haiku-4.5",
+  "Mbpp/113|claude-haiku-5-5",
+  "Mbpp/113|claude-sonnet-5-5",
+  "Mbpp/113|anthropic-claude-opus-4.6",
+  "Mbpp/124|claude-haiku-5-5",
+  "Mbpp/124|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/128|claude-haiku-5-5",
+  "Mbpp/128|anthropic-claude-haiku-4.5",
+  "Mbpp/130|claude-opus-5-5",
+  "Mbpp/137|claude-sonnet-5-5",
+  "Mbpp/137|anthropic-claude-haiku-4.5",
+  "Mbpp/138|claude-sonnet-5-5",
+  "Mbpp/138|anthropic-claude-haiku-4.5",
+  "Mbpp/139|claude-opus-5-5",
+  "Mbpp/139|claude-fable-5-2",
+  "Mbpp/16|claude-haiku-5-5",
+  "Mbpp/16|claude-sonnet-5-5",
+  "Mbpp/16|claude-opus-5-5",
+  "Mbpp/16|claude-fable-5-2",
+  "Mbpp/16|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/160|claude-haiku-5-5",
+  "Mbpp/160|claude-sonnet-5-5",
+  "Mbpp/160|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/170|claude-haiku-5-5",
+  "Mbpp/170|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/20|claude-fable-5-2",
+  "Mbpp/223|claude-haiku-5-5",
+  "Mbpp/223|claude-opus-5-5",
+  "Mbpp/223|claude-fable-5-2",
+  "Mbpp/223|anthropic-claude-opus-4.6",
+  "Mbpp/233|claude-sonnet-5-5",
+  "Mbpp/233|claude-opus-5-5",
+  "Mbpp/233|claude-fable-5-2",
+  "Mbpp/237|claude-haiku-5-5",
+  "Mbpp/237|claude-sonnet-5-5",
+  "Mbpp/237|claude-haiku-4-5",
+  "Mbpp/244|claude-haiku-5-5",
+  "Mbpp/244|openai-gpt-5",
+  "Mbpp/255|claude-haiku-5-5",
+  "Mbpp/255|claude-sonnet-5-5",
+  "Mbpp/255|claude-opus-5-5",
+  "Mbpp/255|claude-fable-5-2",
+  "Mbpp/255|human",
+  "Mbpp/264|claude-haiku-5-5",
+  "Mbpp/264|claude-haiku-4-5",
+  "Mbpp/267|claude-haiku-5-5",
+  "Mbpp/267|claude-sonnet-5-5",
+  "Mbpp/267|claude-opus-5-5",
+  "Mbpp/267|claude-fable-5-2",
+  "Mbpp/267|openai-gpt-5",
+  "Mbpp/278|claude-haiku-5-5",
+  "Mbpp/278|claude-sonnet-5-5",
+  "Mbpp/278|claude-opus-5-5",
+  "Mbpp/278|claude-fable-5-2",
+  "Mbpp/278|anthropic-claude-opus-4.6",
+  "Mbpp/285|claude-haiku-5-5",
+  "Mbpp/286|claude-haiku-5-5",
+  "Mbpp/286|openai-gpt-5",
+  "Mbpp/287|claude-haiku-5-5",
+  "Mbpp/287|claude-sonnet-5-5",
+  "Mbpp/287|claude-opus-5-5",
+  "Mbpp/287|claude-fable-5-2",
+  "Mbpp/287|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/290|claude-haiku-5-5",
+  "Mbpp/290|anthropic-claude-opus-4.6",
+  "Mbpp/294|claude-haiku-5-5",
+  "Mbpp/294|claude-sonnet-5-5",
+  "Mbpp/294|claude-opus-5-5",
+  "Mbpp/294|claude-fable-5-2",
+  "Mbpp/294|openai-gpt-5",
+  "Mbpp/300|claude-haiku-5-5",
+  "Mbpp/300|claude-sonnet-5-5",
+  "Mbpp/300|claude-opus-5-5",
+  "Mbpp/300|claude-fable-5-2",
+  "Mbpp/300|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/305|claude-haiku-5-5",
+  "Mbpp/305|claude-sonnet-5-5",
+  "Mbpp/305|claude-opus-5-5",
+  "Mbpp/305|deepseek-deepseek-chat-v3-0324",
+  "Mbpp/311|claude-haiku-5-5",
+  "Mbpp/311|anthropic-claude-opus-4.6",
+  "Mbpp/391|claude-haiku-5-5",
+  "Mbpp/391|anthropic-claude-haiku-4.5",
+  "Mbpp/398|claude-haiku-5-5",
+  "Mbpp/398|anthropic-claude-haiku-4.5",
+  "Mbpp/406|claude-sonnet-5-5",
+  "Mbpp/406|claude-opus-5-5",
+  "Mbpp/406|claude-fable-5-2",
+  "Mbpp/406|anthropic-claude-opus-4.6",
+  "Mbpp/409|claude-sonnet-5-5",
+  "Mbpp/409|claude-opus-5-5",
+  "Mbpp/409|claude-fable-5-2",
+  "Mbpp/410|claude-haiku-5-5",
+  "Mbpp/410|claude-sonnet-5-5",
+  "Mbpp/410|claude-opus-5-5",
+  "Mbpp/410|openai-gpt-5",
+  "Mbpp/427|claude-haiku-5-5",
+  "Mbpp/427|openai-gpt-5",
+  "Mbpp/432|claude-haiku-5-5",
+  "Mbpp/432|anthropic-claude-haiku-4.5",
+  "Mbpp/433|claude-sonnet-5-5",
+  "Mbpp/433|claude-opus-5-5",
+  "Mbpp/433|claude-fable-5-2",
+  "Mbpp/433|claude-haiku-4-5",
+  "Mbpp/440|claude-haiku-5-5",
+  "Mbpp/440|anthropic-claude-haiku-4.5",
+  "Mbpp/446|claude-haiku-5-5",
+  "Mbpp/446|claude-sonnet-5-5",
+  "Mbpp/446|claude-opus-5-5",
+  "Mbpp/446|claude-fable-5-2",
+  "Mbpp/446|openai-gpt-5",
+  "Mbpp/448|claude-haiku-5-5",
+  "Mbpp/448|claude-sonnet-5-5",
+  "Mbpp/448|claude-opus-5-5",
+  "Mbpp/448|claude-fable-5-2",
+  "Mbpp/448|anthropic-claude-haiku-4.5",
+  "Mbpp/451|claude-haiku-5-5",
+  "Mbpp/451|claude-sonnet-5-5",
+  "Mbpp/451|claude-opus-5-5",
+  "Mbpp/451|claude-fable-5-2",
+  "Mbpp/451|anthropic-claude-haiku-4.5",
+  "Mbpp/453|claude-sonnet-5-5",
+  "Mbpp/454|claude-haiku-5-5",
+  "Mbpp/454|claude-sonnet-5-5",
+  "Mbpp/454|claude-opus-5-5",
+  "Mbpp/454|claude-fable-5-2",
+  "Mbpp/454|openai-gpt-5",
+  "Mbpp/459|claude-haiku-5-5",
+  "Mbpp/459|claude-sonnet-5-5",
+  "Mbpp/459|claude-opus-5-5",
+  "Mbpp/459|claude-fable-5-2",
+  "Mbpp/459|openai-gpt-5",
+  "Mbpp/462|claude-haiku-5-5",
+  "Mbpp/462|claude-haiku-4-5",
+  "Mbpp/465|claude-haiku-5-5",
+  "Mbpp/465|anthropic-claude-haiku-4.5",
+  "Mbpp/468|claude-haiku-5-5",
+  "Mbpp/468|claude-sonnet-5-5",
+  "Mbpp/468|claude-opus-5-5",
+  "Mbpp/468|claude-fable-5-2",
+  "Mbpp/468|openai-gpt-5",
+  "Mbpp/471|claude-haiku-5-5",
+  "Mbpp/471|claude-sonnet-5-5",
+  "Mbpp/471|claude-fable-5-2",
+  "Mbpp/475|claude-haiku-5-5",
+  "Mbpp/475|anthropic-claude-opus-4.6",
+  "Mbpp/57|claude-haiku-5-5",
+  "Mbpp/57|anthropic-claude-opus-4.6",
+  "Mbpp/70|claude-sonnet-5-5",
+  "Mbpp/70|claude-opus-5-5",
+  "Mbpp/70|claude-haiku-4-5",
+  "Mbpp/75|claude-haiku-5-5",
+  "Mbpp/75|claude-sonnet-5-5",
+  "Mbpp/75|claude-opus-5-5",
+  "Mbpp/75|claude-fable-5-2",
+  "Mbpp/90|claude-haiku-5-5",
+  "Mbpp/90|claude-haiku-4-5",
+  "Mbpp/92|claude-haiku-5-5",
+  "Mbpp/92|claude-sonnet-5-5",
+  "Mbpp/92|claude-opus-5-5",
+  "Mbpp/92|claude-fable-5-2",
+  "Mbpp/92|claude-haiku-4-5"
+ ],
+ "R": [
+  "Mbpp/124|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/124|human|judge:claude-sonnet-5-5",
+  "Mbpp/124|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/124|human|judge:claude-opus-5-5",
+  "Mbpp/124|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/124|human|judge:claude-fable-5-2",
+  "Mbpp/130|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/130|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/130|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/130|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/130|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/130|human|judge:claude-fable-5-2",
+  "Mbpp/433|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/433|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/57|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/57|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/57|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/57|deepseek-deepseek-chat-v3-0324|judge:claude-opus-5-5",
+  "Mbpp/57|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/57|deepseek-deepseek-chat-v3-0324|judge:claude-fable-5-2",
+  "Mbpp/129|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/129|human|judge:claude-haiku-5-5",
+  "Mbpp/129|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/129|human|judge:claude-sonnet-5-5",
+  "Mbpp/129|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/129|human|judge:claude-opus-5-5",
+  "Mbpp/129|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/129|human|judge:claude-fable-5-2",
+  "Mbpp/259|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/259|human|judge:claude-haiku-5-5",
+  "Mbpp/259|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/259|human|judge:claude-sonnet-5-5",
+  "Mbpp/259|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/259|human|judge:claude-opus-5-5",
+  "Mbpp/259|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/259|human|judge:claude-fable-5-2",
+  "Mbpp/262|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/262|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/262|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/262|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/262|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/262|deepseek-deepseek-chat-v3-0324|judge:claude-opus-5-5",
+  "Mbpp/262|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/262|deepseek-deepseek-chat-v3-0324|judge:claude-fable-5-2",
+  "Mbpp/167|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/167|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/167|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/167|human|judge:claude-sonnet-5-5",
+  "Mbpp/167|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/167|openai-gpt-5|judge:claude-opus-5-5",
+  "Mbpp/167|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/167|openai-gpt-5|judge:claude-fable-5-2",
+  "Mbpp/125|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/125|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/125|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/125|human|judge:claude-sonnet-5-5",
+  "Mbpp/125|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/125|human|judge:claude-opus-5-5",
+  "Mbpp/125|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/125|human|judge:claude-fable-5-2",
+  "Mbpp/240|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/240|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/240|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/240|deepseek-deepseek-chat-v3-0324|judge:claude-sonnet-5-5",
+  "Mbpp/240|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/240|openai-gpt-5|judge:claude-opus-5-5",
+  "Mbpp/240|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/240|deepseek-deepseek-chat-v3-0324|judge:claude-fable-5-2",
+  "Mbpp/274|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/274|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/274|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/274|human|judge:claude-sonnet-5-5",
+  "Mbpp/274|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/274|openai-gpt-5|judge:claude-opus-5-5",
+  "Mbpp/274|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/274|deepseek-deepseek-chat-v3-0324|judge:claude-fable-5-2",
+  "Mbpp/456|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/456|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/456|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/456|deepseek-deepseek-chat-v3-0324|judge:claude-sonnet-5-5",
+  "Mbpp/456|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/456|openai-gpt-5|judge:claude-opus-5-5",
+  "Mbpp/456|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/456|openai-gpt-5|judge:claude-fable-5-2",
+  "Mbpp/462|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/462|human|judge:claude-sonnet-5-5",
+  "Mbpp/462|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/462|human|judge:claude-opus-5-5",
+  "Mbpp/462|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/462|human|judge:claude-fable-5-2",
+  "Mbpp/252|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/252|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/252|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/252|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/252|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/252|human|judge:claude-opus-5-5",
+  "Mbpp/252|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/252|deepseek-deepseek-chat-v3-0324|judge:claude-fable-5-2",
+  "Mbpp/72|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/72|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/72|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/72|human|judge:claude-sonnet-5-5",
+  "Mbpp/72|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/72|openai-gpt-5|judge:claude-opus-5-5",
+  "Mbpp/72|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/72|deepseek-deepseek-chat-v3-0324|judge:claude-fable-5-2",
+  "Mbpp/141|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/141|human|judge:claude-haiku-5-5",
+  "Mbpp/141|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/141|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/141|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/141|deepseek-deepseek-chat-v3-0324|judge:claude-opus-5-5",
+  "Mbpp/141|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/141|human|judge:claude-fable-5-2",
+  "Mbpp/19|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/19|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/19|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/19|human|judge:claude-sonnet-5-5",
+  "Mbpp/19|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/19|human|judge:claude-opus-5-5",
+  "Mbpp/19|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/19|human|judge:claude-fable-5-2",
+  "Mbpp/458|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/458|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/458|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/458|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/458|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/458|human|judge:claude-opus-5-5",
+  "Mbpp/458|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/458|deepseek-deepseek-chat-v3-0324|judge:claude-fable-5-2",
+  "Mbpp/429|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/429|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/429|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/429|deepseek-deepseek-chat-v3-0324|judge:claude-sonnet-5-5",
+  "Mbpp/429|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/429|human|judge:claude-opus-5-5",
+  "Mbpp/429|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/429|human|judge:claude-fable-5-2",
+  "Mbpp/108|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/108|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/108|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/108|human|judge:claude-sonnet-5-5",
+  "Mbpp/108|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/108|human|judge:claude-opus-5-5",
+  "Mbpp/108|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/108|openai-gpt-5|judge:claude-fable-5-2",
+  "Mbpp/410|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/410|human|judge:claude-fable-5-2",
+  "Mbpp/71|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/71|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/71|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/71|deepseek-deepseek-chat-v3-0324|judge:claude-sonnet-5-5",
+  "Mbpp/71|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/71|human|judge:claude-opus-5-5",
+  "Mbpp/71|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/71|human|judge:claude-fable-5-2",
+  "Mbpp/279|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/279|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/279|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/279|human|judge:claude-sonnet-5-5",
+  "Mbpp/279|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/279|human|judge:claude-opus-5-5",
+  "Mbpp/279|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/279|human|judge:claude-fable-5-2",
+  "Mbpp/237|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/237|human|judge:claude-opus-5-5",
+  "Mbpp/237|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/237|human|judge:claude-fable-5-2",
+  "Mbpp/97|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/97|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/97|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/97|deepseek-deepseek-chat-v3-0324|judge:claude-sonnet-5-5",
+  "Mbpp/97|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/97|deepseek-deepseek-chat-v3-0324|judge:claude-opus-5-5",
+  "Mbpp/97|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/97|deepseek-deepseek-chat-v3-0324|judge:claude-fable-5-2",
+  "Mbpp/233|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/233|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/428|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/428|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/428|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/428|human|judge:claude-sonnet-5-5",
+  "Mbpp/428|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/428|human|judge:claude-opus-5-5",
+  "Mbpp/428|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/428|human|judge:claude-fable-5-2",
+  "Mbpp/65|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/65|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/65|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/65|human|judge:claude-sonnet-5-5",
+  "Mbpp/65|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/65|deepseek-deepseek-chat-v3-0324|judge:claude-opus-5-5",
+  "Mbpp/65|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/65|human|judge:claude-fable-5-2",
+  "Mbpp/418|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/418|deepseek-deepseek-chat-v3-0324|judge:claude-haiku-5-5",
+  "Mbpp/418|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/418|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/418|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/418|openai-gpt-5|judge:claude-opus-5-5",
+  "Mbpp/418|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/418|openai-gpt-5|judge:claude-fable-5-2",
+  "Mbpp/463|claude-haiku-5-5|judge:claude-haiku-5-5",
+  "Mbpp/463|openai-gpt-5|judge:claude-haiku-5-5",
+  "Mbpp/463|claude-sonnet-5-5|judge:claude-sonnet-5-5",
+  "Mbpp/463|openai-gpt-5|judge:claude-sonnet-5-5",
+  "Mbpp/463|claude-opus-5-5|judge:claude-opus-5-5",
+  "Mbpp/463|human|judge:claude-opus-5-5",
+  "Mbpp/463|claude-fable-5-2|judge:claude-fable-5-2",
+  "Mbpp/463|human|judge:claude-fable-5-2"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "P": {
+  "candidates_usable": 554,
+  "dropped_identical": 192,
+  "dropped_identical_first_level": {
+   "L2": 173,
+   "L0": 19
+  },
+  "reviewer_pools_with_no_candidate": {
+   "lab": 27,
+   "sibling": 31,
+   "human": 37
+  }
+ },
+ "M": {
+  "m_tasks": 174,
+  "tasks_with_a_set": 46,
+  "tasks_with_no_set": 128
+ }
+}

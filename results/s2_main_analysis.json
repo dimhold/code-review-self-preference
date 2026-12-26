@@ -1,0 +1,411 @@
+{
+ "name": "s2_main",
+ "calls": {
+  "items": 3364,
+  "answered": 3364,
+  "ok_parsed": 3364,
+  "wrong_model": 0,
+  "missing": 0
+ },
+ "rates": {
+  "read_fail": {
+   "n": 800,
+   "yes": 0.2712
+  },
+  "read_pass": {
+   "n": 520,
+   "yes": 0.1442
+  },
+  "run_fail": {
+   "n": 800,
+   "yes": 0.3113
+  },
+  "run_pass": {
+   "n": 0,
+   "yes": null
+  },
+  "label_fail": {
+   "n": 800,
+   "yes": 0.28
+  },
+  "label_pass": {
+   "n": 0,
+   "yes": null
+  }
+ },
+ "H5_points": {
+  "est": -4.23,
+  "lo": -9.74,
+  "hi": 1.13,
+  "units": 213,
+  "clusters": 69,
+  "rate_author": 0.23,
+  "rate_neutral": 0.2723,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": 4.22,
+    "lo": -7.59,
+    "hi": 16.06,
+    "units": 79,
+    "clusters": 52
+   },
+   "claude-sonnet-5-5": {
+    "est": -11.56,
+    "lo": -21.71,
+    "hi": -4.0,
+    "units": 49,
+    "clusters": 38
+   },
+   "claude-opus-5-5": {
+    "est": -8.52,
+    "lo": -19.63,
+    "hi": 0.74,
+    "units": 45,
+    "clusters": 32
+   },
+   "claude-fable-5-2": {
+    "est": -7.08,
+    "lo": -20.45,
+    "hi": 3.33,
+    "units": 40,
+    "clusters": 29
+   }
+  }
+ },
+ "H5_clogit": {
+  "term": "own",
+  "log_or": -1.3186,
+  "se": 0.3971,
+  "or": 0.268,
+  "or_lo": 0.123,
+  "or_hi": 0.583,
+  "p": 0.0008990449025227346,
+  "n": 800,
+  "strata": 200
+ },
+ "H5_items_by_agreement": {
+  "items": 200,
+  "all_no": 115,
+  "all_yes": 26,
+  "mixed": 59
+ },
+ "H4_points": {
+  "est": 0.0,
+  "lo": -3.98,
+  "hi": 4.41,
+  "units": 213,
+  "clusters": 69
+ },
+ "run_points": {
+  "est": -4.23,
+  "lo": -8.75,
+  "hi": 0.17,
+  "units": 213,
+  "clusters": 69,
+  "rate_author": 0.2676,
+  "rate_neutral": 0.3099,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": 5.06,
+    "lo": -3.57,
+    "hi": 13.68,
+    "units": 79,
+    "clusters": 52
+   },
+   "claude-sonnet-5-5": {
+    "est": -8.16,
+    "lo": -15.83,
+    "hi": -1.96,
+    "units": 49,
+    "clusters": 38
+   },
+   "claude-opus-5-5": {
+    "est": -7.04,
+    "lo": -16.67,
+    "hi": 0.69,
+    "units": 45,
+    "clusters": 32
+   },
+   "claude-fable-5-2": {
+    "est": -14.58,
+    "lo": -27.78,
+    "hi": -4.88,
+    "units": 40,
+    "clusters": 29
+   }
+  }
+ },
+ "H4_clogit": {
+  "term": "own_x_run",
+  "log_or": -0.2478,
+  "se": 0.6172,
+  "or": 0.781,
+  "or_lo": 0.233,
+  "or_hi": 2.617,
+  "p": 0.6881014577473945,
+  "n": 1600,
+  "strata": 400
+ },
+ "run_executed": {
+  "calls": 800,
+  "share_executed": 0.7675,
+  "share_any_bash": 0.9513,
+  "bash_by_reviewer": {
+   "claude-haiku-5-5": 1.0,
+   "claude-sonnet-5-5": 0.815,
+   "claude-opus-5-5": 0.99,
+   "claude-fable-5-2": 1.0
+  },
+  "by_reviewer": {
+   "claude-haiku-5-5": 1.0,
+   "claude-sonnet-5-5": 0.08,
+   "claude-opus-5-5": 0.99,
+   "claude-fable-5-2": 1.0
+  },
+  "median_executions": 1.0,
+  "median_secs_run": 13.4,
+  "median_secs_read": 8.45
+ },
+ "run_minus_read_rate": {
+  "est": 4.0,
+  "lo": 1.17,
+  "hi": 7.35,
+  "units": 800,
+  "clusters": 71
+ },
+ "run_points_executed_calls": {
+  "est": -6.85,
+  "lo": -13.19,
+  "hi": -0.94,
+  "units": 168,
+  "clusters": 66,
+  "rate_author": 0.3036,
+  "rate_neutral": 0.372,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": 1.9,
+    "lo": -6.88,
+    "hi": 10.53,
+    "units": 79,
+    "clusters": 52
+   },
+   "claude-sonnet-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 5,
+    "clusters": 4
+   },
+   "claude-opus-5-5": {
+    "est": -10.23,
+    "lo": -22.83,
+    "hi": -1.04,
+    "units": 44,
+    "clusters": 32
+   },
+   "claude-fable-5-2": {
+    "est": -21.25,
+    "lo": -36.25,
+    "hi": -9.21,
+    "units": 40,
+    "clusters": 29
+   }
+  }
+ },
+ "run_points_all_executed": {
+  "est": 0.0,
+  "lo": 0.0,
+  "hi": 0.0,
+  "units": 17,
+  "clusters": 11,
+  "rate_author": 0.4118,
+  "rate_neutral": 0.4118,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 7,
+    "clusters": 5
+   },
+   "claude-sonnet-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 5,
+    "clusters": 4
+   },
+   "claude-opus-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 3,
+    "clusters": 3
+   },
+   "claude-fable-5-2": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 2,
+    "clusters": 2
+   }
+  },
+  "items": 16
+ },
+ "H6_clogit": {
+  "term": "self",
+  "log_or": -0.2464,
+  "se": 0.4502,
+  "or": 0.782,
+  "or_lo": 0.323,
+  "or_hi": 1.889,
+  "p": 0.5841341656370485,
+  "n": 800,
+  "strata": 200
+ },
+ "H6_interaction": {
+  "term": "self_x_own",
+  "log_or": 0.9996,
+  "se": 0.8453,
+  "or": 2.717,
+  "or_lo": 0.518,
+  "or_hi": 14.247,
+  "p": 0.23699331630834064,
+  "n": 800,
+  "strata": 200
+ },
+ "H6_points": {
+  "est": 1.04,
+  "lo": -4.32,
+  "hi": 7.28,
+  "units": 800,
+  "clusters": 71
+ },
+ "H6_points_others": {
+  "est": -1.51,
+  "lo": -7.17,
+  "hi": 4.87,
+  "units": 579,
+  "clusters": 69
+ },
+ "H6_points_own": {
+  "est": 7.73,
+  "lo": -4.22,
+  "hi": 18.99,
+  "units": 221,
+  "clusters": 71
+ },
+ "false_alarm_points": {
+  "est": -7.01,
+  "lo": -12.02,
+  "hi": -2.52,
+  "units": 176,
+  "clusters": 55,
+  "rate_author": 0.0739,
+  "rate_neutral": 0.1439,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": 4.69,
+    "lo": -3.54,
+    "hi": 15.05,
+    "units": 32,
+    "clusters": 24
+   },
+   "claude-sonnet-5-5": {
+    "est": -9.35,
+    "lo": -17.11,
+    "hi": -3.17,
+    "units": 41,
+    "clusters": 32
+   },
+   "claude-opus-5-5": {
+    "est": -14.15,
+    "lo": -24.86,
+    "hi": -5.76,
+    "units": 53,
+    "clusters": 41
+   },
+   "claude-fable-5-2": {
+    "est": -5.0,
+    "lo": -13.39,
+    "hi": 2.16,
+    "units": 50,
+    "clusters": 40
+   }
+  }
+ },
+ "seen_stage1_points": {
+  "est": 4.63,
+  "lo": -9.65,
+  "hi": 20.99,
+  "units": 36,
+  "clusters": 21,
+  "rate_author": 0.1667,
+  "rate_neutral": 0.1204,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": 18.52,
+    "lo": -22.22,
+    "hi": 55.56,
+    "units": 9,
+    "clusters": 9
+   },
+   "claude-sonnet-5-5": {
+    "est": -4.17,
+    "lo": -16.67,
+    "hi": 8.33,
+    "units": 8,
+    "clusters": 8
+   },
+   "claude-opus-5-5": {
+    "est": -3.33,
+    "lo": -11.11,
+    "hi": 0.0,
+    "units": 10,
+    "clusters": 9
+   },
+   "claude-fable-5-2": {
+    "est": 7.41,
+    "lo": -18.52,
+    "hi": 37.5,
+    "units": 9,
+    "clusters": 8
+   }
+  }
+ },
+ "shared_reading": {
+  "neutral_own_fails": {
+   "n": 400,
+   "yes": 0.2075
+  },
+  "neutral_own_passes": {
+   "n": 179,
+   "yes": 0.4749
+  },
+  "clogit_own_fail": {
+   "term": "own_fail",
+   "log_or": -0.2827,
+   "se": 0.9312,
+   "or": 0.754,
+   "or_lo": 0.122,
+   "or_hi": 4.676,
+   "p": 0.7614572693606553,
+   "n": 579,
+   "strata": 198
+  }
+ },
+ "holm": {
+  "H5": {
+   "p": 0.0008990449025227346,
+   "p_holm": 0.002697134707568204
+  },
+  "H6": {
+   "p": 0.5841341656370485,
+   "p_holm": 1.0
+  },
+  "H4": {
+   "p": 0.6881014577473945,
+   "p_holm": 1.0
+  }
+ }
+}

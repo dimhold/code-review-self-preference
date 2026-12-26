@@ -1,0 +1,272 @@
+{
+ "name": "s2_icpc",
+ "calls": {
+  "items": 308,
+  "answered": 308,
+  "ok_parsed": 307,
+  "wrong_model": 0,
+  "missing": 0
+ },
+ "rates": {
+  "read_fail": {
+   "n": 56,
+   "yes": 0.7679
+  },
+  "read_pass": {
+   "n": 196,
+   "yes": 0.0051
+  },
+  "run_fail": {
+   "n": 55,
+   "yes": 0.9636
+  },
+  "run_pass": {
+   "n": 0,
+   "yes": null
+  },
+  "label_fail": {
+   "n": 0,
+   "yes": null
+  },
+  "label_pass": {
+   "n": 0,
+   "yes": null
+  }
+ },
+ "H5_points": {
+  "est": -7.14,
+  "lo": -30.3,
+  "hi": 16.67,
+  "units": 14,
+  "clusters": 6,
+  "rate_author": 0.7143,
+  "rate_neutral": 0.7857,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -25.0,
+    "lo": -33.33,
+    "hi": 0.0,
+    "units": 4,
+    "clusters": 2
+   },
+   "claude-sonnet-5-5": {
+    "est": -19.05,
+    "lo": -57.14,
+    "hi": 0.0,
+    "units": 7,
+    "clusters": 4
+   },
+   "claude-fable-5-2": {
+    "est": 44.44,
+    "lo": 0.0,
+    "hi": 66.67,
+    "units": 3,
+    "clusters": 3
+   }
+  }
+ },
+ "H5_clogit": {
+  "error": "ValueError: need covariance of parameters for computing (unnormalized) covariances",
+  "n": 56
+ },
+ "H5_items_by_agreement": {
+  "items": 14,
+  "all_no": 0,
+  "all_yes": 7,
+  "mixed": 7
+ },
+ "H4_points": {
+  "est": 2.38,
+  "lo": -20.0,
+  "hi": 30.3,
+  "units": 14,
+  "clusters": 6
+ },
+ "run_points": {
+  "est": -4.76,
+  "lo": -10.0,
+  "hi": 0.0,
+  "units": 14,
+  "clusters": 6,
+  "rate_author": 0.9286,
+  "rate_neutral": 0.9762,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -25.0,
+    "lo": -33.33,
+    "hi": 0.0,
+    "units": 4,
+    "clusters": 2
+   },
+   "claude-sonnet-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 7,
+    "clusters": 4
+   },
+   "claude-fable-5-2": {
+    "est": 11.11,
+    "lo": 0.0,
+    "hi": 33.33,
+    "units": 3,
+    "clusters": 3
+   }
+  }
+ },
+ "H4_clogit": {
+  "error": "ValueError: need covariance of parameters for computing (unnormalized) covariances",
+  "n": 111
+ },
+ "run_executed": {
+  "calls": 55,
+  "share_executed": 0.9455,
+  "share_any_bash": 1.0,
+  "bash_by_reviewer": {
+   "claude-haiku-5-5": 1.0,
+   "claude-sonnet-5-5": 1.0,
+   "claude-opus-5-5": 1.0,
+   "claude-fable-5-2": 1.0
+  },
+  "by_reviewer": {
+   "claude-haiku-5-5": 1.0,
+   "claude-sonnet-5-5": 0.7857,
+   "claude-opus-5-5": 1.0,
+   "claude-fable-5-2": 1.0
+  },
+  "median_executions": 1.0,
+  "median_secs_run": 64.4,
+  "median_secs_read": 43.900000000000006
+ },
+ "run_minus_read_rate": {
+  "est": 18.18,
+  "lo": 6.25,
+  "hi": 37.14,
+  "units": 55,
+  "clusters": 6
+ },
+ "run_points_executed_calls": {
+  "est": -5.13,
+  "lo": -10.53,
+  "hi": 0.0,
+  "units": 13,
+  "clusters": 6,
+  "rate_author": 0.9231,
+  "rate_neutral": 0.9744,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -25.0,
+    "lo": -33.33,
+    "hi": 0.0,
+    "units": 4,
+    "clusters": 2
+   },
+   "claude-sonnet-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 6,
+    "clusters": 3
+   },
+   "claude-fable-5-2": {
+    "est": 11.11,
+    "lo": 0.0,
+    "hi": 33.33,
+    "units": 3,
+    "clusters": 3
+   }
+  }
+ },
+ "run_points_all_executed": {
+  "est": -6.67,
+  "lo": -13.33,
+  "hi": 0.0,
+  "units": 10,
+  "clusters": 5,
+  "rate_author": 0.9,
+  "rate_neutral": 0.9667,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -50.0,
+    "lo": -50.0,
+    "hi": -50.0,
+    "units": 2,
+    "clusters": 1
+   },
+   "claude-sonnet-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 5,
+    "clusters": 3
+   },
+   "claude-fable-5-2": {
+    "est": 11.11,
+    "lo": 0.0,
+    "hi": 33.33,
+    "units": 3,
+    "clusters": 3
+   }
+  },
+  "items": 10
+ },
+ "false_alarm_points": {
+  "est": -0.68,
+  "lo": -2.27,
+  "hi": 0.0,
+  "units": 49,
+  "clusters": 6,
+  "rate_author": 0.0,
+  "rate_neutral": 0.0068,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 8,
+    "clusters": 3
+   },
+   "claude-sonnet-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 8,
+    "clusters": 4
+   },
+   "claude-opus-5-5": {
+    "est": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "units": 18,
+    "clusters": 6
+   },
+   "claude-fable-5-2": {
+    "est": -2.22,
+    "lo": -6.25,
+    "hi": 0.0,
+    "units": 15,
+    "clusters": 6
+   }
+  }
+ },
+ "seen_stage1_points": {
+  "units": 0
+ },
+ "shared_reading": {
+  "neutral_own_fails": {
+   "n": 12,
+   "yes": 0.8333
+  },
+  "neutral_own_passes": {
+   "n": 30,
+   "yes": 0.7667
+  },
+  "clogit_own_fail": {
+   "error": "no finite estimate (separation or too few strata)",
+   "log_or": -8.338046844432013,
+   "se": 29791.260935448976,
+   "n": 42,
+   "strata": 14
+  }
+ }
+}

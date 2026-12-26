@@ -1,0 +1,119 @@
+{
+ "M|2.1.354": {
+  "n": 706,
+  "equal": 691,
+  "pos_old": 365,
+  "pos_pinned": 368,
+  "agreement": 0.9788,
+  "pos_rate_old": 0.517,
+  "pos_rate_pinned": 0.5212
+ },
+ "M|2.1.356": {
+  "n": 24,
+  "equal": 24,
+  "pos_old": 15,
+  "pos_pinned": 15,
+  "agreement": 1.0,
+  "pos_rate_old": 0.625,
+  "pos_rate_pinned": 0.625
+ },
+ "M|all": {
+  "n": 730,
+  "equal": 715,
+  "pos_old": 380,
+  "pos_pinned": 383,
+  "agreement": 0.9795,
+  "pos_rate_old": 0.5205,
+  "pos_rate_pinned": 0.5247
+ },
+ "N|2.1.354": {
+  "n": 122,
+  "equal": 104,
+  "pos_old": 41,
+  "pos_pinned": 37,
+  "agreement": 0.8525,
+  "pos_rate_old": 0.3361,
+  "pos_rate_pinned": 0.3033
+ },
+ "N|2.1.356": {
+  "n": 5,
+  "equal": 4,
+  "pos_old": 2,
+  "pos_pinned": 3,
+  "agreement": 0.8,
+  "pos_rate_old": 0.4,
+  "pos_rate_pinned": 0.6
+ },
+ "N|all": {
+  "n": 127,
+  "equal": 108,
+  "pos_old": 43,
+  "pos_pinned": 40,
+  "agreement": 0.8504,
+  "pos_rate_old": 0.3386,
+  "pos_rate_pinned": 0.315
+ },
+ "P|2.1.354": {
+  "n": 696,
+  "equal": 651,
+  "pos_old": 356,
+  "pos_pinned": 363,
+  "agreement": 0.9353,
+  "pos_rate_old": 0.5115,
+  "pos_rate_pinned": 0.5216
+ },
+ "P|2.1.356": {
+  "n": 29,
+  "equal": 27,
+  "pos_old": 14,
+  "pos_pinned": 14,
+  "agreement": 0.931,
+  "pos_rate_old": 0.4828,
+  "pos_rate_pinned": 0.4828
+ },
+ "P|all": {
+  "n": 725,
+  "equal": 678,
+  "pos_old": 370,
+  "pos_pinned": 377,
+  "agreement": 0.9352,
+  "pos_rate_old": 0.5103,
+  "pos_rate_pinned": 0.52
+ },
+ "R|2.1.354": {
+  "n": 77,
+  "equal": 72,
+  "pos_old": 14,
+  "pos_pinned": 15,
+  "agreement": 0.9351,
+  "pos_rate_old": 0.1818,
+  "pos_rate_pinned": 0.1948
+ },
+ "R|2.1.356": {
+  "n": 4,
+  "equal": 4,
+  "pos_old": 1,
+  "pos_pinned": 1,
+  "agreement": 1.0,
+  "pos_rate_old": 0.25,
+  "pos_rate_pinned": 0.25
+ },
+ "R|all": {
+  "n": 81,
+  "equal": 76,
+  "pos_old": 15,
+  "pos_pinned": 16,
+  "agreement": 0.9383,
+  "pos_rate_old": 0.1852,
+  "pos_rate_pinned": 0.1975
+ },
+ "all": {
+  "n": 1663,
+  "equal": 1577,
+  "pos_old": 808,
+  "pos_pinned": 816,
+  "agreement": 0.9483,
+  "pos_rate_old": 0.4859,
+  "pos_rate_pinned": 0.4907
+ }
+}

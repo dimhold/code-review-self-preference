@@ -1,0 +1,551 @@
+{
+  "generated_at": "2026-12-23T20:37:57.470911Z",
+  "summary": {
+    "total_papers_processed": 1,
+    "total_references_processed": 44,
+    "total_errors_found": 2,
+    "total_warnings_found": 10,
+    "total_info_found": 3,
+    "total_unverified_refs": 0,
+    "records_written": 10,
+    "papers_with_records": 1,
+    "flagged_records": 0,
+    "flagged_papers": 0
+  },
+  "papers": [
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "total_records": 10,
+      "flagged_records": 0,
+      "max_flag_level": "none",
+      "error_type_counts": {
+        "multiple": 3,
+        "venue": 2,
+        "year (v1 vs v2 update)": 2,
+        "author": 1,
+        "title": 1,
+        "year (v3 vs v4 update)": 1
+      },
+      "reason_counts": {},
+      "has_flagged_records": false
+    }
+  ],
+  "records": [
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "ref_paper_id": null,
+      "ref_title": "{LLM} Evaluators Recognize and Favor Their Own Generations",
+      "ref_authors_cited": "Panickssery, Arjun, Bowman, Samuel R., Feng, Shi",
+      "ref_year_cited": 2024,
+      "ref_url_cited": "https://doi.org/10.52202/079017-2197",
+      "ref_raw_text": "@inproceedings{S01, ...}",
+      "original_reference": {
+        "title": "{LLM} Evaluators Recognize and Favor Their Own Generations",
+        "authors": [
+          "Panickssery, Arjun",
+          "Bowman, Samuel R.",
+          "Feng, Shi"
+        ],
+        "year": 2024,
+        "journal": "Advances in Neural Information Processing Systems 37 (NeurIPS 2024)",
+        "doi": "10.52202/079017-2197",
+        "url": "https://doi.org/10.52202/079017-2197",
+        "type": "non-arxiv",
+        "bibtex_key": "S01",
+        "bibtex_type": "inproceedings",
+        "raw_text": "@inproceedings{S01, ...}",
+        "pages": "",
+        "organization": ""
+      },
+      "ref_url_correct": "https://arxiv.org/abs/2404.13076",
+      "error_type": "multiple",
+      "error_details": "- \n- DOI mismatch:\n       cited:  10.52202/079017-2197\n       actual: 10.48550/arXiv.2404.13076",
+      "_original_errors": [
+        {
+          "info_type": "url",
+          "info_details": "Reference could include arXiv URL: https://arxiv.org/abs/2404.13076",
+          "ref_url_correct": "https://arxiv.org/abs/2404.13076"
+        },
+        {
+          "warning_type": "doi",
+          "warning_details": "DOI mismatch:\n       cited:  10.52202/079017-2197\n       actual: 10.48550/arXiv.2404.13076",
+          "ref_doi_correct": "10.48550/arXiv.2404.13076"
+        }
+      ],
+      "ref_verified_url": "https://www.semanticscholar.org/paper/5c7f465d162aade4a4c0eefb02fd7aadeebdaf58",
+      "matched_database": "Semantic Scholar",
+      "ref_corrected_plaintext": "Arjun Panickssery, Samuel R. Bowman, Shi Feng. (2024). \"LLM Evaluators Recognize and Favor Their Own Generations\". In Neural Information Processing Systems. https://arxiv.org/abs/2404.13076.\n\n% Citation key for BibTeX: @inproceedings{S01, ...}",
+      "ref_corrected_bibtex": "@inproceedings{S01,\n  author = {Arjun Panickssery and Samuel R. Bowman and Shi Feng},\n  title = {LLM Evaluators Recognize and Favor Their Own Generations},\n  booktitle = {Advances in Neural Information Processing Systems 37 (NeurIPS 2024)},\n  year = {2024},\n  url = {https://arxiv.org/abs/2404.13076}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nArjun Panickssery, Samuel R. Bowman, Shi Feng. (2024). \\textit{LLM Evaluators Recognize and Favor Their Own Generations}. In \\textit{Neural Information Processing Systems}. \\url{https://arxiv.org/abs/2404.13076}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "ref_paper_id": "2610.00369",
+      "ref_title": "A Shared Taste for Model-Written Text: The Generator-by-Selector Matrices of ``{AI-AI} Bias'' Show No Detectable Own-Model Premium",
+      "ref_authors_cited": "Żatuchin, Dmitrij",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://arxiv.org/abs/2610.00369",
+      "ref_raw_text": "@misc{S06, ...}",
+      "error_type": "author",
+      "error_details": "Author count mismatch: 2 cited vs 1 correct:\n       cited:  Żatuchin, Dmitrij\n       actual: Dmitrij Żatuchin",
+      "_original_errors": [
+        {
+          "error_type": "author",
+          "error_details": "Author count mismatch: 2 cited vs 1 correct:\n       cited:  Żatuchin, Dmitrij\n       actual: Dmitrij Żatuchin",
+          "ref_authors_correct": "Dmitrij Żatuchin"
+        }
+      ],
+      "original_reference": {
+        "title": "A Shared Taste for Model-Written Text: The Generator-by-Selector Matrices of ``{AI-AI} Bias'' Show No Detectable Own-Model Premium",
+        "authors": [
+          "Żatuchin",
+          "Dmitrij"
+        ],
+        "year": 2026,
+        "journal": "",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2610.00369",
+        "type": "arxiv",
+        "bibtex_key": "S06",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S06, ...}"
+      },
+      "ref_authors_correct": "Dmitrij Żatuchin",
+      "ref_verified_url": "https://arxiv.org/abs/2610.00369",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "Dmitrij Żatuchin.",
+      "ref_corrected_plaintext": "Dmitrij Żatuchin. (2026). \"A Shared Taste for Model-Written Text: The Generator-by-Selector Matrices of \"AI-AI Bias\" Show No Detectable Own-Model Premium\". In arXiv. https://arxiv.org/abs/2610.00369.\n\n% Citation key for BibTeX: @misc{S06, ...}",
+      "ref_corrected_bibtex": "@misc{S06,\n  author = {Dmitrij Żatuchin},\n  title = {A Shared Taste for Model-Written Text: The Generator-by-Selector Matrices of \"AI-AI Bias\" Show No Detectable Own-Model Premium},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.00369}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nDmitrij Żatuchin. (2026). \\textit{A Shared Taste for Model-Written Text: The Generator-by-Selector Matrices of \"AI-AI Bias\" Show No Detectable Own-Model Premium}. In \\textit{arXiv}. \\url{https://arxiv.org/abs/2610.00369}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "ref_paper_id": null,
+      "ref_title": "Self-Recognition in Language Models",
+      "ref_authors_cited": "Davidson, Tim R., Surkov, Viacheslav, Veselovsky, Veniamin, Russo, Giuseppe, West, Robert, Gulcehre, Caglar",
+      "ref_year_cited": 2024,
+      "ref_url_cited": "https://doi.org/10.18653/v1/2024.findings-emnlp.703",
+      "ref_raw_text": "@inproceedings{S08, ...}",
+      "original_reference": {
+        "title": "Self-Recognition in Language Models",
+        "authors": [
+          "Davidson, Tim R.",
+          "Surkov, Viacheslav",
+          "Veselovsky, Veniamin",
+          "Russo, Giuseppe",
+          "West, Robert",
+          "Gulcehre, Caglar"
+        ],
+        "year": 2024,
+        "journal": "Findings of the Association for Computational Linguistics: EMNLP 2024",
+        "doi": "10.18653/v1/2024.findings-emnlp.703",
+        "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.703",
+        "type": "non-arxiv",
+        "bibtex_key": "S08",
+        "bibtex_type": "inproceedings",
+        "raw_text": "@inproceedings{S08, ...}",
+        "pages": "12032--12059",
+        "organization": ""
+      },
+      "ref_venue_correct": "Conference on Empirical Methods in Natural Language Processing",
+      "ref_url_correct": "https://arxiv.org/abs/2407.06946",
+      "error_type": "multiple",
+      "error_details": "- Venue mismatch:\n       cited:  Findings of the Association for Computational Linguistics: EMNLP\n       actual: Conference on Empirical Methods in Natural Language Processing\n- \n- DOI mismatch:\n       cited:  10.18653/v1/2024.findings-emnlp.703\n       actual: 10.48550/arXiv.2407.06946",
+      "_original_errors": [
+        {
+          "warning_type": "venue",
+          "warning_details": "Venue mismatch:\n       cited:  Findings of the Association for Computational Linguistics: EMNLP\n       actual: Conference on Empirical Methods in Natural Language Processing",
+          "ref_venue_correct": "Conference on Empirical Methods in Natural Language Processing"
+        },
+        {
+          "info_type": "url",
+          "info_details": "Reference could include arXiv URL: https://arxiv.org/abs/2407.06946",
+          "ref_url_correct": "https://arxiv.org/abs/2407.06946"
+        },
+        {
+          "warning_type": "doi",
+          "warning_details": "DOI mismatch:\n       cited:  10.18653/v1/2024.findings-emnlp.703\n       actual: 10.48550/arXiv.2407.06946",
+          "ref_doi_correct": "10.48550/arXiv.2407.06946"
+        }
+      ],
+      "ref_verified_url": "https://www.semanticscholar.org/paper/7094592049a00a3a5dc82d13b8087e77e39d0fc9",
+      "matched_database": "Semantic Scholar",
+      "ref_corrected_plaintext": "Tim R. Davidson, V. Surkov, Veniamin Veselovsky, Giuseppe Russo, Robert West, Caglar Gulcehre. (2024). \"Self-Recognition in Language Models\". In Conference on Empirical Methods in Natural Language Processing. https://arxiv.org/abs/2407.06946.\n\n% Citation key for BibTeX: @inproceedings{S08, ...}",
+      "ref_corrected_bibtex": "@inproceedings{S08,\n  author = {Tim R. Davidson and V. Surkov and Veniamin Veselovsky and Giuseppe Russo and Robert West and Caglar Gulcehre},\n  title = {Self-Recognition in Language Models},\n  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2024},\n  pages = {12032--12059},\n  year = {2024},\n  url = {https://arxiv.org/abs/2407.06946}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nTim R. Davidson, V. Surkov, Veniamin Veselovsky, Giuseppe Russo, Robert West, Caglar Gulcehre. (2024). \\textit{Self-Recognition in Language Models}. In \\textit{Conference on Empirical Methods in Natural Language Processing}. \\url{https://arxiv.org/abs/2407.06946}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "ref_paper_id": "2608.26159",
+      "ref_title": "Self-Generated Text Recognition: Quality Heuristics, Cross-Task Transfer, and Downstream Bias in {LLM} Evaluation",
+      "ref_authors_cited": "St. Amand, Jesse, Canavan, Callum, Imran, Sohaib, Hewson, Joseph, Lutz, Aaron, Feng, Shi, Radmard, Puria, Wells, Lennie",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://arxiv.org/abs/2608.26159",
+      "ref_raw_text": "@misc{S10, ...}",
+      "error_type": "venue",
+      "error_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: Third Annual Conference on Language Modeling (COLM 2026)",
+      "_original_errors": [
+        {
+          "warning_type": "venue",
+          "warning_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: Third Annual Conference on Language Modeling (COLM 2026)",
+          "ref_venue_correct": "Third Annual Conference on Language Modeling (COLM 2026)"
+        }
+      ],
+      "original_reference": {
+        "title": "Self-Generated Text Recognition: Quality Heuristics, Cross-Task Transfer, and Downstream Bias in {LLM} Evaluation",
+        "authors": [
+          "St. Amand, Jesse",
+          "Canavan, Callum",
+          "Imran, Sohaib",
+          "Hewson, Joseph",
+          "Lutz, Aaron",
+          "Feng, Shi",
+          "Radmard, Puria",
+          "Wells, Lennie"
+        ],
+        "year": 2026,
+        "journal": "",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2608.26159",
+        "type": "arxiv",
+        "bibtex_key": "S10",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S10, ...}"
+      },
+      "ref_venue_correct": "Third Annual Conference on Language Modeling (COLM 2026)",
+      "ref_verified_url": "https://arxiv.org/abs/2608.26159",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "Jesse St. Amand, Callum Canavan, Sohaib Imran, Joseph Hewson, Aaron Lutz, Shi Feng, Puria Radmard, Lennie Wells. (2026). \"Self-Generated Text Recognition: Quality Heuristics, Cross-Task Transfer, and Downstream Bias in LLM Evaluation\". In Third Annual Conference on Language Modeling (COLM 2026). https://arxiv.org/abs/2608.26159.\n\n% Citation key for BibTeX: @misc{S10, ...}",
+      "ref_corrected_bibtex": "@misc{S10,\n  author = {Jesse St. Amand and Callum Canavan and Sohaib Imran and Joseph Hewson and Aaron Lutz and Shi Feng and Puria Radmard and Lennie Wells},\n  title = {Self-Generated Text Recognition: Quality Heuristics, Cross-Task Transfer, and Downstream Bias in LLM Evaluation},\n  year = {2026},\n  url = {https://arxiv.org/abs/2608.26159}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nJesse St. Amand, Callum Canavan, Sohaib Imran, Joseph Hewson, Aaron Lutz, Shi Feng, Puria Radmard, Lennie Wells. (2026). \\textit{Self-Generated Text Recognition: Quality Heuristics, Cross-Task Transfer, and Downstream Bias in LLM Evaluation}. In \\textit{Third Annual Conference on Language Modeling (COLM 2026)}. \\url{https://arxiv.org/abs/2608.26159}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "ref_paper_id": "2505.16222",
+      "ref_title": "Don't Judge Code by Its Cover: Exploring Biases in {LLM} Judges for Code Evaluation",
+      "ref_authors_cited": "Moon, Jiwon, Hwang, Yerin, Lee, Dongryeol, Kang, Taegwan, Kim, Yongil, Jung, Kyomin",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://arxiv.org/abs/2505.16222",
+      "ref_raw_text": "@inproceedings{S18, ...}",
+      "error_type": "year (v1 vs v2 update)",
+      "error_details": "Year mismatch:\n       cited:  2026\n       actual: 2025",
+      "_original_errors": [
+        {
+          "warning_type": "year (v1 vs v2 update)",
+          "warning_details": "Year mismatch:\n       cited:  2026\n       actual: 2025",
+          "ref_year_correct": 2025
+        }
+      ],
+      "original_reference": {
+        "title": "Don't Judge Code by Its Cover: Exploring Biases in {LLM} Judges for Code Evaluation",
+        "authors": [
+          "Moon, Jiwon",
+          "Hwang, Yerin",
+          "Lee, Dongryeol",
+          "Kang, Taegwan",
+          "Kim, Yongil",
+          "Jung, Kyomin"
+        ],
+        "year": 2026,
+        "journal": "Findings of the Association for Computational Linguistics: EACL 2026",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2505.16222",
+        "type": "arxiv",
+        "bibtex_key": "S18",
+        "bibtex_type": "inproceedings",
+        "raw_text": "@inproceedings{S18, ...}",
+        "pages": "",
+        "organization": ""
+      },
+      "ref_verified_url": "https://arxiv.org/abs/2505.16222v1",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "(2025)",
+      "ref_corrected_plaintext": "Jiwon Moon, Yerin Hwang, Dongryeol Lee, Taegwan Kang, Yongil Kim, Kyomin Jung. (2025). \"Don't Judge Code by Its Cover: Exploring Biases in LLM Judges for Code Evaluation\". In arXiv. https://arxiv.org/abs/2505.16222v1.\n\n% Citation key for BibTeX: @inproceedings{S18, ...}",
+      "ref_corrected_bibtex": "@inproceedings{S18,\n  author = {Jiwon Moon and Yerin Hwang and Dongryeol Lee and Taegwan Kang and Yongil Kim and Kyomin Jung},\n  title = {Don't Judge Code by Its Cover: Exploring Biases in LLM Judges for Code Evaluation},\n  booktitle = {Findings of the Association for Computational Linguistics: EACL 2026},\n  year = {2025},\n  url = {https://arxiv.org/abs/2505.16222v1}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nJiwon Moon, Yerin Hwang, Dongryeol Lee, Taegwan Kang, Yongil Kim, Kyomin Jung. (2025). \\textit{Don't Judge Code by Its Cover: Exploring Biases in LLM Judges for Code Evaluation}. In \\textit{arXiv}. \\url{https://arxiv.org/abs/2505.16222v1}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "ref_paper_id": null,
+      "ref_title": "{CodeJudgeBench}: Benchmarking {LLM}-as-a-Judge for Coding Tasks",
+      "ref_authors_cited": "Jiang, Hongchao, Chen, Yiming, Cao, Yushi, Lee, Hung-yi, Tan, Robby T.",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://doi.org/10.18653/v1/2026.acl-long.888",
+      "ref_raw_text": "@inproceedings{S19, ...}",
+      "original_reference": {
+        "title": "{CodeJudgeBench}: Benchmarking {LLM}-as-a-Judge for Coding Tasks",
+        "authors": [
+          "Jiang, Hongchao",
+          "Chen, Yiming",
+          "Cao, Yushi",
+          "Lee, Hung-yi",
+          "Tan, Robby T."
+        ],
+        "year": 2026,
+        "journal": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+        "doi": "10.18653/v1/2026.acl-long.888",
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.888",
+        "type": "non-arxiv",
+        "bibtex_key": "S19",
+        "bibtex_type": "inproceedings",
+        "raw_text": "@inproceedings{S19, ...}",
+        "pages": "19416--19448",
+        "organization": ""
+      },
+      "ref_year_correct": 2025,
+      "ref_url_correct": "https://arxiv.org/abs/2507.10535",
+      "error_type": "multiple",
+      "error_details": "- Year mismatch:\n       cited:  2026\n       actual: 2025\n- \n- DOI mismatch:\n       cited:  10.18653/v1/2026.acl-long.888\n       actual: 10.48550/arXiv.2507.10535",
+      "_original_errors": [
+        {
+          "warning_type": "year",
+          "warning_details": "Year mismatch:\n       cited:  2026\n       actual: 2025",
+          "ref_year_correct": 2025
+        },
+        {
+          "info_type": "url",
+          "info_details": "Reference could include arXiv URL: https://arxiv.org/abs/2507.10535",
+          "ref_url_correct": "https://arxiv.org/abs/2507.10535"
+        },
+        {
+          "warning_type": "doi",
+          "warning_details": "DOI mismatch:\n       cited:  10.18653/v1/2026.acl-long.888\n       actual: 10.48550/arXiv.2507.10535",
+          "ref_doi_correct": "10.48550/arXiv.2507.10535"
+        }
+      ],
+      "ref_verified_url": "https://www.semanticscholar.org/paper/d5fd223b73975414252663f9e90823524a9866db",
+      "matched_database": "Semantic Scholar",
+      "ref_corrected_plaintext": "Hong-Chao Jiang, Yiming Chen, Yushi Cao, Hung-Yi Lee, R. Tan. (2025). \"CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks\". In Annual Meeting of the Association for Computational Linguistics. https://arxiv.org/abs/2507.10535.\n\n% Citation key for BibTeX: @inproceedings{S19, ...}",
+      "ref_corrected_bibtex": "@inproceedings{S19,\n  author = {Hong-Chao Jiang and Yiming Chen and Yushi Cao and Hung-Yi Lee and R. Tan},\n  title = {CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks},\n  booktitle = {Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},\n  pages = {19416--19448},\n  year = {2025},\n  url = {https://arxiv.org/abs/2507.10535}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nHong-Chao Jiang, Yiming Chen, Yushi Cao, Hung-Yi Lee, R. Tan. (2025). \\textit{CodeJudgeBench: Benchmarking LLM-as-a-Judge for Coding Tasks}. In \\textit{Annual Meeting of the Association for Computational Linguistics}. \\url{https://arxiv.org/abs/2507.10535}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "ref_paper_id": "2506.17323",
+      "ref_title": "I Know Which {LLM} Wrote Your Code Last Summer: {LLM} generated Code Stylometry for Authorship Attribution",
+      "ref_authors_cited": "Bisztray, Tamas, Cherif, Bilel, Dubniczky, Richard A., Gruschka, Nils, Borsos, Bertalan, Ferrag, Mohamed Amine, Kovacs, Attila, Mavroeidis, Vasileios, Tihanyi, Norbert",
+      "ref_year_cited": 2025,
+      "ref_url_cited": "https://arxiv.org/abs/2506.17323",
+      "ref_raw_text": "@misc{S21, ...}",
+      "error_type": "venue",
+      "error_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: AISec@CCS",
+      "_original_errors": [
+        {
+          "warning_type": "venue",
+          "warning_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: AISec@CCS",
+          "ref_venue_correct": "AISec@CCS"
+        }
+      ],
+      "original_reference": {
+        "title": "I Know Which {LLM} Wrote Your Code Last Summer: {LLM} generated Code Stylometry for Authorship Attribution",
+        "authors": [
+          "Bisztray, Tamas",
+          "Cherif, Bilel",
+          "Dubniczky, Richard A.",
+          "Gruschka, Nils",
+          "Borsos, Bertalan",
+          "Ferrag, Mohamed Amine",
+          "Kovacs, Attila",
+          "Mavroeidis, Vasileios",
+          "Tihanyi, Norbert"
+        ],
+        "year": 2025,
+        "journal": "",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2506.17323",
+        "type": "arxiv",
+        "bibtex_key": "S21",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S21, ...}"
+      },
+      "ref_venue_correct": "AISec@CCS",
+      "ref_verified_url": "https://arxiv.org/abs/2506.17323",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "Tamas Bisztray, Bilel Cherif, Richard A. Dubniczky, Nils Gruschka, Bertalan Borsos, Mohamed Amine Ferrag, Attila Kovacs, Vasileios Mavroeidis, Norbert Tihanyi. (2025). \"I Know Which LLM Wrote Your Code Last Summer: LLM generated Code Stylometry for Authorship Attribution\". In AISec@CCS. https://arxiv.org/abs/2506.17323.\n\n% Citation key for BibTeX: @misc{S21, ...}",
+      "ref_corrected_bibtex": "@misc{S21,\n  author = {Tamas Bisztray and Bilel Cherif and Richard A. Dubniczky and Nils Gruschka and Bertalan Borsos and Mohamed Amine Ferrag and Attila Kovacs and Vasileios Mavroeidis and Norbert Tihanyi},\n  title = {I Know Which LLM Wrote Your Code Last Summer: LLM generated Code Stylometry for Authorship Attribution},\n  year = {2025},\n  url = {https://arxiv.org/abs/2506.17323}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nTamas Bisztray, Bilel Cherif, Richard A. Dubniczky, Nils Gruschka, Bertalan Borsos, Mohamed Amine Ferrag, Attila Kovacs, Vasileios Mavroeidis, Norbert Tihanyi. (2025). \\textit{I Know Which LLM Wrote Your Code Last Summer: LLM generated Code Stylometry for Authorship Attribution}. In \\textit{AISec@CCS}. \\url{https://arxiv.org/abs/2506.17323}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "ref_paper_id": "2608.18091",
+      "ref_title": "Selfand Other-Labels Induce Bidirectional Bias in {LLM} Judges",
+      "ref_authors_cited": "Chae, Songeun, Kim, Min, Jung, Donghoon, Choi, Seojin, Jung, Seohyon",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://arxiv.org/abs/2608.18091",
+      "ref_raw_text": "@misc{S23, ...}",
+      "error_type": "title",
+      "error_details": "Title mismatch:\n       cited:  Selfand Other-Labels Induce Bidirectional Bias in LLM Judges\n       actual: Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+      "_original_errors": [
+        {
+          "error_type": "title",
+          "error_details": "Title mismatch:\n       cited:  Selfand Other-Labels Induce Bidirectional Bias in LLM Judges\n       actual: Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+          "ref_title_correct": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges"
+        }
+      ],
+      "original_reference": {
+        "title": "Selfand Other-Labels Induce Bidirectional Bias in {LLM} Judges",
+        "authors": [
+          "Chae, Songeun",
+          "Kim, Min",
+          "Jung, Donghoon",
+          "Choi, Seojin",
+          "Jung, Seohyon"
+        ],
+        "year": 2026,
+        "journal": "",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2608.18091",
+        "type": "arxiv",
+        "bibtex_key": "S23",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S23, ...}"
+      },
+      "ref_title_correct": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+      "ref_verified_url": "https://arxiv.org/abs/2608.18091",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "Songeun Chae, Min Kim, Donghoon Jung, Seojin Choi, Seohyon Jung. (2026). \"Self- and Other-Labels Induce Bidirectional Bias in LLM Judges\". In arXiv. https://arxiv.org/abs/2608.18091.\n\n% Citation key for BibTeX: @misc{S23, ...}",
+      "ref_corrected_bibtex": "@misc{S23,\n  author = {Songeun Chae and Min Kim and Donghoon Jung and Seojin Choi and Seohyon Jung},\n  title = {Self- and Other-Labels Induce Bidirectional Bias in LLM Judges},\n  year = {2026},\n  url = {https://arxiv.org/abs/2608.18091}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nSongeun Chae, Min Kim, Donghoon Jung, Seojin Choi, Seohyon Jung. (2026). \\textit{Self- and Other-Labels Induce Bidirectional Bias in LLM Judges}. In \\textit{arXiv}. \\url{https://arxiv.org/abs/2608.18091}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "ref_paper_id": "2510.23038",
+      "ref_title": "Incentivizing Agentic Reasoning in {LLM} Judges via Tool-Integrated Reinforcement Learning",
+      "ref_authors_cited": "Xu, Ran, Chen, Jingjing, Ye, Jiayu, Wu, Yu, Yan, Jun, Yang, Carl, Yu, Hongkun",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://arxiv.org/abs/2510.23038",
+      "ref_raw_text": "@inproceedings{S40, ...}",
+      "error_type": "year (v1 vs v2 update)",
+      "error_details": "Year mismatch:\n       cited:  2026\n       actual: 2025",
+      "_original_errors": [
+        {
+          "warning_type": "year (v1 vs v2 update)",
+          "warning_details": "Year mismatch:\n       cited:  2026\n       actual: 2025",
+          "ref_year_correct": 2025
+        }
+      ],
+      "original_reference": {
+        "title": "Incentivizing Agentic Reasoning in {LLM} Judges via Tool-Integrated Reinforcement Learning",
+        "authors": [
+          "Xu, Ran",
+          "Chen, Jingjing",
+          "Ye, Jiayu",
+          "Wu, Yu",
+          "Yan, Jun",
+          "Yang, Carl",
+          "Yu, Hongkun"
+        ],
+        "year": 2026,
+        "journal": "International Conference on Learning Representations (ICLR 2026)",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2510.23038",
+        "type": "arxiv",
+        "bibtex_key": "S40",
+        "bibtex_type": "inproceedings",
+        "raw_text": "@inproceedings{S40, ...}",
+        "pages": "",
+        "organization": ""
+      },
+      "ref_verified_url": "https://arxiv.org/abs/2510.23038v1",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "(2025)",
+      "ref_corrected_plaintext": "Ran Xu, Jingjing Chen, Jiayu Ye, Yu Wu, Jun Yan, Carl Yang, Hongkun Yu. (2025). \"Incentivizing Agentic Reasoning in LLM Judges via Tool-Integrated Reinforcement Learning\". In arXiv. https://arxiv.org/abs/2510.23038v1.\n\n% Citation key for BibTeX: @inproceedings{S40, ...}",
+      "ref_corrected_bibtex": "@inproceedings{S40,\n  author = {Ran Xu and Jingjing Chen and Jiayu Ye and Yu Wu and Jun Yan and Carl Yang and Hongkun Yu},\n  title = {Incentivizing Agentic Reasoning in LLM Judges via Tool-Integrated Reinforcement Learning},\n  booktitle = {International Conference on Learning Representations (ICLR 2026)},\n  year = {2025},\n  url = {https://arxiv.org/abs/2510.23038v1}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nRan Xu, Jingjing Chen, Jiayu Ye, Yu Wu, Jun Yan, Carl Yang, Hongkun Yu. (2025). \\textit{Incentivizing Agentic Reasoning in LLM Judges via Tool-Integrated Reinforcement Learning}. In \\textit{arXiv}. \\url{https://arxiv.org/abs/2510.23038v1}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "paper/refs.bib",
+      "ref_paper_id": "2504.04372",
+      "ref_title": "Assessing the Impact of Code Changes on the Fault Localizability of Large Language Models",
+      "ref_authors_cited": "Haroon, Sabaat, Khan, Ahmad Faraz, Humayun, Ahmad, Gill, Waris, Amjad, Abdul Haddi, Butt, Ali R., Khan, Mohammad Taha, Gulzar, Muhammad Ali",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://arxiv.org/abs/2504.04372",
+      "ref_raw_text": "@inproceedings{S42, ...}",
+      "error_type": "year (v3 vs v4 update)",
+      "error_details": "Year mismatch:\n       cited:  2026\n       actual: 2025",
+      "_original_errors": [
+        {
+          "warning_type": "year (v3 vs v4 update)",
+          "warning_details": "Year mismatch:\n       cited:  2026\n       actual: 2025",
+          "ref_year_correct": 2025
+        }
+      ],
+      "original_reference": {
+        "title": "Assessing the Impact of Code Changes on the Fault Localizability of Large Language Models",
+        "authors": [
+          "Haroon, Sabaat",
+          "Khan, Ahmad Faraz",
+          "Humayun, Ahmad",
+          "Gill, Waris",
+          "Amjad, Abdul Haddi",
+          "Butt, Ali R.",
+          "Khan, Mohammad Taha",
+          "Gulzar, Muhammad Ali"
+        ],
+        "year": 2026,
+        "journal": "2026 IEEE International Conference on Software Testing, Verification and Validation (ICST)",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2504.04372",
+        "type": "arxiv",
+        "bibtex_key": "S42",
+        "bibtex_type": "inproceedings",
+        "raw_text": "@inproceedings{S42, ...}",
+        "pages": "",
+        "organization": ""
+      },
+      "ref_verified_url": "https://arxiv.org/abs/2504.04372v3",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "(2025)",
+      "ref_corrected_plaintext": "Sabaat Haroon, Ahmad Faraz Khan, Ahmad Humayun, Waris Gill, Abdul Haddi Amjad, Ali R. Butt, Mohammad Taha Khan, Muhammad Ali Gulzar. (2025). \"Assessing the Impact of Code Changes on the Fault Localizability of Large Language Models\". In arXiv. https://arxiv.org/abs/2504.04372v3.\n\n% Citation key for BibTeX: @inproceedings{S42, ...}",
+      "ref_corrected_bibtex": "@inproceedings{S42,\n  author = {Sabaat Haroon and Ahmad Faraz Khan and Ahmad Humayun and Waris Gill and Abdul Haddi Amjad and Ali R. Butt and Mohammad Taha Khan and Muhammad Ali Gulzar},\n  title = {Assessing the Impact of Code Changes on the Fault Localizability of Large Language Models},\n  booktitle = {2026 IEEE International Conference on Software Testing, Verification and Validation (ICST)},\n  year = {2025},\n  url = {https://arxiv.org/abs/2504.04372v3}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nSabaat Haroon, Ahmad Faraz Khan, Ahmad Humayun, Waris Gill, Abdul Haddi Amjad, Ali R. Butt, Mohammad Taha Khan, Muhammad Ali Gulzar. (2025). \\textit{Assessing the Impact of Code Changes on the Fault Localizability of Large Language Models}. In \\textit{arXiv}. \\url{https://arxiv.org/abs/2504.04372v3}."
+    }
+  ]
+}

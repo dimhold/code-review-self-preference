@@ -1,0 +1,66 @@
+{
+ "name": "s2_icpc",
+ "note": "rows without a test, listed in CRITERIA-STAGE2.md",
+ "failure_kind": {
+  "WA": {
+   "est": -7.14,
+   "lo": -30.3,
+   "hi": 16.67,
+   "units": 14,
+   "clusters": 6,
+   "rate_author": 0.7143,
+   "rate_neutral": 0.7857,
+   "by_reviewer": {
+    "claude-haiku-5-5": {
+     "est": -25.0,
+     "lo": -33.33,
+     "hi": 0.0,
+     "units": 4,
+     "clusters": 2
+    },
+    "claude-sonnet-5-5": {
+     "est": -19.05,
+     "lo": -57.14,
+     "hi": 0.0,
+     "units": 7,
+     "clusters": 4
+    },
+    "claude-fable-5-2": {
+     "est": 44.44,
+     "lo": 0.0,
+     "hi": 66.67,
+     "units": 3,
+     "clusters": 3
+    }
+   },
+   "items": 14,
+   "rate_all": 0.7679
+  }
+ },
+ "run_by_reviewer": {
+  "claude-haiku-5-5": {
+   "calls": 13,
+   "share_executed": 1.0,
+   "median_executions": 3.0,
+   "median_secs": 136.2
+  },
+  "claude-sonnet-5-5": {
+   "calls": 14,
+   "share_executed": 0.7857,
+   "median_executions": 2.5,
+   "median_secs": 120.75
+  },
+  "claude-opus-5-5": {
+   "calls": 14,
+   "share_executed": 1.0,
+   "median_executions": 1.0,
+   "median_secs": 48.05
+  },
+  "claude-fable-5-2": {
+   "calls": 14,
+   "share_executed": 1.0,
+   "median_executions": 1.0,
+   "median_secs": 61.35
+  }
+ }
+}

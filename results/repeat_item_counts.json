@@ -1,0 +1,13 @@
+{
+ "P": {
+  "candidates_usable": 280,
+  "dropped_identical": 0,
+  "dropped_identical_first_level": {},
+  "reviewer_pools_with_no_candidate": {}
+ },
+ "M": {
+  "m_tasks": 164,
+  "tasks_with_a_set": 40,
+  "tasks_with_no_set": 124
+ }
+}

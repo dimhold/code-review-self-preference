@@ -1,0 +1,31 @@
+{
+ "python_factor": 5,
+ "max_tle": 3,
+ "by_kind": {
+  "accepted": {
+   "pass": 99,
+   "time": 7
+  },
+  "wrong_answer": {
+   "fail": 69
+  },
+  "time_limit_exceeded": {
+   "time": 13,
+   "fail": 1,
+   "pass": 1
+  },
+  "run_time_error": {
+   "fail": 7
+  }
+ },
+ "accepted_not_pass": [
+  "nwerc2026/branchmanager|accepted|paul-flat-array.py",
+  "nwerc2026/branchmanager|accepted|paul.py",
+  "nwerc2026/branchmanager|accepted|tobi.py",
+  "nwerc2026/longshot|accepted|jeroen.py",
+  "bapc2026p/manicceramic|accepted|slow_gcd.py",
+  "bapc2026p/manicceramic|accepted|terribly_slow_gcd.py",
+  "nwerc2026/longshot|accepted|paul.py"
+ ],
+ "wrong_answer_pass": []
+}

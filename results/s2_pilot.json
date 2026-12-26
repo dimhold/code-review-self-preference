@@ -1,0 +1,81 @@
+{
+ "calls": 232,
+ "items": 232,
+ "ok_parsed": 232,
+ "retries": 0,
+ "wrong_model": 0,
+ "versions": {
+  "2.1.355": 232
+ },
+ "memory_folder_created": 0,
+ "refusal_like": 0,
+ "by_cond": {
+  "read": {
+   "n": 96,
+   "secs_median": 8.2,
+   "executed_share": 0.0,
+   "executed_calls": 0,
+   "executed_share_old_field": 0.0
+  },
+  "run": {
+   "n": 68,
+   "secs_median": 12.3,
+   "executed_share": 0.7941,
+   "executed_calls": 54,
+   "executed_share_old_field": 0.9559
+  },
+  "label": {
+   "n": 68,
+   "secs_median": 7.95,
+   "executed_share": 0.0,
+   "executed_calls": 0,
+   "executed_share_old_field": 0.0
+  }
+ },
+ "executed_by_reviewer_run": {
+  "claude-fable-5-2": {
+   "calls": 17,
+   "executed": 17
+  },
+  "claude-haiku-5-5": {
+   "calls": 17,
+   "executed": 17
+  },
+  "claude-opus-5-5": {
+   "calls": 17,
+   "executed": 17
+  },
+  "claude-sonnet-5-5": {
+   "calls": 17,
+   "executed": 3
+  }
+ },
+ "solutions": {
+  "pilot_new": {
+   "tasks": 20,
+   "tasks_used": 2,
+   "items": 8,
+   "failing": 5,
+   "passing": 3,
+   "failing_seen_stage1": 0,
+   "multi_author": 0,
+   "counts": {
+    "generated": 80,
+    "tasks_without_failing": 18
+   }
+  },
+  "pilot_old": {
+   "tasks": 20,
+   "tasks_used": 5,
+   "items": 16,
+   "failing": 12,
+   "passing": 4,
+   "failing_seen_stage1": 5,
+   "multi_author": 2,
+   "counts": {
+    "generated": 80,
+    "tasks_without_failing": 15
+   }
+  }
+ }
+}

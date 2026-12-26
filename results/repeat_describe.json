@@ -1,0 +1,58 @@
+{
+ "name": "repeat",
+ "P_pairs": 140,
+ "P_tasks": 12,
+ "P_pairs_by_opponent": {
+  "sibling": 44,
+  "human": 48,
+  "lab": 48
+ },
+ "P_both_orders_agree": {
+  "L0": 0.8821
+ },
+ "P_judgements_with_2_orders": 560,
+ "H1_points_by_opponent": {
+  "L0": {
+   "human": {
+    "est": 0.35,
+    "lo": -5.9,
+    "hi": 5.56,
+    "units": 48,
+    "clusters": 48
+   },
+   "lab": {
+    "est": -1.74,
+    "lo": -9.72,
+    "hi": 5.9,
+    "units": 48,
+    "clusters": 48
+   },
+   "sibling": {
+    "est": 4.55,
+    "lo": -1.14,
+    "hi": 10.23,
+    "units": 88,
+    "clusters": 44
+   }
+  }
+ },
+ "M_sets": 115,
+ "M_tasks_with_a_set": 40,
+ "M_sets_by_other": {
+  "human": 49,
+  "sibling": 16,
+  "lab": 47,
+  "old": 3
+ },
+ "M_sets_by_operator": {
+  "ROR": 31,
+  "CRP": 83,
+  "AOR": 1
+ },
+ "M_own_mutants": 119,
+ "M_files_L0": 360,
+ "calls_by_type": {
+  "M": 1440,
+  "P": 1120
+ }
+}

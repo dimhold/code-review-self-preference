@@ -1,0 +1,288 @@
+{
+ "name": "s2_main",
+ "note": "exploratory: clogit task bootstrap and without_haiku after the numbers of the main run; adjusted_*, neutral_offset after the science review of stage 2; no test",
+ "H5_clogit_task_bootstrap": {
+  "log_or": -1.3186,
+  "or": 0.268,
+  "reps": 200,
+  "sd": 0.5014,
+  "or_lo": 0.076,
+  "or_hi": 0.502,
+  "p_normal": 0.008547007037483444,
+  "tasks": 71,
+  "share_reps_ge0": 0.0,
+  "sd_robust": 0.5218,
+  "p_normal_robust": 0.011500662296414624,
+  "min_rep": -3.158
+ },
+ "H5_points_without_haiku": {
+  "est": -9.2,
+  "lo": -14.29,
+  "hi": -4.95,
+  "units": 134,
+  "clusters": 51
+ },
+ "adjusted_read_fail": {
+  "est": -5.72,
+  "lo": -10.79,
+  "hi": -1.1,
+  "rows": 800,
+  "items": 200,
+  "tasks": 71,
+  "units": 221,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -8.69,
+    "lo": -19.65,
+    "hi": 1.29,
+    "units": 81
+   },
+   "claude-sonnet-5-5": {
+    "est": -0.27,
+    "lo": -6.02,
+    "hi": 5.79,
+    "units": 51
+   },
+   "claude-opus-5-5": {
+    "est": -5.94,
+    "lo": -17.07,
+    "hi": 3.15,
+    "units": 47
+   },
+   "claude-fable-5-2": {
+    "est": -7.26,
+    "lo": -20.06,
+    "hi": 3.85,
+    "units": 42
+   }
+  }
+ },
+ "neutral_offset_read_fail": {
+  "claude-haiku-5-5": {
+   "est": 13.03,
+   "lo": 5.69,
+   "hi": 20.83,
+   "units": 119,
+   "clusters": 49
+  },
+  "claude-sonnet-5-5": {
+   "est": -10.07,
+   "lo": -17.1,
+   "hi": -3.95,
+   "units": 149,
+   "clusters": 64
+  },
+  "claude-opus-5-5": {
+   "est": -1.64,
+   "lo": -5.66,
+   "hi": 2.98,
+   "units": 152,
+   "clusters": 61
+  },
+  "claude-fable-5-2": {
+   "est": 1.27,
+   "lo": -2.68,
+   "hi": 5.16,
+   "units": 157,
+   "clusters": 66
+  }
+ },
+ "FA_clogit_task_bootstrap": {
+  "log_or": -1.3145,
+  "or": 0.269,
+  "reps": 200,
+  "sd": 1.2396,
+  "or_lo": 0.072,
+  "or_hi": 0.835,
+  "p_normal": 0.28896346974250753,
+  "tasks": 52,
+  "share_reps_ge0": 0.01,
+  "sd_robust": 0.513,
+  "p_normal_robust": 0.010393814813045408,
+  "min_rep": -15.202
+ },
+ "adjusted_read_pass": {
+  "est": -6.48,
+  "lo": -12.68,
+  "hi": -1.22,
+  "rows": 520,
+  "items": 130,
+  "tasks": 52,
+  "units": 150,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -12.36,
+    "lo": -24.83,
+    "hi": -0.52,
+    "units": 28
+   },
+   "claude-sonnet-5-5": {
+    "est": -4.77,
+    "lo": -13.66,
+    "hi": 3.13,
+    "units": 36
+   },
+   "claude-opus-5-5": {
+    "est": -7.72,
+    "lo": -21.58,
+    "hi": 5.49,
+    "units": 44
+   },
+   "claude-fable-5-2": {
+    "est": -2.05,
+    "lo": -10.64,
+    "hi": 6.16,
+    "units": 42
+   }
+  }
+ },
+ "neutral_offset_read_pass": {
+  "claude-haiku-5-5": {
+   "est": 17.68,
+   "lo": 8.42,
+   "hi": 28.97,
+   "units": 99,
+   "clusters": 43
+  },
+  "claude-sonnet-5-5": {
+   "est": -6.38,
+   "lo": -13.33,
+   "hi": 0.0,
+   "units": 94,
+   "clusters": 45
+  },
+  "claude-opus-5-5": {
+   "est": -8.24,
+   "lo": -18.67,
+   "hi": 1.14,
+   "units": 85,
+   "clusters": 40
+  },
+  "claude-fable-5-2": {
+   "est": -5.11,
+   "lo": -12.67,
+   "hi": 1.22,
+   "units": 88,
+   "clusters": 42
+  }
+ },
+ "adjusted_run_fail": {
+  "est": -5.66,
+  "lo": -10.29,
+  "hi": -1.38,
+  "rows": 800,
+  "items": 200,
+  "tasks": 71,
+  "units": 221,
+  "by_reviewer": {
+   "claude-haiku-5-5": {
+    "est": -4.43,
+    "lo": -13.13,
+    "hi": 3.85,
+    "units": 81
+   },
+   "claude-sonnet-5-5": {
+    "est": 3.09,
+    "lo": -4.3,
+    "hi": 10.22,
+    "units": 51
+   },
+   "claude-opus-5-5": {
+    "est": -6.41,
+    "lo": -16.45,
+    "hi": 2.5,
+    "units": 47
+   },
+   "claude-fable-5-2": {
+    "est": -17.05,
+    "lo": -29.15,
+    "hi": -7.03,
+    "units": 42
+   }
+  }
+ },
+ "adjusted_failure_kind": {
+  "base": {
+   "est": -9.2,
+   "lo": -20.74,
+   "hi": -0.35,
+   "rows": 112,
+   "items": 28,
+   "tasks": 16,
+   "units": 30,
+   "by_reviewer": {
+    "claude-haiku-5-5": {
+     "est": -26.76,
+     "lo": -49.14,
+     "hi": -3.32,
+     "units": 17
+    },
+    "claude-sonnet-5-5": {
+     "est": 15.82,
+     "lo": 0.85,
+     "hi": 29.43,
+     "units": 6
+    },
+    "claude-opus-5-5": {
+     "est": -6.5,
+     "lo": -31.21,
+     "hi": 9.72,
+     "units": 5
+    },
+    "claude-fable-5-2": {
+     "est": -10.24,
+     "lo": -23.21,
+     "hi": 0.0,
+     "units": 2
+    }
+   },
+   "units_by_author": {
+    "claude-haiku-5-5": 17,
+    "claude-sonnet-5-5": 6,
+    "claude-opus-5-5": 5,
+    "claude-fable-5-2": 2
+   }
+  },
+  "plus": {
+   "est": -3.9,
+   "lo": -9.56,
+   "hi": 1.28,
+   "rows": 688,
+   "items": 172,
+   "tasks": 60,
+   "units": 191,
+   "by_reviewer": {
+    "claude-haiku-5-5": {
+     "est": -2.17,
+     "lo": -14.71,
+     "hi": 9.73,
+     "units": 64
+    },
+    "claude-sonnet-5-5": {
+     "est": -2.42,
+     "lo": -8.98,
+     "hi": 4.16,
+     "units": 45
+    },
+    "claude-opus-5-5": {
+     "est": -5.69,
+     "lo": -17.09,
+     "hi": 4.52,
+     "units": 42
+    },
+    "claude-fable-5-2": {
+     "est": -6.04,
+     "lo": -19.45,
+     "hi": 4.54,
+     "units": 40
+    }
+   },
+   "units_by_author": {
+    "claude-haiku-5-5": 64,
+    "claude-sonnet-5-5": 45,
+    "claude-opus-5-5": 42,
+    "claude-fable-5-2": 40
+   }
+  }
+ }
+}
